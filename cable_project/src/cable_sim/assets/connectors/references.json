@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "access_date": "2026-10-25",
+  "kicad_commit": "8975715167d1a76f9b44be155ac02326f704cdbb",
+  "usage": "CAD/drawing references for original reconstructed models. Except the cached Newton RJ45, manufacturer CAD is not imported or redistributed in runtime meshes. Existing cable masses/material properties remain simulation estimates.",
+  "dimension_policy": "Reference product dimensions are not silently assigned to a different cable SKU. Mating envelopes, mounts and illustrative clearances retain the existing configurable dimensions.",
+  "coverage": {
+    "usb_c": "Downloaded STEP references; see downloads.json and cad_inspection.json in the reference output",
+    "usb_a": "Downloaded STEP references; see downloads.json and cad_inspection.json in the reference output",
+    "hdmi": "Downloaded STEP references; see downloads.json and cad_inspection.json in the reference output",
+    "rj45": "Downloaded STEP references; see downloads.json and cad_inspection.json in the reference output",
+    "displayport": "Manufacturer mechanical drawing downloaded; direct STEP pending",
+    "audio_trs": "Downloaded STEP references; see downloads.json and cad_inspection.json in the reference output",
+    "dc_barrel": "Downloaded STEP references; see downloads.json and cad_inspection.json in the reference output",
+    "usb_b": "Manufacturer drawing/CAD listing verified; direct STEP download unavailable",
+    "xlr": "Downloaded STEP references; see downloads.json and cad_inspection.json in the reference output",
+    "schuko": "Downloaded STEP references; see downloads.json and cad_inspection.json in the reference output",
+    "europlug": "Manufacturer appearance and technical data; direct STEP pending"
+  },
+  "references": [
+    {
+      "id": "wurth_61400416021",
+      "types": [
+        "usb_a"
+      ],
+      "model": "61400416021",
+      "role": "receptacle",
+      "page_url": "https://www.we-online.com/components/products/datasheet/61400416021.pdf",
+      "format": "step",
+      "terms": "Manufacturer terms; reference only, not redistributed as Apache-2.0",
+      "download_url": "https://www.we-online.com/components/products/download/Download_STP_61400416021%20%28rev1%29.stp",
+      "filename": "Download_STP_61400416021 (rev1).stp"
+    },
+    {
+      "id": "wurth_61400416121",
+      "types": [
+        "usb_b"
+      ],
+      "model": "61400416121",
+      "role": "receptacle",
+      "page_url": "https://www.we-online.com/components/products/datasheet/61400416121.pdf",
+      "format": "step",
+      "terms": "Manufacturer terms; reference only, not redistributed as Apache-2.0",
+      "download_url": "https://www.we-online.com/components/products/download/Download_STP_61400416121%20%28rev1%29.stp",
+      "filename": "Download_STP_61400416121 (rev1).stp"
+    },
+    {
+      "id": "wurth_629004113921",
+      "types": [
+        "usb_a"
+      ],
+      "model": "629004113921",
+      "role": "plug",
+      "page_url": "https://www.we-online.com/components/products/datasheet/629004113921.pdf",
+      "format": "step",
+      "terms": "Manufacturer terms; reference only, not redistributed as Apache-2.0",
+      "download_url": "https://www.we-online.com/components/products/download/Download_STP_629004113921%20%28rev1%29.stp",
+      "filename": "Download_STP_629004113921 (rev1).stp"
+    },
+    {
+      "id": "wurth_632723300011",
+      "types": [
+        "usb_c"
+      ],
+      "model": "632723300011",
+      "role": "receptacle",
+      "page_url": "https://www.we-online.com/components/products/datasheet/632723300011.pdf",
+      "format": "step",
+      "terms": "Manufacturer terms; reference only, not redistributed as Apache-2.0",
+      "download_url": "https://www.we-online.com/components/products/download/Download_STP_632723300011%20%28rev1%29.stp",
+      "filename": "Download_STP_632723300011 (rev1).stp"
+    },
+    {
+      "id": "kicad_USB_C_Plug_ShenzhenJingTuoJin_918-118A2021Y40002_Vertical",
+      "types": [
+        "usb_c"
+      ],
+      "model": "USB_C_Plug_ShenzhenJingTuoJin_918-118A2021Y40002_Vertical",
+      "role": "plug",
+      "page_url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/8975715167d1a76f9b44be155ac02326f704cdbb/Connector_USB.3dshapes/USB_C_Plug_ShenzhenJingTuoJin_918-118A2021Y40002_Vertical.step",
+      "format": "step",
+      "terms": "KiCad 3D library license applies; inspect upstream attribution. Reference files remain outside the runtime package.",
+      "download_url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/8975715167d1a76f9b44be155ac02326f704cdbb/Connector_USB.3dshapes/USB_C_Plug_ShenzhenJingTuoJin_918-118A2021Y40002_Vertical.step",
+      "filename": "USB_C_Plug_ShenzhenJingTuoJin_918-118A2021Y40002_Vertical.step"
+    },
+    {
+      "id": "kicad_HDMI_A_Amphenol_10029449-x01xLF_Horizontal",
+      "types": [
+        "hdmi"
+      ],
+      "model": "HDMI_A_Amphenol_10029449-x01xLF_Horizontal",
+      "role": "receptacle",
+      "page_url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/8975715167d1a76f9b44be155ac02326f704cdbb/Connector_Video.3dshapes/HDMI_A_Amphenol_10029449-x01xLF_Horizontal.step",
+      "format": "step",
+      "terms": "KiCad 3D library license applies; inspect upstream attribution. Reference files remain outside the runtime package.",
+      "download_url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/8975715167d1a76f9b44be155ac02326f704cdbb/Connector_Video.3dshapes/HDMI_A_Amphenol_10029449-x01xLF_Horizontal.step",
+      "filename": "HDMI_A_Amphenol_10029449-x01xLF_Horizontal.step"
+    },
+    {
+      "id": "kicad_Jack_3.5mm_CUI_SJ1-3523N_Horizontal",
+      "types": [
+        "audio_trs"
+      ],
+      "model": "Jack_3.5mm_CUI_SJ1-3523N_Horizontal",
+      "role": "receptacle",
+      "page_url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/8975715167d1a76f9b44be155ac02326f704cdbb/Connector_Audio.3dshapes/Jack_3.5mm_CUI_SJ1-3523N_Horizontal.step",
+      "format": "step",
+      "terms": "KiCad 3D library license applies; inspect upstream attribution. Reference files remain outside the runtime package.",
+      "download_url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/8975715167d1a76f9b44be155ac02326f704cdbb/Connector_Audio.3dshapes/Jack_3.5mm_CUI_SJ1-3523N_Horizontal.step",
+      "filename": "Jack_3.5mm_CUI_SJ1-3523N_Horizontal.step"
+    },
+    {
+      "id": "kicad_BarrelJack_CUI_PJ-063AH_Horizontal",
+      "types": [
+        "dc_barrel"
+      ],
+      "model": "BarrelJack_CUI_PJ-063AH_Horizontal",
+      "role": "receptacle",
+      "page_url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/8975715167d1a76f9b44be155ac02326f704cdbb/Connector_BarrelJack.3dshapes/BarrelJack_CUI_PJ-063AH_Horizontal.step",
+      "format": "step",
+      "terms": "KiCad 3D library license applies; inspect upstream attribution. Reference files remain outside the runtime package.",
+      "download_url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/8975715167d1a76f9b44be155ac02326f704cdbb/Connector_BarrelJack.3dshapes/BarrelJack_CUI_PJ-063AH_Horizontal.step",
+      "filename": "BarrelJack_CUI_PJ-063AH_Horizontal.step"
+    },
+    {
+      "id": "kicad_RJ45_Amphenol_RJHSE538X",
+      "types": [
+        "rj45"
+      ],
+      "model": "RJ45_Amphenol_RJHSE538X",
+      "role": "receptacle",
+      "page_url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/8975715167d1a76f9b44be155ac02326f704cdbb/Connector_RJ.3dshapes/RJ45_Amphenol_RJHSE538X.step",
+      "format": "step",
+      "terms": "KiCad 3D library license applies; inspect upstream attribution. Reference files remain outside the runtime package.",
+      "download_url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/8975715167d1a76f9b44be155ac02326f704cdbb/Connector_RJ.3dshapes/RJ45_Amphenol_RJHSE538X.step",
+      "filename": "RJ45_Amphenol_RJHSE538X.step"
+    },
+    {
+      "id": "neutrik_nc3mxx",
+      "types": [
+        "xlr"
+      ],
+      "model": "NC3MXX",
+      "role": "plug",
+      "page_url": "https://www.neutrik.com/en/product/nc3mxx",
+      "format": "step",
+      "terms": "Manufacturer terms; reference only, not redistributed as Apache-2.0",
+      "download_url": "https://www.neutrik.com/media/13485/download/NC3MXX.stp?v=4",
+      "filename": "NC3MXX.stp"
+    },
+    {
+      "id": "neutrik_nc3fd_l_1",
+      "types": [
+        "xlr"
+      ],
+      "model": "NC3FD-L-1",
+      "role": "receptacle",
+      "page_url": "https://www.neutrik.com/en/product/nc3fd-l-1",
+      "format": "step",
+      "terms": "Manufacturer terms; reference only, not redistributed as Apache-2.0",
+      "download_url": "https://www.neutrik.com/media/13404/download/3-D%20NC3FD-L-1.stp?v=1",
+      "filename": "3-D NC3FD-L-1.stp"
+    },
+    {
+      "id": "mennekes_10828",
+      "types": [
+        "schuko"
+      ],
+      "model": "10828",
+      "role": "plug",
+      "page_url": "https://www.mennekes.co.uk/product-details/10828/",
+      "format": "zip",
+      "terms": "Manufacturer terms; reference only, not redistributed as Apache-2.0",
+      "download_url": "https://www.mennekes.co.uk/fileadmin/products_media/downloads/cad-daten/20200917/stp/10828_stp.zip",
+      "filename": "10828_stp.zip"
+    },
+    {
+      "id": "winning_wdpe",
+      "types": [
+        "displayport"
+      ],
+      "model": "WDPE-20F3L1BCU3",
+      "role": "receptacle drawing",
+      "page_url": "https://www.winning.com.tw/storage/media/product/DisplayPort/WDPE/WDPE-20F3L1BCU3%E6%89%BF%E5%9C%96%28D%29.pdf",
+      "format": "pdf",
+      "terms": "Manufacturer terms; reference only, not redistributed as Apache-2.0",
+      "download_url": "https://www.winning.com.tw/storage/media/product/DisplayPort/WDPE/WDPE-20F3L1BCU3%E6%89%BF%E5%9C%96%28D%29.pdf",
+      "filename": "WDPE-20F3L1BCU3_D.pdf"
+    },
+    {
+      "id": "te_displayport",
+      "types": [
+        "displayport"
+      ],
+      "model": "2041441-1",
+      "role": "receptacle CAD listing",
+      "page_url": "https://www.te.com/en/product-2041441-1.html",
+      "format": "step",
+      "terms": "Manufacturer terms; reference only, not redistributed as Apache-2.0"
+    },
+    {
+      "id": "same_sky_pp3_002a",
+      "types": [
+        "dc_barrel"
+      ],
+      "model": "PP3-002A",
+      "role": "plug drawing",
+      "page_url": "https://www.sameskydevices.com/product/resource/pp3-002a.pdf",
+      "format": "pdf",
+      "terms": "Manufacturer terms; reference only, not redistributed as Apache-2.0"
+    },
+    {
+      "id": "same_sky_audio",
+      "types": [
+        "audio_trs"
+      ],
+      "model": "SP-3530 / SJ1-353X",
+      "role": "plug and receptacle drawings",
+      "page_url": "https://www.sameskydevices.com/product/resource/masterpdf/sj1-353x.pdf",
+      "format": "pdf",
+      "terms": "Manufacturer terms; reference only, not redistributed as Apache-2.0"
+    },
+    {
+      "id": "orno_europlug",
+      "types": [
+        "europlug"
+      ],
+      "model": "OR-AE-1374/B",
+      "role": "plug appearance and technical data",
+      "page_url": "https://www.orno.pl/pl/wtyczki-domowe/454-czarna-plaska-wtyczka-bez-uziemienia-2-5a-250v-5908254820762.html",
+      "format": "pdf",
+      "terms": "Manufacturer terms; reference only, not redistributed as Apache-2.0"
+    },
+    {
+      "id": "kicad_USB_A_Molex_67643_Horizontal",
+      "types": [
+        "usb_a"
+      ],
+      "model": "USB_A_Molex_67643_Horizontal",
+      "role": "receptacle",
+      "page_url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/8975715167d1a76f9b44be155ac02326f704cdbb/Connector_USB.3dshapes/USB_A_Molex_67643_Horizontal.step",
+      "download_url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/8975715167d1a76f9b44be155ac02326f704cdbb/Connector_USB.3dshapes/USB_A_Molex_67643_Horizontal.step",
+      "filename": "USB_A_Molex_67643_Horizontal.step",
+      "format": "step",
+      "terms": "KiCad library attribution and original terms; reference only"
+    },
+    {
+      "id": "kicad_USB_A_TE_292303-7_Horizontal",
+      "types": [
+        "usb_a"
+      ],
+      "model": "USB_A_TE_292303-7_Horizontal",
+      "role": "receptacle",
+      "page_url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/8975715167d1a76f9b44be155ac02326f704cdbb/Connector_USB.3dshapes/USB_A_TE_292303-7_Horizontal.step",
+      "download_url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/8975715167d1a76f9b44be155ac02326f704cdbb/Connector_USB.3dshapes/USB_A_TE_292303-7_Horizontal.step",
+      "filename": "USB_A_TE_292303-7_Horizontal.step",
+      "format": "step",
+      "terms": "KiCad library attribution and original terms; reference only"
+    },
+    {
+      "id": "mennekes_10833",
+      "types": [
+        "schuko"
+      ],
+      "model": "10833",
+      "role": "cable receptacle reference",
+      "page_url": "https://www.mennekes.co.uk/product-details/10833/",
+      "download_url": "https://www.mennekes.co.uk/fileadmin/products_media/downloads/cad-daten/stp/10833_stp.zip",
+      "filename": "10833_stp.zip",
+      "format": "zip",
+      "terms": "Manufacturer reference terms; industrial housing is not copied as a desktop plug."
+    }
+  ]
+}

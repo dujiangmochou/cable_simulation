@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "name": "fr3_grasp_overhead_rgb_1280x720_provisional",
+  "control_hz": 60,
+  "capture_hz": 30,
+  "optical_frame": "+X right, +Y down, +Z forward",
+  "cameras": [
+    {
+      "id": "external", "parent": "world", "position_m": [0.0, -0.13, 1.4],
+      "look_at_m": [0.0, -0.13, 0.8], "up": [0.0, 1.0, 0.0],
+      "width": 1280, "height": 720, "horizontal_fov_deg": 70.0,
+      "near_m": 0.01, "far_m": 3.0
+    }
+  ]
+}

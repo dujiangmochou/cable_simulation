@@ -1,0 +1,518 @@
+{
+  "schema_version": 1,
+  "name": "One-meter dual-arm station with nine original 200 mm board segments",
+  "board": {
+    "rows": 3,
+    "columns": 3,
+    "part_seam_m": 0.0001,
+    "module_seam_m": 0.0001,
+    "materials": [
+      {
+        "color": [
+          0.25,
+          0.36,
+          0.45
+        ],
+        "roughness": 0.78
+      },
+      {
+        "color": [
+          0.3,
+          0.42,
+          0.5
+        ],
+        "roughness": 0.78
+      }
+    ],
+    "tile_mode": "segment",
+    "offset_xy_m": [
+      0,
+      -0.13
+    ],
+    "segments": [
+      [
+        "board_segment_bottom_left",
+        "board_segment_bottom_right",
+        "board_segment_bottom_right"
+      ],
+      [
+        "board_segment_upper_left",
+        "board_segment_upper_right",
+        "board_segment_upper_right"
+      ],
+      [
+        "board_segment_upper_left",
+        "board_segment_upper_right",
+        "board_segment_upper_right"
+      ]
+    ],
+    "collision": "solid"
+  },
+  "table": {
+    "height_m": 0.76,
+    "thickness_m": 0.035,
+    "margin_m": [
+      0.1999,
+      0.2599
+    ],
+    "material": {
+      "color": [
+        0.71,
+        0.68,
+        0.6
+      ],
+      "roughness": 0.82
+    },
+    "support_material": {
+      "color": [
+        0.16,
+        0.2,
+        0.24
+      ],
+      "roughness": 0.48,
+      "metallic": 0.55
+    },
+    "size_m": [
+      1,
+      1
+    ]
+  },
+  "alignment_material": {
+    "color": [
+      0.6,
+      0.65,
+      0.68
+    ],
+    "roughness": 0.42,
+    "metallic": 0.5
+  },
+  "fixtures": [
+    {
+      "id": "P00",
+      "type": "peg",
+      "module": [
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "height_m": 0,
+      "material": {
+        "color": [
+          0.78,
+          0.65,
+          0.36
+        ],
+        "roughness": 0.58
+      },
+      "contact": {
+        "ke_N_m": 18000,
+        "kd_Ns_m": 25,
+        "friction": 0.35,
+        "gap_m": 0.00015
+      },
+      "wrap_start_deg": -160,
+      "wrap_end_deg": -20,
+      "local_xy_m": [
+        0.05499999999999999,
+        0.11499999999999999
+      ],
+      "asset": "round_clip_v1"
+    },
+    {
+      "id": "C01",
+      "type": "c",
+      "module": [
+        0,
+        1
+      ],
+      "yaw_deg": 270,
+      "height_m": 0,
+      "material": {
+        "color": [
+          0.12,
+          0.66,
+          0.68
+        ],
+        "roughness": 0.58
+      },
+      "contact": {
+        "ke_N_m": 18000,
+        "kd_Ns_m": 25,
+        "friction": 0.35,
+        "gap_m": 0.00015
+      },
+      "asset": "clip_Xiaolong_v1",
+      "local_xy_m": [
+        0.095,
+        0.1265
+      ]
+    },
+    {
+      "id": "P02",
+      "type": "peg",
+      "module": [
+        0,
+        2
+      ],
+      "yaw_deg": 0,
+      "height_m": 0,
+      "material": {
+        "color": [
+          0.78,
+          0.65,
+          0.36
+        ],
+        "roughness": 0.58
+      },
+      "contact": {
+        "ke_N_m": 18000,
+        "kd_Ns_m": 25,
+        "friction": 0.35,
+        "gap_m": 0.00015
+      },
+      "wrap_start_deg": -90,
+      "wrap_end_deg": 90,
+      "local_xy_m": [
+        0.035,
+        0.11499999999999999
+      ],
+      "asset": "round_clip_v1"
+    },
+    {
+      "id": "U12",
+      "type": "u",
+      "module": [
+        1,
+        2
+      ],
+      "hole": [
+        2,
+        7
+      ],
+      "yaw_deg": 90,
+      "height_m": 0,
+      "material": {
+        "color": [
+          0.93,
+          0.34,
+          0.26
+        ],
+        "roughness": 0.58
+      },
+      "contact": {
+        "ke_N_m": 18000,
+        "kd_Ns_m": 25,
+        "friction": 0.35,
+        "gap_m": 0.00015
+      },
+      "asset": "U-Clip-wide"
+    },
+    {
+      "id": "C11",
+      "type": "c",
+      "module": [
+        1,
+        1
+      ],
+      "yaw_deg": 90,
+      "height_m": 0,
+      "material": {
+        "color": [
+          0.12,
+          0.66,
+          0.68
+        ],
+        "roughness": 0.58
+      },
+      "contact": {
+        "ke_N_m": 18000,
+        "kd_Ns_m": 25,
+        "friction": 0.35,
+        "gap_m": 0.00015
+      },
+      "asset": "clip_Xiaolong_v1",
+      "local_xy_m": [
+        0.105,
+        0.0635
+      ]
+    },
+    {
+      "id": "P10",
+      "type": "peg",
+      "module": [
+        1,
+        0
+      ],
+      "yaw_deg": 0,
+      "height_m": 0,
+      "material": {
+        "color": [
+          0.78,
+          0.65,
+          0.36
+        ],
+        "roughness": 0.58
+      },
+      "contact": {
+        "ke_N_m": 18000,
+        "kd_Ns_m": 25,
+        "friction": 0.35,
+        "gap_m": 0.00015
+      },
+      "wrap_start_deg": -90,
+      "wrap_end_deg": -270,
+      "local_xy_m": [
+        0.05499999999999999,
+        0.07500000000000001
+      ],
+      "asset": "round_clip_v1"
+    },
+    {
+      "id": "P20",
+      "type": "peg",
+      "module": [
+        2,
+        0
+      ],
+      "yaw_deg": 0,
+      "height_m": 0,
+      "material": {
+        "color": [
+          0.78,
+          0.65,
+          0.36
+        ],
+        "roughness": 0.58
+      },
+      "contact": {
+        "ke_N_m": 18000,
+        "kd_Ns_m": 25,
+        "friction": 0.35,
+        "gap_m": 0.00015
+      },
+      "wrap_start_deg": 180,
+      "wrap_end_deg": 0,
+      "local_xy_m": [
+        0.05499999999999999,
+        0.085
+      ],
+      "asset": "round_clip_v1"
+    },
+    {
+      "id": "C21",
+      "type": "c",
+      "module": [
+        2,
+        1
+      ],
+      "yaw_deg": 270,
+      "height_m": 0,
+      "material": {
+        "color": [
+          0.12,
+          0.66,
+          0.68
+        ],
+        "roughness": 0.58
+      },
+      "contact": {
+        "ke_N_m": 18000,
+        "kd_Ns_m": 25,
+        "friction": 0.35,
+        "gap_m": 0.00015
+      },
+      "asset": "clip_Xiaolong_v1",
+      "local_xy_m": [
+        0.095,
+        0.0965
+      ]
+    },
+    {
+      "id": "Y22",
+      "type": "y",
+      "module": [
+        2,
+        2
+      ],
+      "hole": [
+        3,
+        10
+      ],
+      "yaw_deg": -90,
+      "height_m": 0,
+      "material": {
+        "color": [
+          0.39,
+          0.38,
+          0.83
+        ],
+        "roughness": 0.58
+      },
+      "contact": {
+        "ke_N_m": 18000,
+        "kd_Ns_m": 25,
+        "friction": 0.35,
+        "gap_m": 0.00015
+      }
+    },
+    {
+      "id": "START",
+      "type": "base",
+      "module": [
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "height_m": 0,
+      "material": {
+        "color": [
+          0.94,
+          0.6,
+          0.14
+        ],
+        "roughness": 0.58
+      },
+      "contact": {
+        "ke_N_m": 18000,
+        "kd_Ns_m": 25,
+        "friction": 0.35,
+        "gap_m": 0.00015
+      },
+      "local_xy_m": [
+        0.044999999999999984,
+        0.07
+      ],
+      "asset": "clip_support_v1"
+    },
+    {
+      "id": "FINISH",
+      "type": "base",
+      "module": [
+        2,
+        2
+      ],
+      "yaw_deg": 0,
+      "height_m": 0,
+      "material": {
+        "color": [
+          0.94,
+          0.6,
+          0.14
+        ],
+        "roughness": 0.58
+      },
+      "contact": {
+        "ke_N_m": 18000,
+        "kd_Ns_m": 25,
+        "friction": 0.35,
+        "gap_m": 0.00015
+      },
+      "local_xy_m": [
+        0.14500000000000002,
+        0.12000000000000001
+      ],
+      "asset": "clip_support_v1"
+    }
+  ],
+  "route": {
+    "fixture_ids": [
+      "P00",
+      "C01",
+      "P02",
+      "U12",
+      "C11",
+      "P10",
+      "P20",
+      "C21",
+      "Y22"
+    ],
+    "description": "Custom continuous routing target across nine original small board segments; not nine complete four-part boards.",
+    "tail_waypoints_xy_m": [
+      [
+        0.35,
+        0.0501
+      ],
+      [
+        0.35,
+        -0.36
+      ]
+    ]
+  },
+  "cable": {
+    "default_id": "schuko_c13_2m_black",
+    "hold_plugs": false,
+    "presets": [
+      "usb_ac_usb2_1m_white",
+      "usb_cc_60w_braided_1m_black",
+      "hdmi_18gbps_1m_black",
+      "cat6_utp_2m_yellow",
+      "cat6_utp_1m_blue",
+      "schuko_c13_2m_black",
+      "schuko_c13_3m_black"
+    ],
+    "initial_center_xy_m": [
+      0.135,
+      -0.225
+    ],
+    "initial_surface": "board",
+    "initial_clearance_m": 0.045,
+    "short_center_xy_m": [
+      0,
+      -0.08
+    ],
+    "short_yaw_deg": 35
+  },
+  "display": {
+    "reference_assets": false,
+    "fixture_ids": false,
+    "frames": false,
+    "collision": false,
+    "camera": "oblique",
+    "module_labels": false,
+    "title": false
+  },
+  "notes": [
+    "Nine individual original segments, not nine full official boards. Official nominal segment workspace is 200 x 150 mm.",
+    "Only the front row uses original lower pieces with 30 mm label borders. Board envelope is 600.2 x 480.2 mm, with 0.1 mm assembly seams.",
+    "CAD geometry and 10 mm hole pitch are unchanged. Four original alignment clips join the internal segment intersections.",
+    "Tabletop is exactly 1 x 1 m. Arm bases sit on 190 x 190 x 10 mm fixed plates at the rear.",
+    "Both FR3 arms reuse the existing prescribed Franka fixture and stock contact fingers. Full arm collision and robot joint dynamics are omitted.",
+    "Fixtures remain fixed rigid guide meshes. No compliant snap insertion, holding-force model, or automatic routing policy.",
+    "Perforated CAD is visual only; a continuous 6.35 mm solid board provides contact without bore rims or segment seams.",
+    "Use user-supplied clip_Xiaolong_v1 for C guides, round_clip_v1 for pegs, and clip_support_v1 for base supports where present. Original STL dimensions and full collision meshes are retained. Place replacement feet by local_xy_m; no legacy wire adapter is attached to the new support. The new peg stem radius is 15 mm; loaded wrap goals use its measured size."
+  ],
+  "arms": [
+    {
+      "id": "left_arm",
+      "base_xy_m": [
+        -0.3,
+        0.35
+      ],
+      "yaw_deg": -90,
+      "home_tcp_above_table_m": [
+        -0.18,
+        -0.15,
+        0.3
+      ],
+      "opening_m": 0.035
+    },
+    {
+      "id": "right_arm",
+      "base_xy_m": [
+        0.3,
+        0.35
+      ],
+      "yaw_deg": -90,
+      "home_tcp_above_table_m": [
+        0.18,
+        -0.15,
+        0.3
+      ],
+      "opening_m": 0.035
+    }
+  ],
+  "simulation": {
+    "target_substeps": 32,
+    "target_iterations": 32
+  }
+}

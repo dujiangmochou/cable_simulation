@@ -1,0 +1,8 @@
+{
+  "schema_version": 2,
+  "extends": "routing_train.json",
+  "cable": {
+    "product": {"distribution": "choice", "values": ["cat6_utp_2m_yellow", "cat6_utp_1m_blue"]}
+  },
+  "evaluation": {"split": "held_out"}
+}

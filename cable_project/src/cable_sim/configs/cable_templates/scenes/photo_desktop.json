@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "name": "Photo-inspired desktop equipment and product cables",
+  "source_status": "photo_estimate",
+  "reference_images": [],
+  "device_identity": "Unconfirmed; no device CAD located in this repository",
+  "connection_state": "Display layout; no port assembly constraints",
+  "cable_ids": [
+    "usb_ac_usb2_1m_white",
+    "usb_cc_60w_pvc_1m_white",
+    "usb_cc_60w_braided_1m_black",
+    "hdmi_18gbps_1m_black",
+    "cat6_utp_2m_yellow",
+    "cat6_utp_1m_blue",
+    "schuko_c13_2m_black",
+    "schuko_c13_3m_black"
+  ],
+  "devices": [
+    {
+      "id": "host",
+      "geometry": "existing box_mesh",
+      "center_m": [
+        -0.78,
+        0.32,
+        0.08
+      ],
+      "half_extents_m": [
+        0.24,
+        0.16,
+        0.075
+      ],
+      "color": [
+        0.055,
+        0.065,
+        0.08
+      ]
+    },
+    {
+      "id": "adapter",
+      "geometry": "existing box_mesh",
+      "center_m": [
+        0,
+        0.4,
+        0.05
+      ],
+      "half_extents_m": [
+        0.15,
+        0.07,
+        0.045
+      ],
+      "color": [
+        0.07,
+        0.075,
+        0.085
+      ]
+    },
+    {
+      "id": "power_strip",
+      "geometry": "existing box_mesh and SocketAsset Schuko",
+      "center_m": [
+        0.72,
+        0.3,
+        0.04
+      ],
+      "half_extents_m": [
+        0.24,
+        0.065,
+        0.035
+      ],
+      "color": [
+        0.04,
+        0.05,
+        0.06
+      ]
+    }
+  ],
+  "notes": "Display layout based on estimated equipment geometry; cables use generic templates."
+}

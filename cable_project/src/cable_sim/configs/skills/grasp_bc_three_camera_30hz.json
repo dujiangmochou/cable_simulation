@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "name": "fr3_harness_three_rgb_640x360_30hz",
+  "control_hz": 60,
+  "capture_hz": 30,
+  "optical_frame": "+X right, +Y down, +Z forward",
+  "tool_frame": "Measured TCP; +Z along fingers, +Y along jaw opening; rigid offset from link7",
+  "cameras": [
+    {
+      "id": "external", "parent": "world", "position_m": [0.65, -0.85, 1.4],
+      "look_at_m": [0.0, -0.13, 0.8], "up": [0.0, 0.0, 1.0],
+      "width": 640, "height": 360, "horizontal_fov_deg": 70.0, "near_m": 0.01, "far_m": 3.0
+    },
+    {
+      "id": "wrist0", "parent": "tcp0", "position_m": [0.1, 0.0, -0.06],
+      "look_at_m": [0.0, 0.0, 0.0], "up": [0.0, 1.0, 0.0],
+      "width": 640, "height": 360, "horizontal_fov_deg": 80.0, "near_m": 0.005, "far_m": 2.0
+    },
+    {
+      "id": "wrist1", "parent": "tcp1", "position_m": [0.1, 0.0, -0.06],
+      "look_at_m": [0.0, 0.0, 0.0], "up": [0.0, 1.0, 0.0],
+      "width": 640, "height": 360, "horizontal_fov_deg": 80.0, "near_m": 0.005, "far_m": 2.0
+    }
+  ]
+}

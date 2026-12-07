@@ -1,0 +1,36 @@
+[
+  {
+    "skill": "GraspCable",
+    "role": "preparation",
+    "goal": {
+      "cable_id": "wire_000",
+      "material_s_m": 0,
+      "arm": 0,
+      "mode": "connector",
+      "end": 0
+    }
+  },
+  {
+    "skill": "PullCable",
+    "goal": {
+      "handle": "$previous",
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "distance_m": 0.04,
+      "load_limit_N": 3
+    }
+  },
+  {
+    "skill": "PlaceCable",
+    "goal": {
+      "handle": "$previous",
+      "speed_m_s": 0.08,
+      "timeout_s": 65,
+      "basket_id": "collection",
+      "release_mode": "drop"
+    }
+  }
+]

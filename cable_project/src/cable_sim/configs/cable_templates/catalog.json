@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "query_date": "2026-10-28",
+  "selection_basis": "Representative desktop, peripheral, audio and European power cables; editorial selection from manufacturer catalogs, not a sales ranking.",
+  "source_policy": "Generic templates; source facts, extrapolations and simulation estimates are distinguished.",
+  "assets": [
+    {
+      "id": "usb_cc_60w_pvc_0p5m_black",
+      "name": "USB-C/C 60 W PVC / 0.5 m / black",
+      "config": "usb_cc_60w_pvc_0p5m_black.json",
+      "family": "usb_cc_60w_pvc"
+    },
+    {
+      "id": "usb_cc_60w_pvc_1m_white",
+      "name": "USB-C/C 60 W PVC / 1 m / white",
+      "config": "usb_cc_60w_pvc_1m_white.json",
+      "family": "usb_cc_60w_pvc"
+    },
+    {
+      "id": "usb_cc_60w_pvc_2m_black",
+      "name": "USB-C/C 60 W PVC / 2 m / black",
+      "config": "usb_cc_60w_pvc_2m_black.json",
+      "family": "usb_cc_60w_pvc"
+    },
+    {
+      "id": "usb_cc_60w_braided_1m_black",
+      "name": "USB-C/C 60 W braided / 1 m / black",
+      "config": "usb_cc_60w_braided_1m_black.json",
+      "family": "usb_cc_60w_braided"
+    },
+    {
+      "id": "usb_cc_60w_braided_2m_gray",
+      "name": "USB-C/C 60 W braided / 2 m / gray",
+      "config": "usb_cc_60w_braided_2m_gray.json",
+      "family": "usb_cc_60w_braided"
+    },
+    {
+      "id": "usb_cc_10gbps_1m_black",
+      "name": "USB-C/C 10 Gbps / 1 m / black",
+      "config": "usb_cc_10gbps_1m_black.json",
+      "family": "usb_cc_10gbps"
+    },
+    {
+      "id": "usb_ac_usb2_0p5m_black",
+      "name": "USB-A/C USB 2.0 / 0.5 m / black",
+      "config": "usb_ac_usb2_0p5m_black.json",
+      "family": "usb_ac_usb2"
+    },
+    {
+      "id": "usb_ac_usb2_1m_white",
+      "name": "USB-A/C USB 2.0 / 1 m / white",
+      "config": "usb_ac_usb2_1m_white.json",
+      "family": "usb_ac_usb2"
+    },
+    {
+      "id": "usb_ac_usb2_2m_black",
+      "name": "USB-A/C USB 2.0 / 2 m / black",
+      "config": "usb_ac_usb2_2m_black.json",
+      "family": "usb_ac_usb2"
+    },
+    {
+      "id": "usb_ab_printer_1m_black",
+      "name": "USB-A/B printer / 1 m / black",
+      "config": "usb_ab_printer_1m_black.json",
+      "family": "usb_ab_printer"
+    },
+    {
+      "id": "usb_ab_printer_2m_black",
+      "name": "USB-A/B printer / 2 m / black",
+      "config": "usb_ab_printer_2m_black.json",
+      "family": "usb_ab_printer"
+    },
+    {
+      "id": "usb_ab_printer_3m_gray",
+      "name": "USB-A/B printer / 3 m / gray",
+      "config": "usb_ab_printer_3m_gray.json",
+      "family": "usb_ab_printer"
+    },
+    {
+      "id": "usb_cb_printer_1m_black",
+      "name": "USB-C/B printer / 1 m / black",
+      "config": "usb_cb_printer_1m_black.json",
+      "family": "usb_cb_printer"
+    },
+    {
+      "id": "usb_cb_printer_2m_black",
+      "name": "USB-C/B printer / 2 m / black",
+      "config": "usb_cb_printer_2m_black.json",
+      "family": "usb_cb_printer"
+    },
+    {
+      "id": "hdmi_18gbps_0p5m_black",
+      "name": "HDMI Type-A/A 18 Gbps / 0.5 m / black",
+      "config": "hdmi_18gbps_0p5m_black.json",
+      "family": "hdmi_18gbps"
+    },
+    {
+      "id": "hdmi_18gbps_1m_black",
+      "name": "HDMI Type-A/A 18 Gbps / 1 m / black",
+      "config": "hdmi_18gbps_1m_black.json",
+      "family": "hdmi_18gbps"
+    },
+    {
+      "id": "hdmi_18gbps_2m_black",
+      "name": "HDMI Type-A/A 18 Gbps / 2 m / black",
+      "config": "hdmi_18gbps_2m_black.json",
+      "family": "hdmi_18gbps"
+    },
+    {
+      "id": "hdmi_18gbps_3m_black",
+      "name": "HDMI Type-A/A 18 Gbps / 3 m / black",
+      "config": "hdmi_18gbps_3m_black.json",
+      "family": "hdmi_18gbps"
+    },
+    {
+      "id": "dp12_1m_black",
+      "name": "DisplayPort/DisplayPort / 1 m / black",
+      "config": "dp12_1m_black.json",
+      "family": "dp12"
+    },
+    {
+      "id": "dp12_2m_black",
+      "name": "DisplayPort/DisplayPort / 2 m / black",
+      "config": "dp12_2m_black.json",
+      "family": "dp12"
+    },
+    {
+      "id": "dp12_3m_black",
+      "name": "DisplayPort/DisplayPort / 3 m / black",
+      "config": "dp12_3m_black.json",
+      "family": "dp12"
+    },
+    {
+      "id": "usb_c_dp_1m_black",
+      "name": "USB-C to DisplayPort / 1 m / black",
+      "config": "usb_c_dp_1m_black.json",
+      "family": "usb_c_dp"
+    },
+    {
+      "id": "usb_c_dp_2m_black",
+      "name": "USB-C to DisplayPort / 2 m / black",
+      "config": "usb_c_dp_2m_black.json",
+      "family": "usb_c_dp"
+    },
+    {
+      "id": "cat6_utp_0p5m_blue",
+      "name": "RJ45 Cat6 UTP / 0.5 m / blue",
+      "config": "cat6_utp_0p5m_blue.json",
+      "family": "cat6_utp"
+    },
+    {
+      "id": "cat6_utp_1m_blue",
+      "name": "RJ45 Cat6 UTP / 1 m / blue",
+      "config": "cat6_utp_1m_blue.json",
+      "family": "cat6_utp"
+    },
+    {
+      "id": "cat6_utp_2m_yellow",
+      "name": "RJ45 Cat6 UTP / 2 m / yellow",
+      "config": "cat6_utp_2m_yellow.json",
+      "family": "cat6_utp"
+    },
+    {
+      "id": "cat6_utp_3m_gray",
+      "name": "RJ45 Cat6 UTP / 3 m / gray",
+      "config": "cat6_utp_3m_gray.json",
+      "family": "cat6_utp"
+    },
+    {
+      "id": "cat6_utp_5m_blue",
+      "name": "RJ45 Cat6 UTP / 5 m / blue",
+      "config": "cat6_utp_5m_blue.json",
+      "family": "cat6_utp"
+    },
+    {
+      "id": "cat6a_sftp_2m_black",
+      "name": "RJ45 Cat6A S/FTP / 2 m / black",
+      "config": "cat6a_sftp_2m_black.json",
+      "family": "cat6a_sftp"
+    },
+    {
+      "id": "audio_trs35_0p5m_black",
+      "name": "3.5 mm TRS stereo / 0.5 m / black",
+      "config": "audio_trs35_0p5m_black.json",
+      "family": "audio_trs35"
+    },
+    {
+      "id": "audio_trs35_1m_white",
+      "name": "3.5 mm TRS stereo / 1 m / white",
+      "config": "audio_trs35_1m_white.json",
+      "family": "audio_trs35"
+    },
+    {
+      "id": "audio_trs35_2m_black",
+      "name": "3.5 mm TRS stereo / 2 m / black",
+      "config": "audio_trs35_2m_black.json",
+      "family": "audio_trs35"
+    },
+    {
+      "id": "usb_a_dc5521_0p5m_black",
+      "name": "USB-A to DC 5.5x2.1 / 0.5 m / black",
+      "config": "usb_a_dc5521_0p5m_black.json",
+      "family": "usb_a_dc5521"
+    },
+    {
+      "id": "usb_a_dc5521_1m_black",
+      "name": "USB-A to DC 5.5x2.1 / 1 m / black",
+      "config": "usb_a_dc5521_1m_black.json",
+      "family": "usb_a_dc5521"
+    },
+    {
+      "id": "usb_c_dc5521_1m_black",
+      "name": "USB-C to DC 5.5x2.1 / 1 m / black",
+      "config": "usb_c_dc5521_1m_black.json",
+      "family": "usb_c_dc5521"
+    },
+    {
+      "id": "xlr_mf_1m_black",
+      "name": "XLR 3-pin male/female / 1 m / black",
+      "config": "xlr_mf_1m_black.json",
+      "family": "xlr_mf"
+    },
+    {
+      "id": "xlr_mf_2p5m_blue",
+      "name": "XLR 3-pin male/female / 2.5 m / blue",
+      "config": "xlr_mf_2p5m_blue.json",
+      "family": "xlr_mf"
+    },
+    {
+      "id": "xlr_mf_5m_black",
+      "name": "XLR 3-pin male/female / 5 m / black",
+      "config": "xlr_mf_5m_black.json",
+      "family": "xlr_mf"
+    },
+    {
+      "id": "schuko_c13_1m_black",
+      "name": "Schuko to IEC C13 / 1 m / black",
+      "config": "schuko_c13_1m_black.json",
+      "family": "schuko_c13"
+    },
+    {
+      "id": "schuko_c13_2m_black",
+      "name": "Schuko to IEC C13 / 2 m / black",
+      "config": "schuko_c13_2m_black.json",
+      "family": "schuko_c13"
+    },
+    {
+      "id": "schuko_c13_3m_black",
+      "name": "Schuko to IEC C13 / 3 m / black",
+      "config": "schuko_c13_3m_black.json",
+      "family": "schuko_c13"
+    },
+    {
+      "id": "europlug_c7_1m_black",
+      "name": "Europlug to IEC C7 / 1 m / black",
+      "config": "europlug_c7_1m_black.json",
+      "family": "europlug_c7"
+    },
+    {
+      "id": "europlug_c7_1p5m_white",
+      "name": "Europlug to IEC C7 / 1.5 m / white",
+      "config": "europlug_c7_1p5m_white.json",
+      "family": "europlug_c7"
+    },
+    {
+      "id": "europlug_c7_3m_black",
+      "name": "Europlug to IEC C7 / 3 m / black",
+      "config": "europlug_c7_3m_black.json",
+      "family": "europlug_c7"
+    }
+  ]
+}

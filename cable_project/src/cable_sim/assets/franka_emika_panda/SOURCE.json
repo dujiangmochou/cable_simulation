@@ -1,0 +1,30 @@
+{
+  "source_repository": "https://github.com/newton-physics/newton-assets",
+  "source_commit": "f8fb7abcbeba2318814a74f3eeb02780ad7925d6",
+  "note": "Unmodified files required by FR3 URDFs; see README.md and LICENSE.",
+  "sha256": {
+    "LICENSE": "4b25434e6ec2012e28a484f1d7924a0fd1a8bf232c2be2d50d584d299d04d6d6",
+    "README.md": "3d68f328ece69a5c91272f2663bc0ca33e8f82507de902d660f8d6c064ffa443",
+    "meshes/robot_arms/fr3/collision/link0.stl": "dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa",
+    "meshes/robot_arms/fr3/collision/link1.stl": "e41a39a94108fcf56aacff603fc91ec80541f4c1af17b51a0de5617f5566e6d2",
+    "meshes/robot_arms/fr3/collision/link2.stl": "370f7605a0fae3529db169ded50f52f171024aa792d4d773bc84197301f6a039",
+    "meshes/robot_arms/fr3/collision/link3.stl": "0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1",
+    "meshes/robot_arms/fr3/collision/link4.stl": "0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d",
+    "meshes/robot_arms/fr3/collision/link5.stl": "dd17e688c7870e722283525879643d53a74c0024d328b0e14b034b54c8b6c31a",
+    "meshes/robot_arms/fr3/collision/link6.stl": "20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77",
+    "meshes/robot_arms/fr3/collision/link7.stl": "92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c",
+    "meshes/robot_arms/fr3/visual/link0.dae": "3c52a112d1610d645934945b80ea8d9bb3d1635f345098480a33a537bd43224e",
+    "meshes/robot_arms/fr3/visual/link1.dae": "5c5846eabc714aefc82ef051a4d09c4fc1c092bca6258b1290227345dd217fcb",
+    "meshes/robot_arms/fr3/visual/link2.dae": "90a1bd38abdc53d0141719cd8e040f788db337b768a845bb6d53c5c52590498f",
+    "meshes/robot_arms/fr3/visual/link3.dae": "1c7a2a8124e39ad07096c0cce8461b0e650f6752900cfd777bf87c181e81749b",
+    "meshes/robot_arms/fr3/visual/link4.dae": "dd134cf13cdaced2b67739e4d9fe2ca011cc533936397d9f6303fc740424e2a2",
+    "meshes/robot_arms/fr3/visual/link5.dae": "cbcabd369e044eba3f1c2cab84b9ed2ebc1b2f424c6104ad9c5d7410e92fabfe",
+    "meshes/robot_arms/fr3/visual/link6.dae": "907b16fea84931f4881174234065bb647700abf105b432c3ff65360e0ad5cf8b",
+    "meshes/robot_arms/fr3/visual/link7.dae": "b9d05ac502ff269b1323705de811d07a8eb9920ce711b32ee0497bf16b74989b",
+    "meshes/robot_ee/franka_hand_white/collision/hand.stl": "94493e94f30fe940f2c8ca2f155c3bbe67bbff406d3edf5e261670d2f0f6e2ed",
+    "meshes/robot_ee/franka_hand_white/visual/finger.dae": "12c7bc9b55ffd0d1d0e3442d3e213ecc4fbebbced15259a20195af464f871fcd",
+    "meshes/robot_ee/franka_hand_white/visual/hand.dae": "1b50601d3157f810176aba6db7164d6bdb4ec8b6546a8a725baba2fa2a21c58a",
+    "urdf/fr3.urdf": "79f761a5322d64ab6e7c9827d5e57efc593ecffe55522b5bbcc3c700772bd217",
+    "urdf/fr3_franka_hand.urdf": "2a270e19a9b9c7ca5eb62ec9d503d779281605b6bba881f5ac6e8090aa382497"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "axis": "product_id",
+  "splits": {
+    "train": ["usb_ac_usb2_1m_white", "usb_cc_60w_pvc_1m_white", "usb_cc_60w_braided_1m_black"],
+    "held_out": ["cat6_utp_2m_yellow", "cat6_utp_1m_blue"]
+  },
+  "basis": "Hold out Cat6 product presets from USB training presets. This is an authored product split; mechanical values remain uncalibrated estimates. Parameter ranges, random seeds and fixture layouts are not disjoint."
+}

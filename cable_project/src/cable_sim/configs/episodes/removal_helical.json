@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "extends": "removal_benchmark.json",
+  "reference": {
+    "natural_bend_per_m": {"distribution": "constant", "value": 0},
+    "natural_twist_per_m": {"distribution": "constant", "value": 0}
+  },
+  "plastic_history": {
+    "enabled": true,
+    "mode": "bend",
+    "generator": "helical",
+    "shape": null,
+    "bend_radius_m": null,
+    "correlation_length_m": null,
+    "bend_spacing_m": null,
+    "bend_width_m": null,
+    "bend_angle_rad": null,
+    "wavelength_m": null,
+    "plane_variation_rad": null,
+    "radius_m": {"distribution": "uniform", "range": [0.12, 0.35]},
+    "pitch_m": {"distribution": "uniform", "range": [0.01, 0.06]},
+    "handedness": {"distribution": "choice", "values": [-1, 1]},
+    "maximum_joint_angle_rad": 0.7,
+    "clearance_m": 0.001,
+    "max_shape_attempts": 64,
+    "local_variation": {
+      "control_spacing_m": {"distribution": "uniform", "range": [0.3, 0.6]},
+      "radius_ratio": {"distribution": "uniform", "range": [0, 0.1]},
+      "pitch_ratio": {"distribution": "uniform", "range": [0, 0.1]},
+      "axis_ratio": {"distribution": "uniform", "range": [0, 0.05]}
+    },
+    "source": "episode_design",
+    "basis": "Uncalibrated effective residual coils around a large-radius cylinder. Radius, pitch and bounded cubic B-spline variation are task-design ranges, not measured cable parameters. Turn count follows available length. Natural reference is straight and untwisted; material plastic twist is zero. Loaded poses are sampled independently."
+  }
+}

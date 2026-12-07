@@ -1,0 +1,39 @@
+{
+  "asset": "STEP-Clip",
+  "source": "User-supplied Onshape STEP AP242, part clip_rigid",
+  "source_file": "clip_rigid.step",
+  "source_sha256": "88641735aed4da318d17b482408178e8723e1e45b73aae447aba7cac4bc9ca48",
+  "rights": "User-provided CAD; original rights retained. Not an official ManipulationNet asset.",
+  "source_units": "mm",
+  "source_size_mm": [
+    24.700000000000006,
+    19.8,
+    13.2254237271068
+  ],
+  "source_origin_mm": [
+    0.0,
+    0.0,
+    -2.0
+  ],
+  "scale_to_m": 0.001,
+  "mesh": "clip_rigid.npz",
+  "frame": "Original X/Y axes retained; base center X=Y=0, base bottom Z=0; metres, +Z up.",
+  "guide_center_m": [
+    0,
+    0,
+    0.0058
+  ],
+  "guide_axis": 1,
+  "guide_basis": "Inner cylindrical wall radius 3.95 mm at source Z=3.8 mm; base top limits centered jacket radius to 3.8 mm.",
+  "axial_clear_diameter_m": 0.0076,
+  "top_throat_width_m": 0.002447285813158057,
+  "axial_length_m": 0.0065,
+  "base_thickness_m": 0.002,
+  "nominal_wall_m": 0.0005,
+  "mounting": "Fixed flat base placed by local_xy_m. No screw holes or pegs are represented in this CAD.",
+  "tessellation_tolerance_mm": 0.02,
+  "tessellation_angular_tolerance_rad": 0.1,
+  "vertex_count": 1160,
+  "triangle_count": 2316,
+  "physics": "Static concave mesh. Elastic entry and retention forces are not modeled."
+}

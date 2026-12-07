@@ -1,0 +1,13 @@
+{
+  "handle": {
+    "cable_id": "wire_000",
+    "material_s_m": 0,
+    "arm": 0,
+    "mode": "connector",
+    "end": 0
+  },
+  "receiving_arm": 0,
+  "material_s_m": 0.07,
+  "mode": "bare",
+  "timeout_s": 25
+}

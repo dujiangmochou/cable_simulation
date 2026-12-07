@@ -1,0 +1,11 @@
+{
+  "schema_version": 2,
+  "extends": "removal_core.json",
+  "catalog": "cable_templates",
+  "cable": {
+    "product": {
+      "distribution": "choice",
+      "values": ["usb_cc_60w_pvc_1m_white", "usb_ac_usb2_1m_white"]
+    }
+  }
+}

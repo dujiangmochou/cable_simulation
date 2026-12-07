@@ -1,0 +1,475 @@
+{
+  "seed": 20261028,
+  "layout": {
+    "schema_version": 1,
+    "name": "Z routing physical experiment",
+    "board": {
+      "rows": 3,
+      "columns": 3,
+      "part_seam_m": 0.0001,
+      "module_seam_m": 0.0001,
+      "materials": [
+        {
+          "color": [
+            0.25,
+            0.36,
+            0.45
+          ],
+          "roughness": 0.78
+        },
+        {
+          "color": [
+            0.3,
+            0.42,
+            0.5
+          ],
+          "roughness": 0.78
+        }
+      ],
+      "tile_mode": "segment",
+      "offset_xy_m": [
+        0,
+        -0.13
+      ],
+      "segments": [
+        [
+          "board_segment_bottom_left",
+          "board_segment_bottom_right",
+          "board_segment_bottom_right"
+        ],
+        [
+          "board_segment_upper_left",
+          "board_segment_upper_right",
+          "board_segment_upper_right"
+        ],
+        [
+          "board_segment_upper_left",
+          "board_segment_upper_right",
+          "board_segment_upper_right"
+        ]
+      ],
+      "collision": "solid"
+    },
+    "table": {
+      "height_m": 0.76,
+      "thickness_m": 0.035,
+      "margin_m": [
+        0.1999,
+        0.2599
+      ],
+      "material": {
+        "color": [
+          0.71,
+          0.68,
+          0.6
+        ],
+        "roughness": 0.82
+      },
+      "support_material": {
+        "color": [
+          0.16,
+          0.2,
+          0.24
+        ],
+        "roughness": 0.48,
+        "metallic": 0.55
+      },
+      "size_m": [
+        1,
+        1
+      ]
+    },
+    "alignment_material": {
+      "color": [
+        0.6,
+        0.65,
+        0.68
+      ],
+      "roughness": 0.42,
+      "metallic": 0.5
+    },
+    "fixtures": [
+      {
+        "id": "Y1",
+        "type": "y",
+        "module": [
+          0,
+          0
+        ],
+        "local_xy_m": [
+          0.4277144698926978,
+          0.38704872058747664
+        ],
+        "yaw_deg": 16.13782215728881,
+        "height_m": 0,
+        "material": {
+          "color": [
+            0.42,
+            0.4,
+            0.82
+          ],
+          "roughness": 0.58
+        },
+        "contact": {
+          "ke_N_m": 1000,
+          "kd_Ns_m": 15,
+          "friction": 0.35,
+          "gap_m": 0.00015
+        }
+      },
+      {
+        "id": "PEG",
+        "type": "peg",
+        "module": [
+          0,
+          0
+        ],
+        "local_xy_m": [
+          0.1718675270618914,
+          0.1829724599710389
+        ],
+        "yaw_deg": 0.0,
+        "height_m": 0,
+        "material": {
+          "color": [
+            0.78,
+            0.65,
+            0.36
+          ],
+          "roughness": 0.58
+        },
+        "contact": {
+          "ke_N_m": 18000,
+          "kd_Ns_m": 15,
+          "friction": 0.35,
+          "gap_m": 0.00015
+        },
+        "asset": "round_clip_v1"
+      },
+      {
+        "id": "Y2",
+        "type": "y",
+        "module": [
+          0,
+          0
+        ],
+        "local_xy_m": [
+          0.36510000000000004,
+          0.1651
+        ],
+        "yaw_deg": 90.0,
+        "height_m": 0,
+        "material": {
+          "color": [
+            0.42,
+            0.4,
+            0.82
+          ],
+          "roughness": 0.58
+        },
+        "contact": {
+          "ke_N_m": 1000,
+          "kd_Ns_m": 15,
+          "friction": 0.35,
+          "gap_m": 0.00015
+        }
+      }
+    ],
+    "route": {
+      "fixture_ids": [
+        "Y1",
+        "PEG",
+        "Y2"
+      ],
+      "description": "Custom continuous routing target across nine original small board segments; not nine complete four-part boards.",
+      "tail_waypoints_xy_m": []
+    },
+    "cable": {
+      "default_id": "schuko_c13_2m_black",
+      "hold_plugs": false,
+      "presets": [
+        "usb_ac_usb2_1m_white",
+        "usb_cc_60w_braided_1m_black",
+        "hdmi_18gbps_1m_black",
+        "cat6_utp_2m_yellow",
+        "cat6_utp_1m_blue",
+        "schuko_c13_2m_black",
+        "schuko_c13_3m_black"
+      ],
+      "initial_center_xy_m": [
+        0.135,
+        -0.225
+      ],
+      "initial_surface": "board",
+      "initial_clearance_m": 0.045,
+      "short_center_xy_m": [
+        0,
+        -0.08
+      ],
+      "short_yaw_deg": 35
+    },
+    "display": {
+      "reference_assets": false,
+      "fixture_ids": false,
+      "frames": false,
+      "collision": false,
+      "camera": "oblique",
+      "module_labels": false,
+      "title": false
+    },
+    "notes": [
+      "Use user-supplied clip_Xiaolong_v1 for C guides, round_clip_v1 for pegs, and clip_support_v1 for base supports where present. Original STL dimensions and full collision meshes are retained. Place replacement feet by local_xy_m; no legacy wire adapter is attached to the new support. The new peg stem radius is 15 mm; loaded wrap goals use its measured size."
+    ],
+    "arms": [],
+    "simulation": {
+      "target_substeps": 32,
+      "target_iterations": 32
+    }
+  },
+  "robot_bases_m": [
+    [
+      -0.3,
+      0.35,
+      0.77
+    ],
+    [
+      0.3,
+      0.35,
+      0.77
+    ]
+  ],
+  "socket_position_m": [
+    0.23,
+    -0.205,
+    0.78935
+  ],
+  "peg_exit_offset_xy_m": [
+    0.24,
+    -0.055
+  ],
+  "y1_grip_distances_m": {
+    "helper": 0.115,
+    "main": 0.035
+  },
+  "y1_transfer_mid_offset_m": [
+    0,
+    -0.04,
+    0
+  ],
+  "start_fixed": false,
+  "status": "fixture_v1_geometry_updated_physical_trajectory_requires_revalidation",
+  "strict_z_shape_required": false,
+  "helper_initial_above_board_m": [
+    0.11371702871774456,
+    0.06497851476555651,
+    0.065
+  ],
+  "pregrasp_start": true,
+  "helper_initial_yaw_deg": -73.8621778427112,
+  "helper_initial_opening_m": 0.004,
+  "helper_y1_entry_local_m": [
+    0,
+    0.05,
+    0.02
+  ],
+  "helper_retreat_start_s": 7.0,
+  "main_y1_goal_above_board_m": [
+    0.19137038812201362,
+    -0.172288668474158,
+    0.02
+  ],
+  "main_grasp_local_z_m": -0.009,
+  "lower_draw_height_m": 0.055,
+  "pickup_duration_s": 2.0,
+  "insertion_regrasp": true,
+  "routing_object_servo": false,
+  "regrasp_at_trajectory_s": [
+    44.0
+  ],
+  "main_route_yaw_deg": [
+    [
+      2,
+      0
+    ],
+    [
+      4,
+      -73.86217784
+    ],
+    [
+      7,
+      -73.86217784
+    ],
+    [
+      10,
+      -165
+    ],
+    [
+      12,
+      -150
+    ],
+    [
+      14,
+      -150
+    ],
+    [
+      17,
+      -150
+    ],
+    [
+      20,
+      -150
+    ],
+    [
+      21,
+      -125
+    ],
+    [
+      23,
+      -70
+    ],
+    [
+      26,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "main_finger_target_m": 0.0007,
+  "main_pickup_axial_m": -0.0085,
+  "main_pickup_opening_m": 0.006,
+  "main_close_duration_s": 4.0,
+  "main_finger_damping_Ns_m": 20,
+  "helper_finger_damping_Ns_m": 34,
+  "rigid_contact_max": 1024,
+  "main_grasp_local_m": [
+    0,
+    0,
+    -0.009
+  ],
+  "main_peg_radial_heading": true,
+  "y_retention_mode": "tension_lowering",
+  "rod_contact_stiffness_N_m": 1000,
+  "require_straight_y": true,
+  "helper_retreat_duration_s": 12,
+  "main_finger_stiffness_N_m": 3500,
+  "main_grasp_tilt_deg": 0,
+  "press_tcp_height_m": 0.0107,
+  "main_y2_press_offset_m": 0.13,
+  "initialization": {
+    "kind": "random_spatial_bights",
+    "length_m": 1.123,
+    "center_xy_m": [
+      0,
+      -0.13
+    ],
+    "release_clearance_m": 0.04,
+    "start_policy": "settle_with_main_grasp",
+    "sampling_segments": 96
+  },
+  "helper_finger_stiffness_N_m": 10000,
+  "helper_finger_target_m": 0.0002,
+  "cable_contact_core": {
+    "radius_m": 0.00145,
+    "stiffness_N_m": 18000,
+    "interpretation": "Concentric inner bundle contact; outer radius2.2mm allows0.75mm jacket compression before core engagement; mass/inertia unchanged. Estimate, not measured solid deformation."
+  },
+  "main_clear_tail": true,
+  "socket_regrasp": true,
+  "socket_regrasp_clearance_m": 0.035,
+  "socket_final_depth_m": 0.0064,
+  "socket_servo_max_correction_m": 0.035,
+  "socket_servo_integral_limit_m": 0.045,
+  "maintain_press_tension": true,
+  "press_tension_target_N": 6.0,
+  "added_fixture_hardware": false,
+  "helper_grip_depth_m": 0.007,
+  "socket_board_regrasp": false,
+  "socket_board_grasp_z_m": -0.008,
+  "y_entry_center_height_m": 0.0145,
+  "separate_grasp_color_domains": true,
+  "main_reverse_pickup": true,
+  "y1_axial_feed_distance_m": 0.18,
+  "peg_plug_headings_deg": {
+    "peg_approach": 32,
+    "peg_left": 32,
+    "peg_below": 60,
+    "peg_exit": 167
+  },
+  "peg_durations_s": {
+    "peg_approach": 8,
+    "peg_left": 5,
+    "peg_below": 5,
+    "peg_exit": 12
+  },
+  "y_contact_resolution": {
+    "reference_segment_length_m": 0.011697916666666667,
+    "reference_pair_stiffness_N_m": 1000
+  },
+  "peg_plug_height_m": 0.018,
+  "peg_servo_max_correction_m": 0.005,
+  "peg_servo_max_lift_correction_m": 0.015,
+  "peg_exit_elbow_planning_upper_rad": -0.5,
+  "peg_exit_servo_max_correction_m": 0.01,
+  "main_load_compensation_gain": 0.8,
+  "main_load_compensation_max_N": 15.0,
+  "helper_load_compensation_gain": 0.8,
+  "helper_load_compensation_max_N": 15.0,
+  "socket_slack_feed": {
+    "enabled": true,
+    "lateral_offset_m": 0.075,
+    "height_above_board_m": 0.012,
+    "duration_s": 8.0
+  },
+  "socket_partial_depth_m": 0.0022,
+  "initial_upstream_tidy": {
+    "enabled": true,
+    "material_index": 7,
+    "pickup_opening_m": 0.005,
+    "wire_target_xy_m": [
+      -0.2,
+      0.075
+    ],
+    "interpretation": "Real auxiliary-jaw pickup and placement before Y1; regrasp and low-load physical feed during PEG routing. Release before Y2, never attach or freeze the free end."
+  },
+  "y2_helper_before_head_m": 0.16415104166666666,
+  "y2_grip_distances_m": {
+    "main": 0.105,
+    "helper": 0.055
+  },
+  "y2_main_outward_limit_m": 0.03,
+  "main_finger_closing_bias_N": 15.0,
+  "main_finger_bias_limit_N": 15.0,
+  "main_finger_bias_ramp_s": 1.5,
+  "main_grasp_force_basis": {
+    "manual_url": "https://download.franka.de/documents/220010_Product%20Manual_Franka%20Hand_1.2_EN.pdf",
+    "manual_continuous_grasp_force_range_N": [
+      30,
+      70
+    ],
+    "nominal_combined_jaw_force_N": 60,
+    "interpretation": "Nominal30N/jaw, combined60N. Original implicit3500N/m finger PD plus15N bounded closing force bias per jaw. Actual normal loads recorded; native implicit drive has no hard total-effort saturation. No material/contact stiffness change."
+  },
+  "y1_press_tension_relaxation_speed_m_s": 0.0,
+  "y1_press_main_tail_pitch_deg": 5,
+  "y1_press_main_tcp_height_m": 0.011,
+  "y2_helper_preparation_joints": [
+    2.7437000274658203,
+    1.250466227531433,
+    -2.5435473918914795,
+    -2.9937078952789307,
+    0.5778015851974487,
+    1.7699944972991943,
+    -1.101056456565857,
+    0.03500000014901161,
+    0.03500000014901161
+  ],
+  "y2_main_hand_rotation_xyzw": [
+    0.9982623817480103,
+    0.005721131291999217,
+    0.05861273493346475,
+    0.001613846373611727
+  ],
+  "peg_sleeve_radius_m": 0.015
+}

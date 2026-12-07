@@ -1,0 +1,835 @@
+{
+  "schema_version": 1,
+  "max_attempts": 256,
+  "table_height_m": 0.75,
+  "hold_seconds": 0.5,
+  "robots": {
+    "enabled": true,
+    "routing_mount_clearance_m": 0.05,
+    "joint_speed_rad_s": 0.8,
+    "finger_speed_m_s": 0.03,
+    "max_ik_position_error_m": 0.005,
+    "cross_arm_penetration_limit_m": 0.001,
+    "routing_camera_offset_m": [
+      1.25,
+      -1.4,
+      0.25
+    ],
+    "removal_camera_offset_m": [
+      0.45,
+      -2.4,
+      0.0
+    ],
+    "source": "Existing compact_dual_arm routing mounts and front-mounted dual_franka_tangled_cut rig. Original Franka URDF, IK and finger contacts are reused.",
+    "basis": "Installation dimensions are visual estimates, not measured calibration. Routing uses nine individual CAD segments in a 3 x 3 array; rear mounts leave the board clear. Removal table widens to support the collection region.",
+    "units": "Mount clearance, camera offsets and residual/penetration limits: m; joint speed: rad/s; finger speed: m/s. Camera offsets shift sampled x, y and table-relative height around the corresponding original workcell view."
+  },
+  "simulation": {
+    "segments_per_m": 48,
+    "substeps": 24,
+    "iterations": 12,
+    "drop_seconds_per_wire": 0.7,
+    "settle_seconds": 1.0,
+    "max_settle_seconds": 8.0,
+    "max_penetration_m": 0.002,
+    "max_speed_m_s": 0.12,
+    "max_angular_speed_rad_s": 20.0,
+    "maximum_initial_material_height_m": 0.18,
+    "release_clearance_m": 0.035,
+    "routing_rest": {
+      "window_s": 4.0,
+      "max_seconds": 120.0,
+      "max_displacement_m": 2e-05,
+      "max_rotation_rad": 0.002,
+      "max_frame_speed_m_s": 0.0005,
+      "consecutive_windows": 2
+    },
+    "routing_iterations": 32,
+    "routing_contact_matching": "sticky",
+    "routing_contact_history": true,
+    "routing_contact_history_retention": 1.0
+  },
+  "difficulty": {
+    "simple": {
+      "fixture_count": 3,
+      "route_fixtures": 2,
+      "background_wires": 0,
+      "wire_count": 3,
+      "coil_turns": [
+        0.65,
+        0.85
+      ],
+      "cut_budget": 2,
+      "fixture_count_range": [
+        2,
+        3
+      ],
+      "route_fixtures_range": [
+        2,
+        2
+      ],
+      "wire_count_range": [
+        3,
+        3
+      ],
+      "background_wires_range": [
+        0,
+        0
+      ]
+    },
+    "medium": {
+      "fixture_count": 5,
+      "route_fixtures": 3,
+      "background_wires": 0,
+      "wire_count": 3,
+      "coil_turns": [
+        0.9,
+        1.15
+      ],
+      "cut_budget": 3,
+      "fixture_count_range": [
+        4,
+        6
+      ],
+      "route_fixtures_range": [
+        2,
+        3
+      ],
+      "wire_count_range": [
+        3,
+        4
+      ],
+      "background_wires_range": [
+        0,
+        0
+      ]
+    },
+    "complex": {
+      "fixture_count": 8,
+      "route_fixtures": 4,
+      "background_wires": 0,
+      "wire_count": 5,
+      "coil_turns": [
+        1.25,
+        1.6
+      ],
+      "cut_budget": 5,
+      "fixture_count_range": [
+        7,
+        9
+      ],
+      "route_fixtures_range": [
+        3,
+        4
+      ],
+      "wire_count_range": [
+        5,
+        6
+      ],
+      "background_wires_range": [
+        0,
+        0
+      ]
+    }
+  },
+  "cable": {
+    "product": {
+      "distribution": "choice",
+      "unit": "1",
+      "source": "product_preset",
+      "basis": "Existing catalog.json and per-product provenance; connector combinations and surface finish are conditioned on product.",
+      "values": [
+        "usb_ac_usb2_1m_white",
+        "usb_cc_60w_pvc_1m_white",
+        "usb_cc_60w_braided_1m_black",
+        "hdmi_18gbps_1m_black",
+        "cat6_utp_2m_yellow",
+        "cat6_utp_1m_blue",
+        "schuko_c13_2m_black",
+        "schuko_c13_3m_black"
+      ]
+    },
+    "cross_section": "circular",
+    "length_scale": {
+      "distribution": "uniform",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        0.8,
+        2.8
+      ]
+    },
+    "diameter_scale": {
+      "distribution": "uniform",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        0.92,
+        1.08
+      ]
+    },
+    "density_scale": {
+      "distribution": "uniform",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        0.9,
+        1.1
+      ]
+    },
+    "rigidity_scale": {
+      "distribution": "log_uniform",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        0.8,
+        1.25
+      ]
+    },
+    "damping_scale": {
+      "distribution": "uniform",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        0.8,
+        1.2
+      ]
+    },
+    "plug_scale": {
+      "distribution": "uniform",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        0.97,
+        1.03
+      ]
+    },
+    "relief_length_scale": {
+      "distribution": "uniform",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        0.9,
+        1.1
+      ]
+    },
+    "friction": {
+      "distribution": "uniform",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        0.4,
+        0.7
+      ]
+    },
+    "roughness": {
+      "distribution": "uniform",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        0.45,
+        0.85
+      ]
+    },
+    "metallic": {
+      "distribution": "uniform",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        0.0,
+        0.08
+      ]
+    },
+    "color": {
+      "distribution": "choice",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "values": [
+        [
+          0.035,
+          0.04,
+          0.045
+        ],
+        [
+          0.85,
+          0.86,
+          0.82
+        ],
+        [
+          0.9,
+          0.65,
+          0.06
+        ],
+        [
+          0.07,
+          0.24,
+          0.65
+        ],
+        [
+          0.65,
+          0.12,
+          0.06
+        ]
+      ]
+    },
+    "plug_color": {
+      "distribution": "choice",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "values": [
+        [
+          0.035,
+          0.04,
+          0.045
+        ],
+        [
+          0.65,
+          0.66,
+          0.64
+        ],
+        [
+          0.07,
+          0.24,
+          0.65
+        ]
+      ]
+    }
+  },
+  "reference": {
+    "base_shear_stretch": [
+      0,
+      0,
+      1
+    ],
+    "base_strain_source": "fixed model capability; nonunit base strain is rejected",
+    "natural_bend_per_m": {
+      "distribution": "uniform",
+      "unit": "1/m",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        -0.2,
+        0.2
+      ]
+    },
+    "natural_twist_per_m": {
+      "distribution": "uniform",
+      "unit": "rad/m",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        -0.2,
+        0.2
+      ]
+    }
+  },
+  "plasticity": {
+    "mode": "off",
+    "yield_curvature_per_m": [
+      20,
+      20,
+      20
+    ],
+    "hardening": [
+      0.05,
+      0.05,
+      0.05
+    ],
+    "initial_plastic_curvature_per_m": [
+      0,
+      0,
+      0
+    ]
+  },
+  "plasticity_source": "Uncalibrated solver parameters. Set mode to bend or bend-twist to enable; all cables share the solver mode. Initial history is independent of natural curvature and loaded prestrain.",
+  "plastic_history": {
+    "enabled": true,
+    "scenes": [
+      "removal"
+    ],
+    "mode": "bend",
+    "shape": {
+      "distribution": "choice",
+      "values": [
+        "irregular",
+        "coil",
+        "kinked"
+      ]
+    },
+    "bend_radius_m": {
+      "distribution": "uniform",
+      "range": [
+        0.12,
+        0.35
+      ],
+      "unit": "m"
+    },
+    "correlation_length_m": {
+      "distribution": "uniform",
+      "range": [
+        0.12,
+        0.4
+      ],
+      "unit": "m"
+    },
+    "bend_spacing_m": {
+      "distribution": "uniform",
+      "range": [
+        0.22,
+        0.45
+      ],
+      "unit": "m"
+    },
+    "bend_width_m": {
+      "distribution": "uniform",
+      "range": [
+        0.08,
+        0.14
+      ],
+      "unit": "m"
+    },
+    "bend_angle_rad": {
+      "distribution": "uniform",
+      "range": [
+        0.35,
+        0.75
+      ],
+      "unit": "rad"
+    },
+    "wavelength_m": {
+      "distribution": "uniform",
+      "range": [
+        0.35,
+        1.0
+      ],
+      "unit": "m"
+    },
+    "plane_variation_rad": {
+      "distribution": "uniform",
+      "range": [
+        0.0,
+        0.5
+      ],
+      "unit": "rad"
+    },
+    "source": "simulation_estimate",
+    "basis": "Choose irregular, coil or kinked residual plastic curvature with equal probability per cable, then sample that mode's parameters. Qualitative photo-inspired simulation ranges, not measured material data. Sampling uses its own RNG and never changes the loaded nodes or frames. Enables bend plasticity for removal; disable to retain the base material settings. No permanent stretch or shear is sampled."
+  },
+  "initialization": {
+    "axial_prestrain": {
+      "distribution": "uniform",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        0,
+        0.002
+      ]
+    },
+    "twist_rad": {
+      "distribution": "uniform",
+      "unit": "rad",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        -0.3,
+        0.3
+      ]
+    },
+    "placement_order": {
+      "distribution": "permutation",
+      "unit": "cable index",
+      "source": "simulation_estimate",
+      "basis": "Episode design interval; not manufacturer measurements."
+    },
+    "routing_xy_center_range_m": [
+      [
+        -0.12,
+        0.12
+      ],
+      [
+        -0.19,
+        -0.13
+      ]
+    ],
+    "routing_release_clearance_m": 0.002,
+    "removal_xy_center_range_m": [
+      [
+        -0.045,
+        0.045
+      ],
+      [
+        -0.15,
+        -0.09
+      ]
+    ],
+    "removal_placement_height_step_m": 0.06,
+    "removal_shape": {
+      "fold_length_range_m": [
+        0.55,
+        0.85
+      ],
+      "loading_rise_per_m_range": [
+        0.07,
+        0.13
+      ],
+      "clearance_m": 0.003,
+      "max_shape_attempts": 128,
+      "source": "simulation_estimate",
+      "basis": "Visual design inspired by pocket-tangled earphone photographs, not measured physical parameters. Uniform ranges: fold length [m], loading rise [m per m cable]. A persistent walk with curvature bounded by max(45 mm, 4 cable radii) follows random interior waypoints, reverses bending direction, and has monotone loading height. Discrete-cell and conservative plug clearance are checked before sequential gravity/contact deposition. No centerline flattening or certified knot claim. Uniform waypoint travel budgets [m] prevent repeated orbits of unreachable waypoints; per-waypoint curvature scale [1] varies bight size while respecting the minimum radius.",
+      "visual_references": [
+        "https://www.e-earphone.jp/blogs/feature/earphone_karamase",
+        "https://www.awesomeinventions.com/images-totally-relatable/"
+      ],
+      "minimum_bend_radius_m": 0.045,
+      "waypoint_max_travel_range_m": [
+        0.14,
+        0.25
+      ],
+      "turn_curvature_scale_range": [
+        0.55,
+        1.0
+      ]
+    },
+    "placement_height_step_m": 0.13,
+    "source": "Uncalibrated physical preparation in metres and seconds. Routing uses planar loaded coils. Removal uses looser spatial bights in separated loading volumes, sequential gravity deposition, then bounded local lift/carry/release actions. These temporary material grasps prepare the scene, not a validated Franka task execution. Endpoints are never extended or exposed artificially. Before each removal release, a still-held loading volume is lowered into the empty space above the deposited pile, with 0.035 m clearance plus conservative 0.06 m body margins; this placement and translation are logged. Gravity/contact dynamics start at release. This bounds drop height independently of cable count.",
+    "mixing": {
+      "rounds": 2,
+      "fraction_range": [
+        0.18,
+        0.82
+      ],
+      "lift_range_m": [
+        0.09,
+        0.14
+      ],
+      "offset_m": 0.065,
+      "maximum_carry_m": 0.18,
+      "speed_m_s": 0.28,
+      "release_settle_seconds": 0.18,
+      "minimum_mixed_pairs": 2,
+      "source": "simulation_estimate",
+      "basis": "A multi-cable adaptation of local physical pick-place perturbations described in Grannen et al. (CoRL 2020/Proceedings 2021), not a port of their knot-tying trajectories. Metres, seconds and m/s; fractions uniform over material length. A moving, critically damped spring acts on one cell with force limited to min(2 N, 3 times the cable-body weight); every material body remains dynamic and its rotation is free. Requested and reached paths are saved. Stiffness [N/m], damping ratio [1], force [N] are uncalibrated simulation estimates. Crossing order is a spatial mixing proxy, not a knot certificate. At most 12 seeded actions are selected without replacement from the full two-round plan for larger piles; small piles keep every action.",
+      "reference_code": "https://github.com/priyasundaresan/blender-rope-sim/blob/8db7e5d232e48d6e7187d5b5343bf6b440fdef26/knots.py",
+      "reference_paper": "https://proceedings.mlr.press/v155/grannen21a.html",
+      "maximum_actions": 12,
+      "control": "force_limited",
+      "stiffness_n_m": 15.0,
+      "damping_ratio": 1.0,
+      "maximum_force_n": 2.0
+    }
+  },
+  "removal": {
+    "target_count": 1,
+    "collection_right_m": -0.2,
+    "allowed_cut_intervals_fraction": [
+      [
+        0.06,
+        0.94
+      ]
+    ],
+    "constraints": [],
+    "allowed_fixed_remnant_m": 0,
+    "constraint_policy": "Optional fixed_endpoint pins the selected settled plug. Socket insertion and post constraints require authored fixture integration and are rejected here.",
+    "collection_left_m": {
+      "distribution": "uniform",
+      "range": [
+        -0.72,
+        -0.68
+      ],
+      "unit": "m",
+      "source": "simulation_estimate",
+      "basis": "Left edge of the collection region, opposite the pile, within the original grasp arm's working side. Right edge is collection_right_m [m]. Simulation layout estimate."
+    },
+    "collection_center_y_m": {
+      "distribution": "uniform",
+      "range": [
+        -0.03,
+        0.03
+      ],
+      "unit": "m",
+      "source": "simulation_estimate",
+      "basis": "Episode design interval; not manufacturer measurements."
+    },
+    "wire_count": {
+      "distribution": "truncated_normal_integer",
+      "range": [
+        3,
+        40
+      ],
+      "mean": 11.395191967144617,
+      "standard_deviation": 9.400365676248038,
+      "unit": "cables",
+      "source": "calculated_episode_design",
+      "basis": "Gaussian truncated to [2.5,40.5], then rounded to the nearest integer. Parameters fitted to requested probabilities: 3-9 cables 0.30, 10-20 cables 0.50, 21-40 cables 0.20. These are episode sampling choices, not measured cable properties. Overrides difficulty wire_count and wire_count_range for removal only. Changing bounds or Gaussian parameters changes band probabilities; update batch_bands accordingly.",
+      "batch_bands": [
+        {
+          "range": [
+            3,
+            9
+          ],
+          "probability": 0.3
+        },
+        {
+          "range": [
+            10,
+            20
+          ],
+          "probability": 0.5
+        },
+        {
+          "range": [
+            21,
+            40
+          ],
+          "probability": 0.2
+        }
+      ]
+    }
+  },
+  "environment": {
+    "table_color": {
+      "distribution": "choice",
+      "unit": "1",
+      "source": "visual_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "values": [
+        [
+          0.85,
+          0.85,
+          0.82
+        ],
+        [
+          0.46,
+          0.4,
+          0.31
+        ],
+        [
+          0.22,
+          0.25,
+          0.28
+        ]
+      ]
+    },
+    "table_roughness": {
+      "distribution": "uniform",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        0.65,
+        0.9
+      ]
+    },
+    "background": {
+      "distribution": "choice",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "values": [
+        [
+          0.18,
+          0.21,
+          0.25
+        ],
+        [
+          0.4,
+          0.42,
+          0.45
+        ]
+      ]
+    },
+    "light_color": {
+      "distribution": "choice",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "values": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0.94,
+          0.85
+        ],
+        [
+          0.87,
+          0.94,
+          1
+        ]
+      ]
+    },
+    "exposure": {
+      "distribution": "uniform",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        1.0,
+        1.4
+      ]
+    },
+    "light_direction": {
+      "distribution": "choice",
+      "unit": "1",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "values": [
+        [
+          0.3,
+          -0.5,
+          0.8
+        ],
+        [
+          -0.4,
+          -0.3,
+          0.85
+        ]
+      ]
+    }
+  },
+  "camera": {
+    "x_m": {
+      "distribution": "uniform",
+      "unit": "m",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        -0.08,
+        0.08
+      ]
+    },
+    "y_m": {
+      "distribution": "uniform",
+      "unit": "m",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        -0.3,
+        -0.15
+      ]
+    },
+    "height_m": {
+      "distribution": "uniform",
+      "unit": "m",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        0.95,
+        1.15
+      ]
+    },
+    "fov_deg": {
+      "distribution": "uniform",
+      "unit": "degree",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "range": [
+        43.0,
+        49.0
+      ]
+    },
+    "resolution_px": {
+      "distribution": "constant",
+      "unit": "px",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "value": 768
+    },
+    "near_m": {
+      "distribution": "constant",
+      "unit": "m",
+      "source": "simulation_estimate",
+      "basis": "Uncalibrated episode variation around the selected product; not manufacturer measurements.",
+      "value": 0.01
+    }
+  },
+  "capability_limits": {
+    "cross_section": "Circular collision and sweep only. Unsupported values are rejected.",
+    "surface": "PVC/TPE rubber and braided rendering inherited from the selected product.",
+    "material_sources": "Original provenance retained. Every sampled variant is a simulation estimate; mass = line density * length plus separately scaled plugs.",
+    "initialization": "Removal: nonintersecting loading shapes, gravity deposition, then local physical bight pick-place mixing. Require contacts and mixed spatial over/under ordering, reject unstable or penetrating states. Mixing proxies do not certify knot type or mechanical inseparability.",
+    "reference_validation": "Geometry candidates never imply robot execution. A replay must pass the task monitor before reference_execution can become passed.",
+    "minimum_bend_radius": "4 cable radii, checked on sampled target with a discrete circumcircle estimate; simulation heuristic, not manufacturer rating."
+  },
+  "fixture_sampling": {
+    "type": {
+      "distribution": "choice",
+      "values": [
+        "peg",
+        "c",
+        "u",
+        "y",
+        "base"
+      ],
+      "unit": "fixture",
+      "source": "simulation_estimate",
+      "basis": "Episode design interval; not manufacturer measurements."
+    },
+    "yaw_deg": {
+      "distribution": "choice",
+      "values": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "unit": "degree",
+      "source": "simulation_estimate",
+      "basis": "Episode design interval; not manufacturer measurements."
+    },
+    "hole_x": {
+      "distribution": "uniform_integer",
+      "range": [
+        6,
+        12
+      ],
+      "unit": "grid index",
+      "source": "CAD_grid",
+      "basis": "Episode design interval; not manufacturer measurements."
+    },
+    "hole_y": {
+      "distribution": "uniform_integer",
+      "range": [
+        6,
+        8
+      ],
+      "unit": "grid index",
+      "source": "CAD_grid",
+      "basis": "Episode design interval; not manufacturer measurements."
+    },
+    "module": {
+      "distribution": "permutation",
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "unit": "module",
+      "source": "simulation_estimate",
+      "basis": "Episode design interval; not manufacturer measurements."
+    },
+    "operation_margin_m": 0.025
+  }
+}

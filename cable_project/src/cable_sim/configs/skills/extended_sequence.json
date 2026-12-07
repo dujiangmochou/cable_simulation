@@ -1,0 +1,77 @@
+[
+  {
+    "skill": "GraspCable",
+    "role": "preparation",
+    "goal": {
+      "cable_id": "wire_000",
+      "material_s_m": 0,
+      "arm": 0,
+      "mode": "connector",
+      "end": 0
+    }
+  },
+  {
+    "skill": "PullCable",
+    "goal": {
+      "handle": "$previous",
+      "direction": [
+        0,
+        -0.8,
+        0.6
+      ],
+      "distance_m": 0.08,
+      "speed_m_s": 0.025,
+      "load_limit_N": 3,
+      "timeout_s": 18
+    }
+  },
+  {
+    "skill": "PullCable",
+    "role": "cut_clearance_preparation",
+    "goal": {
+      "handle": "$previous",
+      "direction": [
+        0.4,
+        -0.6,
+        0.7
+      ],
+      "distance_m": 0.15,
+      "speed_m_s": 0.025,
+      "load_limit_N": 3,
+      "timeout_s": 18
+    }
+  },
+  {
+    "skill": "CutCable",
+    "goal": {
+      "handle": "$previous",
+      "interval_m": [
+        0.05,
+        0.13
+      ],
+      "timeout_s": 45
+    }
+  },
+  {
+    "skill": "PullCable",
+    "goal": {
+      "handle": "$previous",
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "distance_m": 0.03,
+      "load_limit_N": 3
+    }
+  },
+  {
+    "skill": "PlaceCable",
+    "goal": {
+      "handle": "$previous",
+      "basket_id": "collection",
+      "speed_m_s": 0.08,
+      "timeout_s": 60
+    }
+  }
+]

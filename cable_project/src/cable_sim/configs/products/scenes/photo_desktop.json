@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "name": "Photo-inspired desktop equipment and product cables",
+  "source_status": "photo_estimate",
+  "reference_images": ["references/photo_2.jpg", "references/photo_3.jpg"],
+  "device_identity": "Unconfirmed; no device CAD located in this repository",
+  "connection_state": "Display layout; no port assembly constraints",
+  "cable_ids": ["startech_usb2ac1m", "startech_usb2cc1m", "startech_usb2cc1mncbr", "clicktronic_70301", "startech_cat6utp1myl", "startech_cat6utp1mbl", "startech_pxt101eur", "brennenstuhl_1168430"],
+  "devices": [
+    {"id": "host", "geometry": "existing box_mesh", "center_m": [-0.78, 0.32, 0.08], "half_extents_m": [0.24, 0.16, 0.075], "color": [0.055, 0.065, 0.08]},
+    {"id": "adapter", "geometry": "existing box_mesh", "center_m": [0, 0.40, 0.05], "half_extents_m": [0.15, 0.07, 0.045], "color": [0.07, 0.075, 0.085]},
+    {"id": "power_strip", "geometry": "existing box_mesh and SocketAsset Schuko", "center_m": [0.72, 0.30, 0.04], "half_extents_m": [0.24, 0.065, 0.035], "color": [0.04, 0.05, 0.06]}
+  ],
+  "notes": "Dimensions and appearance are estimates. Reuse exact device assets here if supplied later. All cables instantiate the product library and preserve their own mechanics and provenance."
+}

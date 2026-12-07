@@ -1,0 +1,727 @@
+{
+  "schema_version": 1,
+  "query_date": "2026-10-28",
+  "selection_basis": "Representative desktop, peripheral, audio and European power cables; editorial selection from manufacturer catalogs, not a sales ranking.",
+  "sources": {
+    "usb_cc": {
+      "title": "StarTech USB2CC1M",
+      "url": "https://media.startech.com/cms/pdfs/usb2cc1m_datasheet.pdf",
+      "facts": "USB-C/C, 1 m, 36 g, black, PVC, 22/30 AWG, USB 2.0, 60 W; cable OD not stated."
+    },
+    "usb_braid": {
+      "title": "StarTech USB2CC1MNCBR",
+      "url": "https://media.startech.com/cms/pdfs/usb2cc1mncbr_datasheet.pdf",
+      "facts": "USB-C/C, 1 m, 34 g, 4.5 mm OD, black, TPE/nylon, 23/28 AWG, 60 W, USB 2.0; no DP Alt Mode."
+    },
+    "usb_fast": {
+      "title": "StarTech USB31CC1M",
+      "url": "https://media.startech.com/cms/pdfs/usb31cc1m_datasheet.pdf",
+      "facts": "USB-C/C, 1 m, 48 g, black, PVC, USB 10 Gbps, 60 W; cable OD not stated."
+    },
+    "usb_ac": {
+      "title": "StarTech USB2AC1M",
+      "url": "https://media.startech.com/cms/pdfs/usb2ac1m_datasheet.pdf",
+      "facts": "USB-A/C, 1 m, 41 g, black, PVC, 20/28 AWG, USB 2.0; cable OD not stated."
+    },
+    "usb_ab": {
+      "title": "StarTech USB2HAB2M",
+      "url": "https://media.startech.com/cms/pdfs/usb2hab2m_datasheet.pdf",
+      "facts": "USB-A/B, 2 m, 76.5 g, 4.5 mm OD, black, PVC, 24/28 AWG, USB 2.0."
+    },
+    "usb_cb": {
+      "title": "StarTech USB2CB1M",
+      "url": "https://media.startech.com/cms/pdfs/usb2cb1m_datasheet.pdf",
+      "facts": "USB-C/B, 1 m, 27 g, black, PVC, USB 2.0; OD and AWG not stated."
+    },
+    "hdmi": {
+      "title": "StarTech HDMI2-CABLE-4K60-2M",
+      "url": "https://media.startech.com/cms/pdfs/hdmi2-cable-4k60-2m_datasheet.pdf",
+      "facts": "HDMI Type-A/A, 2 m, 95 g, 6 mm OD, black, TPE, 30 AWG, 18 Gbps, 4K60."
+    },
+    "dp": {
+      "title": "StarTech DISPL2M",
+      "url": "https://media.startech.com/cms/pdfs/displ2m_datasheet.pdf",
+      "facts": "Full-size DP/DP, 2 m, 146 g, 7.3 mm OD, black, PVC, 28 AWG, latching DP 1.2."
+    },
+    "usb_dp": {
+      "title": "StarTech CDP2DPMM1MB",
+      "url": "https://media.startech.com/cms/pdfs/cdp2dpmm1mb_datasheet.pdf",
+      "facts": "USB-C to DP, 1 m, 34 g, black, 4K60 DP 1.2; requires source DP Alt Mode, no PD pass-through; OD not stated."
+    },
+    "cat6": {
+      "title": "StarTech CAT6UTP1MBL",
+      "url": "https://media.startech.com/cms/pdfs/cat6utp1mbl_datasheet.pdf",
+      "facts": "RJ45/RJ45, 1 m, 47 g, 6 mm OD, blue PVC, 24 AWG stranded copper, four UTP pairs."
+    },
+    "cat6a": {
+      "title": "StarTech NLBK-2M-CAT6A-PATCH",
+      "url": "https://media.startech.com/cms/pdfs/nlbk-2m-cat6a-patch_datasheet.pdf",
+      "facts": "RJ45/RJ45, 2 m, 80 g, 5.7 mm OD, black LSZH, 27 AWG, S/FTP, 500 MHz, 10 Gbps."
+    },
+    "trs": {
+      "title": "StarTech MU6MMS",
+      "url": "https://media.startech.com/cms/pdfs/mu6mms_datasheet.pdf",
+      "facts": "3.5 mm TRS male/male, nominal 1.8 m, 25 g, 3 mm OD, black PVC, 28 AWG."
+    },
+    "dc_a": {
+      "title": "Delock 82197",
+      "url": "https://cdn-reichelt.de/documents/datenblatt/E910/DELOCK_82197_DB_EN.pdf",
+      "facts": "Manufacturer-authored PDF hosted by distributor: USB-A to 5.5 x 2.1 mm DC male, approximately 1 m including connectors, 5 V, centre positive; OD and mass unavailable."
+    },
+    "dc_c": {
+      "title": "Delock 85397",
+      "url": "https://cdn-reichelt.de/documents/datenblatt/E910/DELOCK_85397_DB-EN.pdf",
+      "facts": "Manufacturer-authored PDF hosted by distributor: USB-C to 5.5 x 2.1 mm DC male, 1 m including connectors, 24 AWG, 5 V/1.5 A, centre positive, 5.1 kohm resistor; no higher-voltage PD trigger."
+    },
+    "xlr_bulk": {
+      "title": "Cordial CMK 222",
+      "url": "https://www.cordial-cables.com/en/products/cmk-222",
+      "facts": "Bulk microphone cable: PVC, 6.4 mm OD, 53 g/m, two 0.22 mm2 cores (24 AWG), copper spiral shield; available black/blue and other colours."
+    },
+    "xlr_lengths": {
+      "title": "Cordial CCM FM",
+      "url": "https://www.cordial-cables.com/en/products/ccm-fm",
+      "facts": "XLR 3-pin female/male assembled cable; catalog lengths include 1, 2.5 and 5 m. This assembly uses a different bulk cable from CMK 222."
+    },
+    "xlr_end": {
+      "title": "Neutrik NC3FXX",
+      "url": "https://www.neutrik.us/en-us/product/nc3fxx",
+      "facts": "3-contact female cable-mounted XLR connector with latch; cable diameter acceptance 3.5 to 8 mm. Template geometry is original and approximate."
+    },
+    "schuko": {
+      "title": "StarTech PXT101EUR",
+      "url": "https://media.startech.com/cms/pdfs/pxt101eur_datasheet.pdf",
+      "facts": "Schuko CEE7/7 to C13, 2 m, 206 g, black, three 0.75 mm2 cores. Sheet lists H05VV-F and SVT inconsistently; OD not stated."
+    },
+    "euro": {
+      "title": "InLine 16654W",
+      "url": "https://www.inline-info.com/en/InLine-power-cable-Euro-male-Euro8-male-white-1.5m",
+      "facts": "Europlug CEE7/16 to C7, 1.5 m, net 77 g, white H03VVH2-F, two 0.75 mm2 cores, 6 x 4 mm jacket. Page also has an inconsistent 1500 cm article-length field; explicit 1.50 m length is used."
+    }
+  },
+  "profiles": {
+    "usb_soft": {
+      "reference_preset": "usb_c_to_c",
+      "rigidities": [
+        900,
+        300,
+        0.0004,
+        1.5e-05
+      ],
+      "yield_curvature_per_m": 95,
+      "hardening": 0.1,
+      "friction_curvature_per_m": 6
+    },
+    "usb_braided": {
+      "reference_preset": "usb_c_to_c",
+      "rigidities": [
+        1000,
+        330,
+        0.0006,
+        2.2e-05
+      ],
+      "yield_curvature_per_m": 80,
+      "hardening": 0.12,
+      "friction_curvature_per_m": 8
+    },
+    "usb_fast": {
+      "reference_preset": "usb_c_to_c",
+      "rigidities": [
+        1200,
+        400,
+        0.0008,
+        3e-05
+      ],
+      "yield_curvature_per_m": 65,
+      "hardening": 0.12,
+      "friction_curvature_per_m": 8
+    },
+    "usb_printer": {
+      "reference_preset": "usb_b",
+      "rigidities": [
+        1000,
+        350,
+        0.0005,
+        1.8e-05
+      ],
+      "yield_curvature_per_m": 75,
+      "hardening": 0.1,
+      "friction_curvature_per_m": 6
+    },
+    "hdmi": {
+      "reference_preset": "hdmi_to_hdmi",
+      "rigidities": [
+        1500,
+        500,
+        0.0012,
+        5e-05
+      ],
+      "yield_curvature_per_m": 60,
+      "hardening": 0.12,
+      "friction_curvature_per_m": 5
+    },
+    "dp": {
+      "reference_preset": "displayport",
+      "rigidities": [
+        1500,
+        500,
+        0.0011,
+        4.5e-05
+      ],
+      "yield_curvature_per_m": 60,
+      "hardening": 0.12,
+      "friction_curvature_per_m": 5
+    },
+    "cat6": {
+      "reference_preset": "rj45",
+      "rigidities": [
+        1100,
+        350,
+        0.0007,
+        2.5e-05
+      ],
+      "yield_curvature_per_m": 55,
+      "hardening": 0.15,
+      "friction_curvature_per_m": 5
+    },
+    "cat6a": {
+      "reference_preset": "rj45",
+      "rigidities": [
+        1300,
+        430,
+        0.001,
+        3.5e-05
+      ],
+      "yield_curvature_per_m": 50,
+      "hardening": 0.15,
+      "friction_curvature_per_m": 5
+    },
+    "audio": {
+      "reference_preset": "audio_trs",
+      "rigidities": [
+        500,
+        160,
+        0.00018,
+        6e-06
+      ],
+      "yield_curvature_per_m": 0,
+      "hardening": 0,
+      "friction_curvature_per_m": 4
+    },
+    "dc": {
+      "reference_preset": "dc_barrel",
+      "rigidities": [
+        600,
+        200,
+        0.00022,
+        8e-06
+      ],
+      "yield_curvature_per_m": 0,
+      "hardening": 0,
+      "friction_curvature_per_m": 4
+    },
+    "microphone": {
+      "reference_preset": "xlr",
+      "rigidities": [
+        1000,
+        350,
+        0.0008,
+        3e-05
+      ],
+      "yield_curvature_per_m": 0,
+      "hardening": 0,
+      "friction_curvature_per_m": 4
+    },
+    "power": {
+      "reference_preset": "schuko",
+      "rigidities": [
+        2000,
+        650,
+        0.002,
+        8e-05
+      ],
+      "yield_curvature_per_m": 45,
+      "hardening": 0.15,
+      "friction_curvature_per_m": 5
+    },
+    "power_flat": {
+      "reference_preset": "europlug",
+      "rigidities": [
+        1200,
+        400,
+        0.0007,
+        2.5e-05
+      ],
+      "bend_axes_Nm2": [
+        0.0003,
+        0.0007
+      ],
+      "yield_curvature_per_m": 55,
+      "hardening": 0.12,
+      "friction_curvature_per_m": 5
+    }
+  },
+  "families": [
+    {
+      "id": "usb_cc_60w_pvc",
+      "name": "USB-C/C 60 W PVC",
+      "ends": [
+        "usb_c",
+        "usb_c"
+      ],
+      "profile": "usb_soft",
+      "source": "usb_cc",
+      "lengths_m": [
+        0.5,
+        1,
+        2
+      ],
+      "anchor_length_m": 1,
+      "anchor_mass_kg": 0.036,
+      "diameter_mm": 3.6,
+      "diameter_status": "simulation_estimate",
+      "colors": [
+        "black",
+        "white",
+        "black"
+      ],
+      "jacket": "PVC",
+      "wire_gauge": "22/30 AWG",
+      "specification": "USB 2.0; 60 W class; no video"
+    },
+    {
+      "id": "usb_cc_60w_braided",
+      "name": "USB-C/C 60 W braided",
+      "ends": [
+        "usb_c",
+        "usb_c"
+      ],
+      "profile": "usb_braided",
+      "source": "usb_braid",
+      "lengths_m": [
+        1,
+        2
+      ],
+      "anchor_length_m": 1,
+      "anchor_mass_kg": 0.034,
+      "diameter_mm": 4.5,
+      "diameter_status": "manufacturer_reference",
+      "colors": [
+        "black",
+        "gray"
+      ],
+      "jacket": "TPE with nylon braid",
+      "wire_gauge": "23/28 AWG",
+      "specification": "USB 2.0; 60 W class; no DP Alt Mode",
+      "braided": true
+    },
+    {
+      "id": "usb_cc_10gbps",
+      "name": "USB-C/C 10 Gbps",
+      "ends": [
+        "usb_c",
+        "usb_c"
+      ],
+      "profile": "usb_fast",
+      "source": "usb_fast",
+      "lengths_m": [
+        1
+      ],
+      "anchor_length_m": 1,
+      "anchor_mass_kg": 0.048,
+      "diameter_mm": 4.8,
+      "diameter_status": "simulation_estimate",
+      "colors": [
+        "black"
+      ],
+      "jacket": "PVC",
+      "wire_gauge": null,
+      "specification": "USB 10 Gbps; 60 W class"
+    },
+    {
+      "id": "usb_ac_usb2",
+      "name": "USB-A/C USB 2.0",
+      "ends": [
+        "usb_a",
+        "usb_c"
+      ],
+      "profile": "usb_soft",
+      "source": "usb_ac",
+      "lengths_m": [
+        0.5,
+        1,
+        2
+      ],
+      "anchor_length_m": 1,
+      "anchor_mass_kg": 0.041,
+      "diameter_mm": 3.8,
+      "diameter_status": "simulation_estimate",
+      "colors": [
+        "black",
+        "white",
+        "black"
+      ],
+      "jacket": "PVC",
+      "wire_gauge": "20/28 AWG",
+      "specification": "USB 2.0 charge/data; no USB-C PD claim"
+    },
+    {
+      "id": "usb_ab_printer",
+      "name": "USB-A/B printer",
+      "ends": [
+        "usb_a",
+        "usb_b"
+      ],
+      "profile": "usb_printer",
+      "source": "usb_ab",
+      "lengths_m": [
+        1,
+        2,
+        3
+      ],
+      "anchor_length_m": 2,
+      "anchor_mass_kg": 0.0765,
+      "diameter_mm": 4.5,
+      "diameter_status": "manufacturer_reference",
+      "colors": [
+        "black",
+        "black",
+        "gray"
+      ],
+      "jacket": "PVC",
+      "wire_gauge": "24/28 AWG",
+      "specification": "USB 2.0"
+    },
+    {
+      "id": "usb_cb_printer",
+      "name": "USB-C/B printer",
+      "ends": [
+        "usb_c",
+        "usb_b"
+      ],
+      "profile": "usb_soft",
+      "source": "usb_cb",
+      "lengths_m": [
+        1,
+        2
+      ],
+      "anchor_length_m": 1,
+      "anchor_mass_kg": 0.027,
+      "diameter_mm": 3.8,
+      "diameter_status": "simulation_estimate",
+      "colors": [
+        "black",
+        "black"
+      ],
+      "jacket": "PVC",
+      "wire_gauge": null,
+      "specification": "USB 2.0"
+    },
+    {
+      "id": "hdmi_18gbps",
+      "name": "HDMI Type-A/A 18 Gbps",
+      "ends": [
+        "hdmi",
+        "hdmi"
+      ],
+      "profile": "hdmi",
+      "source": "hdmi",
+      "lengths_m": [
+        0.5,
+        1,
+        2,
+        3
+      ],
+      "anchor_length_m": 2,
+      "anchor_mass_kg": 0.095,
+      "diameter_mm": 6.0,
+      "diameter_status": "manufacturer_reference",
+      "colors": [
+        "black",
+        "black",
+        "black",
+        "black"
+      ],
+      "jacket": "TPE",
+      "wire_gauge": "30 AWG",
+      "specification": "18 Gbps / 4K60 class"
+    },
+    {
+      "id": "dp12",
+      "name": "DisplayPort/DisplayPort",
+      "ends": [
+        "displayport",
+        "displayport"
+      ],
+      "profile": "dp",
+      "source": "dp",
+      "lengths_m": [
+        1,
+        2,
+        3
+      ],
+      "anchor_length_m": 2,
+      "anchor_mass_kg": 0.146,
+      "diameter_mm": 7.3,
+      "diameter_status": "manufacturer_reference",
+      "colors": [
+        "black",
+        "black",
+        "black"
+      ],
+      "jacket": "PVC",
+      "wire_gauge": "28 AWG",
+      "specification": "DP 1.2; 4K60 class"
+    },
+    {
+      "id": "usb_c_dp",
+      "name": "USB-C to DisplayPort",
+      "ends": [
+        "usb_c",
+        "displayport"
+      ],
+      "profile": "usb_fast",
+      "source": "usb_dp",
+      "lengths_m": [
+        1,
+        2
+      ],
+      "anchor_length_m": 1,
+      "anchor_mass_kg": 0.034,
+      "diameter_mm": 4.5,
+      "diameter_status": "simulation_estimate",
+      "colors": [
+        "black",
+        "black"
+      ],
+      "jacket": "unspecified polymer",
+      "wire_gauge": null,
+      "specification": "USB-C DP Alt Mode source to DP sink; 4K60 class; no charging",
+      "direction": "end_a_to_end_b"
+    },
+    {
+      "id": "cat6_utp",
+      "name": "RJ45 Cat6 UTP",
+      "ends": [
+        "rj45",
+        "rj45"
+      ],
+      "profile": "cat6",
+      "source": "cat6",
+      "lengths_m": [
+        0.5,
+        1,
+        2,
+        3,
+        5
+      ],
+      "anchor_length_m": 1,
+      "anchor_mass_kg": 0.047,
+      "diameter_mm": 6.0,
+      "diameter_status": "manufacturer_reference",
+      "colors": [
+        "blue",
+        "blue",
+        "yellow",
+        "gray",
+        "blue"
+      ],
+      "jacket": "PVC",
+      "wire_gauge": "24 AWG stranded",
+      "specification": "Cat6 UTP; four pairs; T568B"
+    },
+    {
+      "id": "cat6a_sftp",
+      "name": "RJ45 Cat6A S/FTP",
+      "ends": [
+        "rj45",
+        "rj45"
+      ],
+      "profile": "cat6a",
+      "source": "cat6a",
+      "lengths_m": [
+        2
+      ],
+      "anchor_length_m": 2,
+      "anchor_mass_kg": 0.08,
+      "diameter_mm": 5.7,
+      "diameter_status": "manufacturer_reference",
+      "colors": [
+        "black"
+      ],
+      "jacket": "LSZH",
+      "wire_gauge": "27 AWG stranded",
+      "specification": "Cat6A S/FTP; 500 MHz; 10 Gbps class"
+    },
+    {
+      "id": "audio_trs35",
+      "name": "3.5 mm TRS stereo",
+      "ends": [
+        "audio_trs",
+        "audio_trs"
+      ],
+      "profile": "audio",
+      "source": "trs",
+      "lengths_m": [
+        0.5,
+        1,
+        2
+      ],
+      "anchor_length_m": 1.8,
+      "anchor_mass_kg": 0.025,
+      "diameter_mm": 3.0,
+      "diameter_status": "manufacturer_reference",
+      "colors": [
+        "black",
+        "white",
+        "black"
+      ],
+      "jacket": "PVC",
+      "wire_gauge": "28 AWG",
+      "specification": "3-pole TRS stereo; no TRRS microphone contact"
+    },
+    {
+      "id": "usb_a_dc5521",
+      "name": "USB-A to DC 5.5x2.1",
+      "ends": [
+        "usb_a",
+        "dc_barrel"
+      ],
+      "profile": "dc",
+      "source": "dc_a",
+      "lengths_m": [
+        0.5,
+        1
+      ],
+      "anchor_length_m": 1,
+      "linear_density_kg_m": 0.016,
+      "diameter_mm": 3.2,
+      "diameter_status": "simulation_estimate",
+      "colors": [
+        "black",
+        "black"
+      ],
+      "jacket": "unspecified polymer",
+      "wire_gauge": null,
+      "specification": "5 V supply only; centre positive"
+    },
+    {
+      "id": "usb_c_dc5521",
+      "name": "USB-C to DC 5.5x2.1",
+      "ends": [
+        "usb_c",
+        "dc_barrel"
+      ],
+      "profile": "dc",
+      "source": "dc_c",
+      "lengths_m": [
+        1
+      ],
+      "anchor_length_m": 1,
+      "linear_density_kg_m": 0.018,
+      "diameter_mm": 3.4,
+      "diameter_status": "simulation_estimate",
+      "colors": [
+        "black"
+      ],
+      "jacket": "unspecified polymer",
+      "wire_gauge": "24 AWG",
+      "specification": "5 V/1.5 A reference; centre positive; no PD voltage trigger"
+    },
+    {
+      "id": "xlr_mf",
+      "name": "XLR 3-pin male/female",
+      "ends": [
+        "xlr",
+        "xlr_female"
+      ],
+      "profile": "microphone",
+      "source": "xlr_bulk",
+      "additional_sources": [
+        "xlr_lengths",
+        "xlr_end"
+      ],
+      "lengths_m": [
+        1,
+        2.5,
+        5
+      ],
+      "anchor_length_m": null,
+      "linear_density_kg_m": 0.053,
+      "linear_density_status": "manufacturer_reference",
+      "diameter_mm": 6.4,
+      "diameter_status": "manufacturer_reference",
+      "colors": [
+        "black",
+        "blue",
+        "black"
+      ],
+      "jacket": "PVC",
+      "wire_gauge": "2 x 0.22 mm2 / 24 AWG",
+      "specification": "Balanced microphone cable; CMK222-like bulk cable with generic XLR ends, not a CCM FM replica"
+    },
+    {
+      "id": "schuko_c13",
+      "name": "Schuko to IEC C13",
+      "ends": [
+        "schuko",
+        "iec_c13"
+      ],
+      "profile": "power",
+      "source": "schuko",
+      "lengths_m": [
+        1,
+        2,
+        3
+      ],
+      "anchor_length_m": 2,
+      "anchor_mass_kg": 0.206,
+      "diameter_mm": 6.8,
+      "diameter_status": "simulation_estimate",
+      "colors": [
+        "black",
+        "black",
+        "black"
+      ],
+      "jacket": "PVC; H05VV-F reference (SVT field conflict)",
+      "wire_gauge": "3 x 0.75 mm2",
+      "specification": "Three-core earthed EU appliance lead"
+    },
+    {
+      "id": "europlug_c7",
+      "name": "Europlug to IEC C7",
+      "ends": [
+        "europlug",
+        "iec_c7"
+      ],
+      "profile": "power_flat",
+      "source": "euro",
+      "lengths_m": [
+        1,
+        1.5,
+        3
+      ],
+      "anchor_length_m": 1.5,
+      "anchor_mass_kg": 0.077,
+      "diameter_mm": 6.0,
+      "cross_section_mm": [
+        6.0,
+        4.0
+      ],
+      "diameter_status": "manufacturer_reference",
+      "colors": [
+        "black",
+        "white",
+        "black"
+      ],
+      "jacket": "PVC H03VVH2-F",
+      "wire_gauge": "2 x 0.75 mm2",
+      "specification": "Two-core unearthed lead; circular 6 mm simulation envelope for a 6 x 4 mm jacket"
+    }
+  ],
+  "mechanics_revision": {
+    "date": "2026-11-11",
+    "bend_scale_from_initial": 10,
+    "basis": "Bending EI and both bending-axis rigidities increased to 10 times the initial template values after user-selected USB-C/C interactive tuning. Applied across all 44 templates; not specimen-calibrated. EA, GA, GJ, damping times, yield curvature, hardening and internal-friction curvature parameters retain their previous values."
+  }
+}

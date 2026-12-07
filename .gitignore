@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.cache/
+outputs/
+runs/
+*.log
+/cable_project/bc/
+/cable_project/inputs/visual/
+*.mp4
+*.mov
+*.avi
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tar.gz
+*.zip

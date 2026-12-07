@@ -1,0 +1,1424 @@
+{
+  "schema_version": 1,
+  "name": "RJ45 Cat6A S/FTP / 2 m / black",
+  "cable": {
+    "length_m": 2,
+    "radius_m": 0.00285,
+    "segments": 64,
+    "linear_density_kg_m": 0.037,
+    "section_rigidities": {
+      "stretch_N": 1300,
+      "shear_N": 430,
+      "bend_Nm2": 0.001,
+      "twist_Nm2": 3.5e-05,
+      "shear_axes_N": [
+        430,
+        430
+      ],
+      "bend_axes_Nm2": [
+        0.001,
+        0.001
+      ]
+    },
+    "damping_time_s": {
+      "stretch": 0.0015,
+      "shear": 0.003,
+      "bend": 0.06,
+      "twist": 0.04
+    },
+    "strain_relief": {
+      "length_m": 0.025,
+      "stiffness_scale": 3,
+      "radius_m": 0.003135
+    },
+    "surface": {
+      "finish": "rubber",
+      "color": [
+        0.12549019607843137,
+        0.13333333333333333,
+        0.14901960784313725
+      ],
+      "roughness": 0.65,
+      "metallic": 0,
+      "texture": null,
+      "normal_map": null,
+      "normal_strength": 0.04,
+      "repeat_length_m": 0.024,
+      "rings_per_segment": 3,
+      "sides": 24
+    },
+    "internal_friction": {
+      "curvature_envelope_per_m": 5,
+      "transition_curvature_per_m": 2.5
+    },
+    "reference": {
+      "rest_shear_stretch": [
+        0,
+        0,
+        1
+      ],
+      "natural_curvature_per_m": [
+        0,
+        0,
+        0
+      ],
+      "default_initialization": "straight"
+    },
+    "plasticity": {
+      "mode": "bend",
+      "yield_curvature_per_m": [
+        50,
+        50,
+        0
+      ],
+      "hardening": [
+        0.15,
+        0.15,
+        0
+      ],
+      "initial_plastic_curvature_per_m": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "connector_library": "connectors.json",
+  "ends": [
+    {
+      "type": "rj45",
+      "mode": "dynamic",
+      "mass_kg": 0.003,
+      "gender": "male",
+      "materials": {
+        "plastic": {
+          "color": [
+            0.12549019607843137,
+            0.13333333333333333,
+            0.14901960784313725
+          ],
+          "roughness": 0.46,
+          "metallic": 0
+        },
+        "metal": {
+          "color": [
+            0.69,
+            0.73,
+            0.78
+          ],
+          "roughness": 0.23,
+          "metallic": 1
+        },
+        "boot": {
+          "color": [
+            0.12549019607843137,
+            0.13333333333333333,
+            0.14901960784313725
+          ],
+          "roughness": 0.75,
+          "metallic": 0
+        }
+      },
+      "inertia_kg_m2": null
+    },
+    {
+      "type": "rj45",
+      "mode": "dynamic",
+      "mass_kg": 0.003,
+      "gender": "male",
+      "materials": {
+        "plastic": {
+          "color": [
+            0.12549019607843137,
+            0.13333333333333333,
+            0.14901960784313725
+          ],
+          "roughness": 0.46,
+          "metallic": 0
+        },
+        "metal": {
+          "color": [
+            0.69,
+            0.73,
+            0.78
+          ],
+          "roughness": 0.23,
+          "metallic": 1
+        },
+        "boot": {
+          "color": [
+            0.12549019607843137,
+            0.13333333333333333,
+            0.14901960784313725
+          ],
+          "roughness": 0.75,
+          "metallic": 0
+        }
+      },
+      "inertia_kg_m2": null
+    }
+  ],
+  "simulation": {
+    "fps": 60,
+    "substeps": 48,
+    "iterations": 32,
+    "contact_stiffness_N_m": 100000,
+    "contact_damping_Ns_m": 60,
+    "friction": 0.55,
+    "collision_gap_m": 0.0008,
+    "linear_drag_per_s": 0.25,
+    "angular_drag_per_s": 0.7
+  },
+  "notes": [
+    "Generic selected variant, not an exact manufacturer SKU or a measured specimen.",
+    "Length is flexible rod rest arclength; advertised product length is only its nominal selection reference.",
+    "Plasticity and Dahl friction are distinct mechanisms; both need joint loading/unloading calibration.",
+    "Plasticity off means the selected simulation disables return mapping, not that the real cable cannot take a set.",
+    "Rubber surface finish denotes the smooth procedural shader, not a claim about jacket chemistry."
+  ],
+  "id": "cat6a_sftp_2m_black",
+  "product": {
+    "brand": "Representative template",
+    "model": "cat6a_sftp_2m_black",
+    "name": "RJ45 Cat6A S/FTP / 2 m / black",
+    "nominal_length_m": 2,
+    "total_mass_kg": 0.08,
+    "total_mass_status": "derived_reference",
+    "sources": {
+      "manufacturer_sheet": {
+        "title": "StarTech NLBK-2M-CAT6A-PATCH",
+        "url": "https://media.startech.com/cms/pdfs/nlbk-2m-cat6a-patch_datasheet.pdf",
+        "facts": "RJ45/RJ45, 2 m, 80 g, 5.7 mm OD, black LSZH, 27 AWG, S/FTP, 500 MHz, 10 Gbps.",
+        "query_date": "2026-10-28",
+        "kind": "manufacturer_reference"
+      },
+      "engineering_initial_estimate": {
+        "kind": "simulation_estimate",
+        "url": null,
+        "basis": "Effective section rigidities adapted from existing showcase presets; new yield and hardening guesses. Bending EI and both bending-axis rigidities increased to 10 times the initial template values after user-selected USB-C/C interactive tuning. Applied across all 44 templates; not specimen-calibrated. EA, GA, GJ, damping times, yield curvature, hardening and internal-friction curvature parameters retain their previous values.",
+        "local_file": "definitions.json",
+        "profile": "cat6a",
+        "reference_preset": "rj45",
+        "reference_sha256": "3e0ab3fa210008041ea859ec3a70a01caff8b6f33a0f7c7acb021601fb3f966c",
+        "bending_revision": {
+          "date": "2026-11-11",
+          "bend_scale_from_initial": 10,
+          "basis": "Bending EI and both bending-axis rigidities increased to 10 times the initial template values after user-selected USB-C/C interactive tuning. Applied across all 44 templates; not specimen-calibrated. EA, GA, GJ, damping times, yield curvature, hardening and internal-friction curvature parameters retain their previous values."
+        }
+      }
+    }
+  },
+  "template": {
+    "family": "cat6a_sftp",
+    "mechanical_profile": "cat6a",
+    "specification": "Cat6A S/FTP; 500 MHz; 10 Gbps class",
+    "specification_status": "reference_class; electrical behaviour is not simulated or certified",
+    "jacket_material": "LSZH",
+    "jacket_material_status": "manufacturer_reference",
+    "wire_gauge": "27 AWG stranded",
+    "wire_gauge_status": "manufacturer_reference",
+    "color_name": "black",
+    "color_hex": "#202226",
+    "color_status": "selected_variant; uncalibrated display RGB",
+    "cross_section_mm": [
+      5.7,
+      5.7
+    ],
+    "diameter_status": "manufacturer_reference",
+    "signal_direction": "not_modelled",
+    "source_ids": [
+      "cat6a"
+    ],
+    "reference_anchor": {
+      "nominal_length_m": 2,
+      "total_mass_kg": 0.08,
+      "is_same_sku": false
+    },
+    "length_definition": "Selected nominal length mapped to flexible mount-to-mount rest arclength; rigid tips and housings extend beyond it. Measure a specimen before using an end-to-end length constraint.",
+    "mass_definition": "Line density times flexible rest arclength plus two independent end masses; packaging excluded.",
+    "geometry_status": "Original approximate connector assets; C7 and XLR female have no paired insertion/force model."
+  },
+  "provenance": {
+    "query_date": "2026-10-28",
+    "parameters": {
+      "cable.length_m": {
+        "value": 2,
+        "unit": "m",
+        "status": "nominal_mapping",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Selected nominal length mapped to flexible mount-to-mount rest arclength; rigid tips and housings extend beyond it. Measure a specimen before using an end-to-end length constraint."
+      },
+      "cable.radius_m": {
+        "value": 0.00285,
+        "unit": "m",
+        "status": "derived_reference",
+        "sources": [
+          "manufacturer_sheet"
+        ],
+        "basis": "Half of reference OD; maximum cross-section width for the circular collision envelope."
+      },
+      "cable.segments": {
+        "value": 64,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.linear_density_kg_m": {
+        "value": 0.037,
+        "unit": "kg/m",
+        "status": "derived_reference",
+        "sources": [
+          "manufacturer_sheet",
+          "engineering_initial_estimate"
+        ],
+        "basis": "(Reference total mass - estimated end A mass - estimated end B mass) / reference nominal length."
+      },
+      "cable.section_rigidities.stretch_N": {
+        "value": 1300,
+        "unit": "N",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.section_rigidities.shear_N": {
+        "value": 430,
+        "unit": "N",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.section_rigidities.bend_Nm2": {
+        "value": 0.001,
+        "unit": "N m^2",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Bending EI and both bending-axis rigidities increased to 10 times the initial template values after user-selected USB-C/C interactive tuning. Applied across all 44 templates; not specimen-calibrated. EA, GA, GJ, damping times, yield curvature, hardening and internal-friction curvature parameters retain their previous values."
+      },
+      "cable.section_rigidities.twist_Nm2": {
+        "value": 3.5e-05,
+        "unit": "N m^2",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.section_rigidities.shear_axes_N": {
+        "value": [
+          430,
+          430
+        ],
+        "unit": "N",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.section_rigidities.bend_axes_Nm2": {
+        "value": [
+          0.001,
+          0.001
+        ],
+        "unit": "N m^2",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Bending EI and both bending-axis rigidities increased to 10 times the initial template values after user-selected USB-C/C interactive tuning. Applied across all 44 templates; not specimen-calibrated. EA, GA, GJ, damping times, yield curvature, hardening and internal-friction curvature parameters retain their previous values."
+      },
+      "cable.damping_time_s.stretch": {
+        "value": 0.0015,
+        "unit": "s",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.damping_time_s.shear": {
+        "value": 0.003,
+        "unit": "s",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.damping_time_s.bend": {
+        "value": 0.06,
+        "unit": "s",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.damping_time_s.twist": {
+        "value": 0.04,
+        "unit": "s",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.strain_relief.length_m": {
+        "value": 0.025,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.strain_relief.stiffness_scale": {
+        "value": 3,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.strain_relief.radius_m": {
+        "value": 0.003135,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.surface.finish": {
+        "value": "rubber",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.surface.color": {
+        "value": [
+          0.12549019607843137,
+          0.13333333333333333,
+          0.14901960784313725
+        ],
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.surface.roughness": {
+        "value": 0.65,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.surface.metallic": {
+        "value": 0,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.surface.texture": {
+        "value": null,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.surface.normal_map": {
+        "value": null,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.surface.normal_strength": {
+        "value": 0.04,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.surface.repeat_length_m": {
+        "value": 0.024,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.surface.rings_per_segment": {
+        "value": 3,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.surface.sides": {
+        "value": 24,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.internal_friction.curvature_envelope_per_m": {
+        "value": 5,
+        "unit": "1/m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.internal_friction.transition_curvature_per_m": {
+        "value": 2.5,
+        "unit": "1/m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.reference.rest_shear_stretch": {
+        "value": [
+          0,
+          0,
+          1
+        ],
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.reference.natural_curvature_per_m": {
+        "value": [
+          0,
+          0,
+          0
+        ],
+        "unit": "1/m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.reference.default_initialization": {
+        "value": "straight",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.plasticity.mode": {
+        "value": "bend",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.plasticity.yield_curvature_per_m": {
+        "value": [
+          50,
+          50,
+          0
+        ],
+        "unit": "1/m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.plasticity.hardening": {
+        "value": [
+          0.15,
+          0.15,
+          0
+        ],
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "cable.plasticity.initial_plastic_curvature_per_m": {
+        "value": [
+          0,
+          0,
+          0
+        ],
+        "unit": "1/m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "simulation.fps": {
+        "value": 60,
+        "unit": "Hz",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "simulation.substeps": {
+        "value": 48,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "simulation.iterations": {
+        "value": 32,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "simulation.contact_stiffness_N_m": {
+        "value": 100000,
+        "unit": "N/m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "simulation.contact_damping_Ns_m": {
+        "value": 60,
+        "unit": "N s/m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "simulation.friction": {
+        "value": 0.55,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "simulation.collision_gap_m": {
+        "value": 0.0008,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "simulation.linear_drag_per_s": {
+        "value": 0.25,
+        "unit": "1/s",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "simulation.angular_drag_per_s": {
+        "value": 0.7,
+        "unit": "1/s",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Simulation initial value; requires specimen calibration."
+      },
+      "ends.0.type": {
+        "value": "rj45",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.mode": {
+        "value": "dynamic",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.model.source": {
+        "value": "parametric",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.model.provenance": {
+        "value": "Newton RJ45 mesh adapted to the cable mating frame; Apache-2.0",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.model.geometry": {
+        "value": "precision_v1",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.model.reference_catalog": {
+        "value": "cable_sim/assets/connectors/references.json",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.dimensions_m.housing": {
+        "value": [
+          0.016,
+          0.013,
+          0.025
+        ],
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.dimensions_m.metal": {
+        "value": [
+          0.0117,
+          0.0082,
+          0.018
+        ],
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.dimensions_m.boot_radius": {
+        "value": 0.0035,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.mass_kg": {
+        "value": 0.003,
+        "unit": "kg",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.com_m": {
+        "value": [
+          0,
+          0,
+          -0.011250000000000001
+        ],
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.inertia_kg_m2": {
+        "value": null,
+        "unit": "kg m^2",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.inertia_model": {
+        "value": "estimated solid housing cuboid about explicit COM",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.mount.position_m": {
+        "value": [
+          0,
+          0,
+          0.009
+        ],
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.mount.quaternion_xyzw": {
+        "value": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.materials.plastic.color": {
+        "value": [
+          0.12549019607843137,
+          0.13333333333333333,
+          0.14901960784313725
+        ],
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.materials.plastic.roughness": {
+        "value": 0.46,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.materials.plastic.metallic": {
+        "value": 0,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.materials.metal.color": {
+        "value": [
+          0.69,
+          0.73,
+          0.78
+        ],
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.materials.metal.roughness": {
+        "value": 0.23,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.materials.metal.metallic": {
+        "value": 1,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.materials.boot.color": {
+        "value": [
+          0.12549019607843137,
+          0.13333333333333333,
+          0.14901960784313725
+        ],
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.materials.boot.roughness": {
+        "value": 0.75,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.materials.boot.metallic": {
+        "value": 0,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.approximation": {
+        "value": "Illustrative geometry, mass, COM and inertia. Clearances are simulation choices, not manufacturing tolerances.",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.mating.profile": {
+        "value": "rectangle",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.mating.width_m": {
+        "value": 0.0117,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.mating.height_m": {
+        "value": 0.0082,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.mating.clearance_m": {
+        "value": 0.00045,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.mating.tip_z_m": {
+        "value": -0.043,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.mating.seat_origin_z_m": {
+        "value": 0.0258,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.mating.depth_m": {
+        "value": 0.020999999999999998,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.mating.wall_m": {
+        "value": 0.002,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.mating.accepted_types": {
+        "value": [
+          "rj45"
+        ],
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.mating.roll_free": {
+        "value": false,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.mating.description": {
+        "value": "Rigid open socket; no electrical, latch-spring or friction-fit calibration.",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.0.gender": {
+        "value": "male",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.type": {
+        "value": "rj45",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.mode": {
+        "value": "dynamic",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.model.source": {
+        "value": "parametric",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.model.provenance": {
+        "value": "Newton RJ45 mesh adapted to the cable mating frame; Apache-2.0",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.model.geometry": {
+        "value": "precision_v1",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.model.reference_catalog": {
+        "value": "cable_sim/assets/connectors/references.json",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.dimensions_m.housing": {
+        "value": [
+          0.016,
+          0.013,
+          0.025
+        ],
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.dimensions_m.metal": {
+        "value": [
+          0.0117,
+          0.0082,
+          0.018
+        ],
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.dimensions_m.boot_radius": {
+        "value": 0.0035,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.mass_kg": {
+        "value": 0.003,
+        "unit": "kg",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.com_m": {
+        "value": [
+          0,
+          0,
+          -0.011250000000000001
+        ],
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.inertia_kg_m2": {
+        "value": null,
+        "unit": "kg m^2",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.inertia_model": {
+        "value": "estimated solid housing cuboid about explicit COM",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.mount.position_m": {
+        "value": [
+          0,
+          0,
+          0.009
+        ],
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.mount.quaternion_xyzw": {
+        "value": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.materials.plastic.color": {
+        "value": [
+          0.12549019607843137,
+          0.13333333333333333,
+          0.14901960784313725
+        ],
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.materials.plastic.roughness": {
+        "value": 0.46,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.materials.plastic.metallic": {
+        "value": 0,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.materials.metal.color": {
+        "value": [
+          0.69,
+          0.73,
+          0.78
+        ],
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.materials.metal.roughness": {
+        "value": 0.23,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.materials.metal.metallic": {
+        "value": 1,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.materials.boot.color": {
+        "value": [
+          0.12549019607843137,
+          0.13333333333333333,
+          0.14901960784313725
+        ],
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.materials.boot.roughness": {
+        "value": 0.75,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.materials.boot.metallic": {
+        "value": 0,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.approximation": {
+        "value": "Illustrative geometry, mass, COM and inertia. Clearances are simulation choices, not manufacturing tolerances.",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.mating.profile": {
+        "value": "rectangle",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.mating.width_m": {
+        "value": 0.0117,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.mating.height_m": {
+        "value": 0.0082,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.mating.clearance_m": {
+        "value": 0.00045,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.mating.tip_z_m": {
+        "value": -0.043,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.mating.seat_origin_z_m": {
+        "value": 0.0258,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.mating.depth_m": {
+        "value": 0.020999999999999998,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.mating.wall_m": {
+        "value": 0.002,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.mating.accepted_types": {
+        "value": [
+          "rj45"
+        ],
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.mating.roll_free": {
+        "value": false,
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.mating.description": {
+        "value": "Rigid open socket; no electrical, latch-spring or friction-fit calibration.",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      },
+      "ends.1.gender": {
+        "value": "male",
+        "unit": "1 or configuration",
+        "status": "simulation_estimate",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Original approximate connector geometry, estimated mass/COM and bounding-solid inertia; RGB is an authored display choice."
+      }
+    },
+    "estimate_policy": "EA/GA/EI/GJ, damping, friction, yield and hardening are unmeasured guesses. No conversion from bend radius, jacket modulus or copper modulus to assembled-cable mechanics.",
+    "needs_author_input": [
+      "Measured flexible arclength and cross-section",
+      "Separate connector mass/COM/inertia",
+      "Loading/unloading calibration of stiffness, plasticity and internal friction"
+    ]
+  }
+}

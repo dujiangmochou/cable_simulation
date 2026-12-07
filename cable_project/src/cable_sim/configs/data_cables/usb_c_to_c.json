@@ -1,0 +1,1104 @@
+{
+  "schema_version": 1,
+  "name": "USB-C to USB-C",
+  "cable": {
+    "length_m": 0.6,
+    "radius_m": 0.0022,
+    "segments": 48,
+    "linear_density_kg_m": 0.045,
+    "section_rigidities": {
+      "stretch_N": 900,
+      "shear_N": 300,
+      "bend_Nm2": 4e-05,
+      "twist_Nm2": 1.5e-05
+    },
+    "damping_time_s": {
+      "stretch": 0.0015,
+      "shear": 0.003,
+      "bend": 0.12,
+      "twist": 0.08
+    },
+    "strain_relief": {
+      "length_m": 0.025,
+      "stiffness_scale": 4,
+      "radius_m": 0.0029
+    },
+    "surface": {
+      "finish": "braided",
+      "color": [
+        0.18,
+        0.24,
+        0.32
+      ],
+      "roughness": 0.72,
+      "metallic": 0,
+      "texture": null,
+      "normal_map": null,
+      "normal_strength": 0.25,
+      "repeat_length_m": 0.024,
+      "rings_per_segment": 6,
+      "sides": 48
+    },
+    "internal_friction": {
+      "curvature_envelope_per_m": 12.0,
+      "transition_curvature_per_m": 2.5
+    }
+  },
+  "connector_library": {
+    "usb_c": {
+      "type": "usb_c",
+      "mode": "dynamic",
+      "model": {
+        "source": "parametric",
+        "provenance": "Original procedural model in cable_sim/_data_cable_geometry.py; Apache-2.0"
+      },
+      "dimensions_m": {
+        "housing": [
+          0.011,
+          0.006,
+          0.018
+        ],
+        "metal": [
+          0.0084,
+          0.0026,
+          0.0065
+        ],
+        "boot_radius": 0.0029
+      },
+      "approximation": "All geometry, COM, mass and inertia are illustrative estimates, not connector compliance or measured CAD.",
+      "mass_kg": 0.007,
+      "com_m": [
+        0,
+        0,
+        -0.008459999999999999
+      ],
+      "inertia_kg_m2": null,
+      "inertia_model": "solid bounding cuboid about COM; replace with measured 3x3 inertia_kg_m2",
+      "mount": {
+        "position_m": [
+          0,
+          0,
+          0.007
+        ],
+        "quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "collision": [
+        {
+          "shape": "box",
+          "center_m": [
+            0,
+            0,
+            -0.009
+          ],
+          "half_extents_m": [
+            0.0055,
+            0.003,
+            0.009
+          ]
+        },
+        {
+          "shape": "box",
+          "center_m": [
+            0,
+            0,
+            -0.021249999999999998
+          ],
+          "half_extents_m": [
+            0.0042,
+            0.0013,
+            0.00325
+          ]
+        },
+        {
+          "shape": "capsule",
+          "center_m": [
+            0,
+            0,
+            0.0035
+          ],
+          "radius_m": 0.0029,
+          "half_length_m": 0.0035
+        }
+      ],
+      "materials": {
+        "plastic": {
+          "color": [
+            0.055,
+            0.065,
+            0.085
+          ],
+          "roughness": 0.46,
+          "metallic": 0
+        },
+        "metal": {
+          "color": [
+            0.69,
+            0.73,
+            0.78
+          ],
+          "roughness": 0.23,
+          "metallic": 1
+        },
+        "boot": {
+          "color": [
+            0.035,
+            0.043,
+            0.058
+          ],
+          "roughness": 0.75,
+          "metallic": 0
+        }
+      }
+    },
+    "usb_a": {
+      "type": "usb_a",
+      "mode": "dynamic",
+      "model": {
+        "source": "parametric",
+        "provenance": "Original procedural model in cable_sim/_data_cable_geometry.py; Apache-2.0"
+      },
+      "dimensions_m": {
+        "housing": [
+          0.017,
+          0.009,
+          0.023
+        ],
+        "metal": [
+          0.012,
+          0.0045,
+          0.012
+        ],
+        "boot_radius": 0.0033
+      },
+      "approximation": "All geometry, COM, mass and inertia are illustrative estimates, not connector compliance or measured CAD.",
+      "mass_kg": 0.012,
+      "com_m": [
+        0,
+        0,
+        -0.010809999999999998
+      ],
+      "inertia_kg_m2": null,
+      "inertia_model": "solid bounding cuboid about COM; replace with measured 3x3 inertia_kg_m2",
+      "mount": {
+        "position_m": [
+          0,
+          0,
+          0.007
+        ],
+        "quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "collision": [
+        {
+          "shape": "box",
+          "center_m": [
+            0,
+            0,
+            -0.0115
+          ],
+          "half_extents_m": [
+            0.0085,
+            0.0045,
+            0.0115
+          ]
+        },
+        {
+          "shape": "box",
+          "center_m": [
+            0,
+            0,
+            -0.028999999999999998
+          ],
+          "half_extents_m": [
+            0.006,
+            0.00225,
+            0.006
+          ]
+        },
+        {
+          "shape": "capsule",
+          "center_m": [
+            0,
+            0,
+            0.0035
+          ],
+          "radius_m": 0.0033,
+          "half_length_m": 0.0035
+        }
+      ],
+      "materials": {
+        "plastic": {
+          "color": [
+            0.055,
+            0.065,
+            0.085
+          ],
+          "roughness": 0.46,
+          "metallic": 0
+        },
+        "metal": {
+          "color": [
+            0.69,
+            0.73,
+            0.78
+          ],
+          "roughness": 0.23,
+          "metallic": 1
+        },
+        "boot": {
+          "color": [
+            0.035,
+            0.043,
+            0.058
+          ],
+          "roughness": 0.75,
+          "metallic": 0
+        }
+      }
+    },
+    "hdmi": {
+      "type": "hdmi",
+      "mode": "dynamic",
+      "model": {
+        "source": "parametric",
+        "provenance": "Original procedural model in cable_sim/_connector_visuals.py; Apache-2.0; Type A silhouette and 19-contact layout referenced to manufacturer drawing, not compliance CAD."
+      },
+      "dimensions_m": {
+        "housing": [
+          0.023,
+          0.012,
+          0.028
+        ],
+        "metal": [
+          0.014,
+          0.0048,
+          0.01
+        ],
+        "boot_radius": 0.0043
+      },
+      "approximation": "All geometry, COM, mass and inertia are illustrative estimates, not connector compliance or measured CAD.",
+      "mass_kg": 0.018,
+      "com_m": [
+        0,
+        0,
+        -0.01316
+      ],
+      "inertia_kg_m2": null,
+      "inertia_model": "solid bounding cuboid about COM; replace with measured 3x3 inertia_kg_m2",
+      "mount": {
+        "position_m": [
+          0,
+          0,
+          0.007
+        ],
+        "quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "collision": [
+        {
+          "shape": "box",
+          "center_m": [
+            0,
+            0,
+            -0.014
+          ],
+          "half_extents_m": [
+            0.0115,
+            0.006,
+            0.014
+          ]
+        },
+        {
+          "shape": "convex",
+          "center_m": [
+            0,
+            0,
+            0
+          ],
+          "vertices_m": [
+            [
+              -0.005805000197142363,
+              -0.00215000007301569,
+              -0.03799999877810478
+            ],
+            [
+              -0.006020000204443932,
+              -0.002400000113993883,
+              -0.03799999877810478
+            ],
+            [
+              0.006020000204443932,
+              -0.002400000113993883,
+              -0.03799999877810478
+            ],
+            [
+              0.005805000197142363,
+              -0.00215000007301569,
+              -0.03799999877810478
+            ],
+            [
+              -0.005805000197142363,
+              -0.00215000007301569,
+              -0.02800000086426735
+            ],
+            [
+              -0.006020000204443932,
+              -0.002400000113993883,
+              -0.02800000086426735
+            ],
+            [
+              0.006020000204443932,
+              -0.002400000113993883,
+              -0.02800000086426735
+            ],
+            [
+              0.005805000197142363,
+              -0.00215000007301569,
+              -0.02800000086426735
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              5,
+              4
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              6,
+              5
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              7,
+              6
+            ],
+            [
+              3,
+              0,
+              4
+            ],
+            [
+              3,
+              4,
+              7
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              4,
+              6,
+              7
+            ]
+          ]
+        },
+        {
+          "shape": "convex",
+          "center_m": [
+            0,
+            0,
+            0
+          ],
+          "vertices_m": [
+            [
+              0.005805000197142363,
+              -0.00215000007301569,
+              -0.03799999877810478
+            ],
+            [
+              0.006020000204443932,
+              -0.002400000113993883,
+              -0.03799999877810478
+            ],
+            [
+              0.007000000216066837,
+              0.0,
+              -0.03799999877810478
+            ],
+            [
+              0.006750000175088644,
+              0.0,
+              -0.03799999877810478
+            ],
+            [
+              0.005805000197142363,
+              -0.00215000007301569,
+              -0.02800000086426735
+            ],
+            [
+              0.006020000204443932,
+              -0.002400000113993883,
+              -0.02800000086426735
+            ],
+            [
+              0.007000000216066837,
+              0.0,
+              -0.02800000086426735
+            ],
+            [
+              0.006750000175088644,
+              0.0,
+              -0.02800000086426735
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              5,
+              4
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              6,
+              5
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              7,
+              6
+            ],
+            [
+              3,
+              0,
+              4
+            ],
+            [
+              3,
+              4,
+              7
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              4,
+              6,
+              7
+            ]
+          ]
+        },
+        {
+          "shape": "convex",
+          "center_m": [
+            0,
+            0,
+            0
+          ],
+          "vertices_m": [
+            [
+              0.006750000175088644,
+              0.0,
+              -0.03799999877810478
+            ],
+            [
+              0.007000000216066837,
+              0.0,
+              -0.03799999877810478
+            ],
+            [
+              0.007000000216066837,
+              0.002400000113993883,
+              -0.03799999877810478
+            ],
+            [
+              0.006750000175088644,
+              0.00215000007301569,
+              -0.03799999877810478
+            ],
+            [
+              0.006750000175088644,
+              0.0,
+              -0.02800000086426735
+            ],
+            [
+              0.007000000216066837,
+              0.0,
+              -0.02800000086426735
+            ],
+            [
+              0.007000000216066837,
+              0.002400000113993883,
+              -0.02800000086426735
+            ],
+            [
+              0.006750000175088644,
+              0.00215000007301569,
+              -0.02800000086426735
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              5,
+              4
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              6,
+              5
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              7,
+              6
+            ],
+            [
+              3,
+              0,
+              4
+            ],
+            [
+              3,
+              4,
+              7
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              4,
+              6,
+              7
+            ]
+          ]
+        },
+        {
+          "shape": "convex",
+          "center_m": [
+            0,
+            0,
+            0
+          ],
+          "vertices_m": [
+            [
+              0.006750000175088644,
+              0.00215000007301569,
+              -0.03799999877810478
+            ],
+            [
+              0.007000000216066837,
+              0.002400000113993883,
+              -0.03799999877810478
+            ],
+            [
+              -0.007000000216066837,
+              0.002400000113993883,
+              -0.03799999877810478
+            ],
+            [
+              -0.006750000175088644,
+              0.00215000007301569,
+              -0.03799999877810478
+            ],
+            [
+              0.006750000175088644,
+              0.00215000007301569,
+              -0.02800000086426735
+            ],
+            [
+              0.007000000216066837,
+              0.002400000113993883,
+              -0.02800000086426735
+            ],
+            [
+              -0.007000000216066837,
+              0.002400000113993883,
+              -0.02800000086426735
+            ],
+            [
+              -0.006750000175088644,
+              0.00215000007301569,
+              -0.02800000086426735
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              5,
+              4
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              6,
+              5
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              7,
+              6
+            ],
+            [
+              3,
+              0,
+              4
+            ],
+            [
+              3,
+              4,
+              7
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              4,
+              6,
+              7
+            ]
+          ]
+        },
+        {
+          "shape": "convex",
+          "center_m": [
+            0,
+            0,
+            0
+          ],
+          "vertices_m": [
+            [
+              -0.006750000175088644,
+              0.00215000007301569,
+              -0.03799999877810478
+            ],
+            [
+              -0.007000000216066837,
+              0.002400000113993883,
+              -0.03799999877810478
+            ],
+            [
+              -0.007000000216066837,
+              0.0,
+              -0.03799999877810478
+            ],
+            [
+              -0.006750000175088644,
+              0.0,
+              -0.03799999877810478
+            ],
+            [
+              -0.006750000175088644,
+              0.00215000007301569,
+              -0.02800000086426735
+            ],
+            [
+              -0.007000000216066837,
+              0.002400000113993883,
+              -0.02800000086426735
+            ],
+            [
+              -0.007000000216066837,
+              0.0,
+              -0.02800000086426735
+            ],
+            [
+              -0.006750000175088644,
+              0.0,
+              -0.02800000086426735
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              5,
+              4
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              6,
+              5
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              7,
+              6
+            ],
+            [
+              3,
+              0,
+              4
+            ],
+            [
+              3,
+              4,
+              7
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              4,
+              6,
+              7
+            ]
+          ]
+        },
+        {
+          "shape": "convex",
+          "center_m": [
+            0,
+            0,
+            0
+          ],
+          "vertices_m": [
+            [
+              -0.006750000175088644,
+              0.0,
+              -0.03799999877810478
+            ],
+            [
+              -0.007000000216066837,
+              0.0,
+              -0.03799999877810478
+            ],
+            [
+              -0.006020000204443932,
+              -0.002400000113993883,
+              -0.03799999877810478
+            ],
+            [
+              -0.005805000197142363,
+              -0.00215000007301569,
+              -0.03799999877810478
+            ],
+            [
+              -0.006750000175088644,
+              0.0,
+              -0.02800000086426735
+            ],
+            [
+              -0.007000000216066837,
+              0.0,
+              -0.02800000086426735
+            ],
+            [
+              -0.006020000204443932,
+              -0.002400000113993883,
+              -0.02800000086426735
+            ],
+            [
+              -0.005805000197142363,
+              -0.00215000007301569,
+              -0.02800000086426735
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              5,
+              4
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              6,
+              5
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              7,
+              6
+            ],
+            [
+              3,
+              0,
+              4
+            ],
+            [
+              3,
+              4,
+              7
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              4,
+              6,
+              7
+            ]
+          ]
+        },
+        {
+          "shape": "box",
+          "center_m": [
+            0,
+            -0.0014399999999999999,
+            -0.0324
+          ],
+          "half_extents_m": [
+            0.00504,
+            0.00028799999999999995,
+            0.0044
+          ]
+        },
+        {
+          "shape": "box",
+          "center_m": [
+            0,
+            0.0014399999999999999,
+            -0.0324
+          ],
+          "half_extents_m": [
+            0.00504,
+            0.00028799999999999995,
+            0.0044
+          ]
+        },
+        {
+          "shape": "capsule",
+          "center_m": [
+            0,
+            0,
+            0.0035
+          ],
+          "radius_m": 0.0043,
+          "half_length_m": 0.0035
+        }
+      ],
+      "materials": {
+        "plastic": {
+          "color": [
+            0.18,
+            0.2,
+            0.23
+          ],
+          "roughness": 0.46,
+          "metallic": 0
+        },
+        "metal": {
+          "color": [
+            0.69,
+            0.73,
+            0.78
+          ],
+          "roughness": 0.32,
+          "metallic": 1
+        },
+        "boot": {
+          "color": [
+            0.1,
+            0.11,
+            0.13
+          ],
+          "roughness": 0.75,
+          "metallic": 0
+        }
+      },
+      "mating": {
+        "profile": "hdmi",
+        "width_m": 0.014,
+        "height_m": 0.0048,
+        "clearance_m": 0.0004,
+        "tip_z_m": -0.038,
+        "seat_origin_z_m": 0.0288,
+        "depth_m": 0.013000000000000001,
+        "wall_m": 0.002,
+        "accepted_types": [
+          "hdmi"
+        ],
+        "roll_free": false,
+        "description": "Keyed hollow metal shell and physical socket tongue; decorative 19-contact rows, no electrical or detent model."
+      }
+    }
+  },
+  "ends": [
+    {
+      "type": "usb_c"
+    },
+    {
+      "type": "usb_c"
+    }
+  ],
+  "simulation": {
+    "fps": 60,
+    "substeps": 48,
+    "iterations": 32,
+    "contact_stiffness_N_m": 100000,
+    "contact_damping_Ns_m": 60,
+    "friction": 0.55,
+    "collision_gap_m": 0.0008,
+    "linear_drag_per_s": 0.25,
+    "angular_drag_per_s": 0.7
+  },
+  "notes": [
+    "SI units; rod mass is linear_density times rest arclength; collision and visual geometry have zero density.",
+    "Section rigidities are divided by each joint dual length, including half cells at the mounts.",
+    "Illustrative effective mechanics, not a calibrated USB or HDMI product.",
+    "Dynamics tuning: distinct axial/shear rigidity and relative bend/twist damping, angular Dahl internal friction; illustrative, not measured cable calibration. No plasticity, sleeping or reference-pose adaptation."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "source": "newton/examples/assets/rj45_plug.usd",
+  "source_sha256": "50c95bcfb63544777f9148d548aac6f16b62f65cacbaaa9316453d579de4b4fa",
+  "license": "Apache-2.0 (Newton repository)",
+  "units": "m",
+  "conversion": "Apply authored world transforms and retain Newton USD sharp-edge splits; no remeshing."
+}

@@ -1,0 +1,138 @@
+{
+  "query_date": "2026-10-28",
+  "sources": {
+    "usb_cc": {
+      "title": "StarTech USB2CC1M",
+      "url": "https://media.startech.com/cms/pdfs/usb2cc1m_datasheet.pdf",
+      "facts": "USB-C/C, 1 m, 36 g, black, PVC, 22/30 AWG, USB 2.0, 60 W; cable OD not stated.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "usb_braid": {
+      "title": "StarTech USB2CC1MNCBR",
+      "url": "https://media.startech.com/cms/pdfs/usb2cc1mncbr_datasheet.pdf",
+      "facts": "USB-C/C, 1 m, 34 g, 4.5 mm OD, black, TPE/nylon, 23/28 AWG, 60 W, USB 2.0; no DP Alt Mode.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "usb_fast": {
+      "title": "StarTech USB31CC1M",
+      "url": "https://media.startech.com/cms/pdfs/usb31cc1m_datasheet.pdf",
+      "facts": "USB-C/C, 1 m, 48 g, black, PVC, USB 10 Gbps, 60 W; cable OD not stated.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "usb_ac": {
+      "title": "StarTech USB2AC1M",
+      "url": "https://media.startech.com/cms/pdfs/usb2ac1m_datasheet.pdf",
+      "facts": "USB-A/C, 1 m, 41 g, black, PVC, 20/28 AWG, USB 2.0; cable OD not stated.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "usb_ab": {
+      "title": "StarTech USB2HAB2M",
+      "url": "https://media.startech.com/cms/pdfs/usb2hab2m_datasheet.pdf",
+      "facts": "USB-A/B, 2 m, 76.5 g, 4.5 mm OD, black, PVC, 24/28 AWG, USB 2.0.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "usb_cb": {
+      "title": "StarTech USB2CB1M",
+      "url": "https://media.startech.com/cms/pdfs/usb2cb1m_datasheet.pdf",
+      "facts": "USB-C/B, 1 m, 27 g, black, PVC, USB 2.0; OD and AWG not stated.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "hdmi": {
+      "title": "StarTech HDMI2-CABLE-4K60-2M",
+      "url": "https://media.startech.com/cms/pdfs/hdmi2-cable-4k60-2m_datasheet.pdf",
+      "facts": "HDMI Type-A/A, 2 m, 95 g, 6 mm OD, black, TPE, 30 AWG, 18 Gbps, 4K60.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "dp": {
+      "title": "StarTech DISPL2M",
+      "url": "https://media.startech.com/cms/pdfs/displ2m_datasheet.pdf",
+      "facts": "Full-size DP/DP, 2 m, 146 g, 7.3 mm OD, black, PVC, 28 AWG, latching DP 1.2.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "usb_dp": {
+      "title": "StarTech CDP2DPMM1MB",
+      "url": "https://media.startech.com/cms/pdfs/cdp2dpmm1mb_datasheet.pdf",
+      "facts": "USB-C to DP, 1 m, 34 g, black, 4K60 DP 1.2; requires source DP Alt Mode, no PD pass-through; OD not stated.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "cat6": {
+      "title": "StarTech CAT6UTP1MBL",
+      "url": "https://media.startech.com/cms/pdfs/cat6utp1mbl_datasheet.pdf",
+      "facts": "RJ45/RJ45, 1 m, 47 g, 6 mm OD, blue PVC, 24 AWG stranded copper, four UTP pairs.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "cat6a": {
+      "title": "StarTech NLBK-2M-CAT6A-PATCH",
+      "url": "https://media.startech.com/cms/pdfs/nlbk-2m-cat6a-patch_datasheet.pdf",
+      "facts": "RJ45/RJ45, 2 m, 80 g, 5.7 mm OD, black LSZH, 27 AWG, S/FTP, 500 MHz, 10 Gbps.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "trs": {
+      "title": "StarTech MU6MMS",
+      "url": "https://media.startech.com/cms/pdfs/mu6mms_datasheet.pdf",
+      "facts": "3.5 mm TRS male/male, nominal 1.8 m, 25 g, 3 mm OD, black PVC, 28 AWG.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "dc_a": {
+      "title": "Delock 82197",
+      "url": "https://cdn-reichelt.de/documents/datenblatt/E910/DELOCK_82197_DB_EN.pdf",
+      "facts": "Manufacturer-authored PDF hosted by distributor: USB-A to 5.5 x 2.1 mm DC male, approximately 1 m including connectors, 5 V, centre positive; OD and mass unavailable.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "dc_c": {
+      "title": "Delock 85397",
+      "url": "https://cdn-reichelt.de/documents/datenblatt/E910/DELOCK_85397_DB-EN.pdf",
+      "facts": "Manufacturer-authored PDF hosted by distributor: USB-C to 5.5 x 2.1 mm DC male, 1 m including connectors, 24 AWG, 5 V/1.5 A, centre positive, 5.1 kohm resistor; no higher-voltage PD trigger.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "xlr_bulk": {
+      "title": "Cordial CMK 222",
+      "url": "https://www.cordial-cables.com/en/products/cmk-222",
+      "facts": "Bulk microphone cable: PVC, 6.4 mm OD, 53 g/m, two 0.22 mm2 cores (24 AWG), copper spiral shield; available black/blue and other colours.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "xlr_lengths": {
+      "title": "Cordial CCM FM",
+      "url": "https://www.cordial-cables.com/en/products/ccm-fm",
+      "facts": "XLR 3-pin female/male assembled cable; catalog lengths include 1, 2.5 and 5 m. This assembly uses a different bulk cable from CMK 222.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "xlr_end": {
+      "title": "Neutrik NC3FXX",
+      "url": "https://www.neutrik.us/en-us/product/nc3fxx",
+      "facts": "3-contact female cable-mounted XLR connector with latch; cable diameter acceptance 3.5 to 8 mm. Template geometry is original and approximate.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "schuko": {
+      "title": "StarTech PXT101EUR",
+      "url": "https://media.startech.com/cms/pdfs/pxt101eur_datasheet.pdf",
+      "facts": "Schuko CEE7/7 to C13, 2 m, 206 g, black, three 0.75 mm2 cores. Sheet lists H05VV-F and SVT inconsistently; OD not stated.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    },
+    "euro": {
+      "title": "InLine 16654W",
+      "url": "https://www.inline-info.com/en/InLine-power-cable-Euro-male-Euro8-male-white-1.5m",
+      "facts": "Europlug CEE7/16 to C7, 1.5 m, net 77 g, white H03VVH2-F, two 0.75 mm2 cores, 6 x 4 mm jacket. Page also has an inconsistent 1500 cm article-length field; explicit 1.50 m length is used.",
+      "query_date": "2026-10-28",
+      "kind": "manufacturer_reference"
+    }
+  }
+}

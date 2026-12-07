@@ -1,0 +1,165 @@
+{
+  "source": "User-supplied fixture STL set",
+  "rights": "User-provided CAD; original rights retained.",
+  "scale_to_m": 0.001,
+  "source_units": "STL has no unit tag; interpreted as mm from 30/60 mm mounting feet and 4.5 mm bores.",
+  "frame": "Right-handed, +Z up; origin at mounting-foot bounding-box center on its underside.",
+  "geometry_changes": "Rigid rotation/translation and mm-to-m conversion only; all source triangles retained.",
+  "mounting": "Place by local_xy_m. Source bores are retained; board screw compatibility is not assumed.",
+  "physics": "Fixed concave meshes, shared by rendering and collision; no elastic snap-in or retention model.",
+  "support_assembly": "No legacy wire-to-base adapter is added to the replacement support.",
+  "assets": {
+    "clip_Xiaolong_v1": {
+      "source_sha256": "88b8f98a3fe991637f44818487ee1359eb8c75bd0462bfa0a28bf7721e5c1b47",
+      "type": "c",
+      "guide_center_m": [
+        0,
+        0,
+        0.01
+      ],
+      "guide_axis": 1,
+      "source_file": "clip_Xiaolong_v1.STL",
+      "mesh": "clip_Xiaolong_v1.npz",
+      "source_origin_mm": [
+        15.0,
+        0.0,
+        4.75
+      ],
+      "source_to_mounted_rotation": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.014999999664723873,
+          -0.004749999847263098,
+          0.0
+        ],
+        [
+          0.014999999664723873,
+          0.004749999847263098,
+          0.016559824347496033
+        ]
+      ],
+      "dimensions_m": [
+        0.029999999329447746,
+        0.009499999694526196,
+        0.016559824347496033
+      ],
+      "vertex_count": 432,
+      "triangle_count": 868,
+      "watertight": true
+    },
+    "clip_support_v1": {
+      "source_sha256": "134674fdf604f91a9eef2929120fa3e46aedfa91de48b78166f12c3bf6ac2629",
+      "type": "base",
+      "source_file": "clip_support_v1.STL",
+      "mesh": "clip_support_v1.npz",
+      "source_origin_mm": [
+        30.0,
+        0.0,
+        15.0
+      ],
+      "source_to_mounted_rotation": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.029999999329447746,
+          -0.014999999664723873,
+          0.0
+        ],
+        [
+          0.029999999329447746,
+          0.014999999664723873,
+          0.05400000140070915
+        ]
+      ],
+      "dimensions_m": [
+        0.05999999865889549,
+        0.029999999329447746,
+        0.05400000140070915
+      ],
+      "vertex_count": 1965,
+      "triangle_count": 3938,
+      "watertight": true
+    },
+    "round_clip_v1": {
+      "source_sha256": "a56666586d30407bcb0d284cac55759921b5e10259609fe5272a1bdf4cf2fc26",
+      "type": "peg",
+      "stem_radius_m": 0.015,
+      "wrap_height_m": 0.025,
+      "source_file": "round_clip_v1.STL",
+      "mesh": "round_clip_v1.npz",
+      "source_origin_mm": [
+        30.0,
+        0.0,
+        23.947487831115723
+      ],
+      "source_to_mounted_rotation": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "bounds_m": [
+        [
+          -0.029999999329447746,
+          -0.023923160508275032,
+          0.0
+        ],
+        [
+          0.029999999329447746,
+          0.023946598172187805,
+          0.06118658557534218
+        ]
+      ],
+      "dimensions_m": [
+        0.05999999865889549,
+        0.04786975681781769,
+        0.06118658557534218
+      ],
+      "vertex_count": 2999,
+      "triangle_count": 6006,
+      "watertight": true
+    }
+  }
+}

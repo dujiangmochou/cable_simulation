@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "extends": "removal_core.json",
+  "cable": {
+    "product": {
+      "distribution": "choice",
+      "values": ["usb_ac_usb2_1m_white", "usb_cc_60w_pvc_1m_white", "usb_cc_60w_braided_1m_black", "cat6_utp_2m_yellow", "cat6_utp_1m_blue"]
+    }
+  },
+  "removal": {
+    "wire_count": {
+      "distribution": "by_difficulty",
+      "values": {
+        "simple": {"distribution": "uniform_integer", "range": [3, 4]},
+        "medium": {"distribution": "uniform_integer", "range": [5, 7]},
+        "complex": {"distribution": "uniform_integer", "range": [8, 10]}
+      },
+      "unit": "cables",
+      "source": "episode_design",
+      "basis": "Authored count bands and mixing requirements, pending empirical task-difficulty calibration. Cutting remains disallowed."
+    }
+  },
+  "difficulty": {
+    "simple": {"minimum_mixed_pairs": 1, "mixing_maximum_actions": 6},
+    "medium": {"minimum_mixed_pairs": 2, "mixing_maximum_actions": 10},
+    "complex": {"minimum_mixed_pairs": 3, "mixing_maximum_actions": 12}
+  }
+}

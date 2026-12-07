@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "name": "Three same-color black cables in a tangled pile",
+  "target_id": "usb_target",
+  "table_top_m": 0.75,
+  "layout_source": "User frontal photograph 微信图片_20261025120102_511_306.jpg for stand and Franka mounting only; retain the existing simple table. Visual dimensional estimates, not a measured robot installation.",
+  "rig": {
+    "table_color_rgb": [
+      0.9,
+      0.9,
+      0.9
+    ],
+    "dimension_status": "Photo estimates in metres. Both robot bases attach to the front face of the horizontal extrusion beam, with local +Z pointing toward the workspace (-Y).",
+    "column_center_m": [
+      0,
+      0.39,
+      0.94
+    ],
+    "column_size_m": [
+      0.16,
+      0.16,
+      1.64
+    ],
+    "beam_center_m": [
+      0,
+      0.37,
+      1.18
+    ],
+    "beam_size_m": [
+      1.02,
+      0.12,
+      0.12
+    ],
+    "grasp_arm": {
+      "base_m": [
+        -0.24,
+        0.27,
+        1.18
+      ],
+      "rotation_xyzw": [
+        0.7071067811865476,
+        0,
+        0,
+        0.7071067811865476
+      ]
+    },
+    "scissor_arm": {
+      "base_m": [
+        0.24,
+        0.27,
+        1.18
+      ],
+      "rotation_xyzw": [
+        0,
+        -0.7071067811865476,
+        0.7071067811865476,
+        0
+      ],
+      "mount_clock_deg": 180,
+      "initial_joints_rad": [
+        0.1543922394,
+        -1.3118146114,
+        -1.6852290897,
+        -1.775090549,
+        -2.7914998531,
+        4.0066135179,
+        -1.7684540454
+      ],
+      "pose_reference": "Frontal user photograph: lower arm extends to the right, forearm rises with its white housing facing the camera, wrist folds inward to the left. Joint pose is a visual reconstruction from one photograph, not a measured robot state."
+    },
+    "scissor_park_pose": [
+      0.1714559124,
+      -0.1045009645,
+      1.7315108171,
+      0.1308605698,
+      -0.6926699261,
+      0.6948755972,
+      0.1422364679
+    ],
+    "scissor_ready_joints_rad": [
+      -0.2276903391,
+      -1.0029393435,
+      -1.7056035995,
+      -2.2557148933,
+      -0.5063772798,
+      0.5444999933,
+      -0.9724078774
+    ],
+    "extract_offset_xy_m": [
+      [
+        -0.1,
+        -0.025
+      ],
+      [
+        -0.1,
+        -0.025
+      ]
+    ],
+    "preferred_cut_roll_rad": [
+      0.5235987755982988,
+      1.5707963267948966
+    ],
+    "grip_pad_compression_m": 0.0004,
+    "overhead_camera": {
+      "name": "Fixed overhead RGB camera (generic visual housing)",
+      "position_m": [
+        0.06,
+        -0.01,
+        1.815
+      ],
+      "target_m": [
+        0.06,
+        -0.01,
+        0.75
+      ],
+      "image_up_world": [
+        0,
+        1,
+        0
+      ],
+      "vertical_fov_deg": 43,
+      "near_m": 0.005,
+      "resolution_px": [
+        1024,
+        1024
+      ],
+      "status": "Ideal pinhole rendering camera; estimated placement, no distortion or sensor noise calibration."
+    }
+  },
+  "mechanical_status": "Qualitative showcase estimates; product provenance is retained in each resolved variant. Initial strain and twist relax under dynamics; no fixed pretension or plastic initialization.",
+  "wires": [
+    {
+      "id": "usb_target",
+      "product_id": "usb_cc_60w_pvc_1m_white",
+      "length_m": 1.8,
+      "mass_scale": 1.0,
+      "stiffness_scale": 1.0,
+      "initial_axial_prestrain": 0.0,
+      "initial_twist_rad": -1.5710814554032009,
+      "initial_twist_basis": "Loaded torsion aligns the two original plug housings for stock vertical finger pads; not a natural twist or identified product property.",
+      "color_rgb": [
+        0.09019607843137255,
+        0.09803921568627451,
+        0.11372549019607843
+      ]
+    },
+    {
+      "id": "yellow_cat6",
+      "product_id": "cat6_utp_2m_yellow",
+      "initial_coil_windings": 3.0,
+      "initial_xy_center_m": [
+        -0.04,
+        -0.1
+      ],
+      "length_m": 1.0,
+      "mass_scale": 1.1,
+      "stiffness_scale": 1.0,
+      "initial_axial_prestrain": 0.003,
+      "initial_twist_rad": 0.35,
+      "color_rgb": [
+        0.09019607843137255,
+        0.09803921568627451,
+        0.11372549019607843
+      ]
+    },
+    {
+      "id": "extension_white",
+      "product_id": "schuko_c13_3m_black",
+      "initial_coil_windings": 4.0,
+      "initial_xy_center_m": [
+        -0.04,
+        -0.1
+      ],
+      "length_m": 2.1,
+      "mass_scale": 1.0,
+      "stiffness_scale": 1.3,
+      "initial_axial_prestrain": 0.0025,
+      "initial_twist_rad": -0.2,
+      "color_rgb": [
+        0.09019607843137255,
+        0.09803921568627451,
+        0.11372549019607843
+      ]
+    }
+  ],
+  "appearance_status": "Custom black appearance variants of the original USB-C, yellow RJ45 and white Schuko products. Recoloring is not claimed to be a factory specification."
+}

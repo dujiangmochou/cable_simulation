@@ -1,0 +1,151 @@
+PREMIUM HIGH SPEED HDMI™
+CABLE WITH ETHERNET
+Smooth images in 4K or Full HD in 3D over 0.5 to 10 metres and many years. The reason:
+a strong plug, gold-plated connectors and a flexible triple shielded premium cable.
+
+                                                                                                      A PLUG
+                                                                                                      THAT PROTECTS AGAINST CABLE BREAKAGE
+                                                                                                      The plug of the Clicktronic Premium High Speed HDMI™
+                                                                                                      cable with Ethernet consists of three ABS and PVC
+                                                                                                      parts, making it both flexible and robust: if you, for
+                                                                                                      instance, pull the cable with a jerk, it absorbs some of
+                                                                                                      the energy and protects the inner conductor.
+
+                                                                                                      GOLD-PLATED CONNECTORS
+                                                                                                      TO ENSURE A LONG SERVICE LIFE
+                                                                                                      To make sure that the connectors remain rust-free,
+                                                                                                      they are coated with 24 Carat gold. This prevents
+                                                                                                      them from oxidising. Plus: unlike many materials, gold
+                                                                                                      is excellent at transmitting signals – for resistance-
+                                                                                                      free transmission, completely without any interruptions.
+
+                                                                                                      TRIPLE SHIELDED TO AVOID FLICKERING
+                                                                                                      No flickering, even if several cables run in parallel
+                                                                                                      or the smartphone is lying right next to the cable:
+                                                                                                      the triple shielding consisting of aluminium foil and
+                                                                                                      copper braiding intercepts interfering signals. Even
+                                                                                                      with stronger electromagnetic fields.
+
+                                                                                                      OFC INNER CONDUCTORS FOR BRILLIANT
+A FLEXIBLE AND ROBUST PVC JACKET                                                                      SIGNAL QUALITY
+The robust PVC jacket protects the Clicktronic                                                        Pin-sharp images, brilliant audio – even after years:
+Premium High Speed HDMI™ cable with Ethernet and                                                      the inner conductors made from 99.9 % oxygen-free
+keeps it flexible enough to bend around any corner –                                                  copper (OFC) are designed not to come into contact
+no matter how long it has spent in one position.                                                      with oxygen. This means that they do not oxidise and
+The reason: the PVC does not absorb water, even in                                                    they transmit signals excellently, just like on the very
+humid conditions. This means that the cable does                                                      first day.
+not become porous.
+
+
+SUBJECT TO CHANGE. MODEL SIMILAR. HDMI™, THE HDMI™ LOGO AND HIGH-DEFINITION MULTIMEDIA INTERFACE ARE TRADEMARKS OR REGISTERED TRADEMARKS OF HDMI LICENSING LLC
+IN THE USA AND OTHER COUNTRIES. ALL BRAND NAMES ARE REGISTERED TRADEMARKS OF THEIR RESPECTIVE OWNERS.
+
+
+
+
+CLICKTRONIC PREMIUM HIGH SPEED HDMI™ CABLE WITH ETHERNET                                    1/3
+PREMIUM HIGH SPEED HDMI™
+CABLE WITH ETHERNET
+
+
+HIGH RESOLUTION OVER UP TO 10 METRES                                                                  SEVERAL CHANNELS FOR INCREASE CONVENIENCE
+Smooth streaming, presenting and gameplay: The                                                        The Audio Return Channel (ARC) transmits and receives
+Clicktronic Premium High Speed HDMI™ cable with                                                       digital audio signals simultaneously. The Ethernet
+Ethernet allows you to transmit video and audio signals                                               Channel (HEC) transmits the Internet signal e.g. from
+from a gaming PC to a monitor or from a console or                                                    a console to a TV. And, thanks to Consumer Electronics
+a receiver to a TV – over 0.5 to 10 metres and with                                                   Control (CEC), the television automatically switches
+a resolution of up to 4K (3840 × 2160 px) at 60 Hz or                                                 on with the console and selects the right HDMI™ port.
+Full HD (1920 × 1080 px)in 3D at 60 Hz.                                                               Plus: you can control the volume of the console directly
+                                                                                                      using the TV remote control.
+
+
+
+
+INPUT                                                                                                 OUTPUT
+
+
+
+
+ALL ADVANTAGES AT A GLANCE
+
+
+        HIGH RESOLUTION                                            BRILLIANT SIGNAL QUALITY                                      STRONG PLUG
+        From up to 4K (3840 × 2160 px) at 60 Hz or                 No oxidation thanks to an inner conductor                     PVC and ABS ensure maximum flexibility
+        Full HD (1920 × 1080 px) in 3D at 60 Hz.                   made from 99.9 % oxygen-free copper (OFC).                    in the event of a jerk on the cable.
+
+        MULTIFUNCTIONAL                                            NO FLICKERING                                                 RUST-FREE CONNECTOR
+        Thanks to several channels: HEC, ARC, CEC.                 Thanks to triple insulation.                                  Even after years – thanks to a 24 Carat
+                                                                                                                                 gold coating.
+                                                                   FLEXIBLE AND ROBUST CABLE
+                                                                   Thanks to the PVC jacket, which can be
+                                                                   bent optimally even after years.
+
+
+
+SUBJECT TO CHANGE. MODEL SIMILAR. HDMI™, THE HDMI™ LOGO AND HIGH-DEFINITION MULTIMEDIA INTERFACE ARE TRADEMARKS OR REGISTERED TRADEMARKS OF HDMI LICENSING LLC
+IN THE USA AND OTHER COUNTRIES. ALL BRAND NAMES ARE REGISTERED TRADEMARKS OF THEIR RESPECTIVE OWNERS.
+
+
+
+
+CLICKTRONIC PREMIUM HIGH SPEED HDMI™ CABLE WITH ETHERNET                                    2/3
+PREMIUM HIGH SPEED HDMI™
+CABLE WITH ETHERNET
+   SIGNAL TRANSMISSION                                                                                     CIRCUIT DIAGRAM
+                                                                                                      P1 HDMI™ A                  P2 HDMI™ A       P1 HDMI™ A             P2 HDMI™ A
+   TRANSMISSION TYPES: digital audio and video signals
+   MAX. BANDWIDTH (MHz): 600 (0.5 – 10 m)
+                                                                                                       1                                      1     10                              10
+   MAX. TRANSMISSION RATE (Gbit / s): 18 (0.5 – 10 m)
+                                                                                                       3                                      3     12                              12
+   WAVE IMPEDANCE (Ω): 100                                                                             2                                      2     11                              11
+                                                                                                       4                                      4     14                              14
+                                                                                                       6                                      6     19                              19
+   CABLE CROSS-SECTION
+                                                                                                       5                                      5     17                              17
+                                                                                                       7                                      7     13                              13
+                                                                                                       9                                      9     15                              15
+                                                                                                       8                                      8     16                              16
+   PVC jacket                                                            Insulation
+                                                                                                                                                    18                              18
+   Insulation                                                     OFC conductor
+                                                                                                      CASINGCASING
+   Copper braiding                                                    AL-shielding
+   AL- / Mylar®-                                                        Grounding
+   shielding
+
+
+
+
+   SUPPORTED FORMATS                                                                                       PRODUCT DATA
+   AUDIO STANDARDS               Audio Return Channel (ARC), Dolby Digital /                           CABLE LENGTH ∅ INNER CONDUCTOR                            AWG   ∅ OUTER JACKET
+                                 Plus, Dolby TrueHD, DTS-HD Master Audio™,
+                                                                                                           0.5 – 3 m                     1 × 0.25 mm             30       6.0 mm
+                                 DVD-Audio, SA-CD
+                                                                                                                 5m          1 × 0.40 + 1 × 0.32 mm         26 + 28       8.2 mm
+   OTHER STANDARDS               HDMI™ Ethernet Channel (HEC), 3D, HDCP
+                                 2.2, CEC, 4K (2160 i / p), Full HD (1080 i / p),                          7.5 – 10 m         1 × 0.51 + 1 × 0.32 mm        24 + 28       10.0 mm
+                                 HD ready (720 i / p), SDTV (480 i / p)
+
+   COLOUR SPACES                 HDR, 16 / 24 bit RGB / YUV, Deep Color,
+                                 x.v.Color™
+
+
+       CABLE LENGTH                RRP       Packaged unit            SKU             EAN
+             0.5 m               10.99 €        1 / 20 / 40          70300            4040849703003
+             1.0 m               12.99 €        1 / 20 / 40          70301            4040849703010
+             1.5 m               14.99 €        1 / 20 / 40          70302            4040849703027
+             2.0 m               16.99 €        1 / 15 / 30          70303            4040849703034
+             3.0 m               19.99 €        1 / 12 / 24          70304            4040849703041
+             5.0 m               29.99 €        1 / 10 / 20          70305            4040849703058
+             7.5 m               39.99 €         1 / 8 / 16          70306            4040849703065
+            10.0 m               49.99 €           1/6               70307            4040849703072
+
+SUBJECT TO CHANGE. MODEL SIMILAR. HDMI™, THE HDMI™ LOGO AND HIGH-DEFINITION MULTIMEDIA INTERFACE ARE TRADEMARKS OR REGISTERED TRADEMARKS OF HDMI LICENSING LLC
+IN THE USA AND OTHER COUNTRIES. ALL BRAND NAMES ARE REGISTERED TRADEMARKS OF THEIR RESPECTIVE OWNERS.
+
+
+
+
+CLICKTRONIC PREMIUM HIGH SPEED HDMI™ CABLE WITH ETHERNET                                    3/3
+

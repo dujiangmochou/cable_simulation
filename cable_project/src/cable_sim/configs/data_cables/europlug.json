@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "name": "europlug cable asset",
+  "cable": {
+    "length_m": 0.6,
+    "radius_m": 0.003,
+    "segments": 24,
+    "linear_density_kg_m": 0.065,
+    "section_rigidities": {
+      "stretch_N": 1200,
+      "shear_N": 400,
+      "bend_Nm2": 7e-05,
+      "twist_Nm2": 2.5e-05
+    },
+    "damping_time_s": {
+      "stretch": 0.0015,
+      "shear": 0.003,
+      "bend": 0.06,
+      "twist": 0.04
+    },
+    "strain_relief": {
+      "length_m": 0.025,
+      "stiffness_scale": 4,
+      "radius_m": 0.0035
+    },
+    "surface": {
+      "finish": "rubber",
+      "color": [
+        0.045,
+        0.05,
+        0.06
+      ],
+      "roughness": 0.72,
+      "metallic": 0,
+      "texture": null,
+      "normal_map": null,
+      "normal_strength": 0.25,
+      "repeat_length_m": 0.024,
+      "rings_per_segment": 6,
+      "sides": 48
+    },
+    "internal_friction": {
+      "curvature_envelope_per_m": 8.0,
+      "transition_curvature_per_m": 2.5
+    }
+  },
+  "connector_library": "../connectors/library.json",
+  "ends": [
+    {
+      "type": "europlug"
+    },
+    {
+      "type": "iec_c13"
+    }
+  ],
+  "simulation": {
+    "fps": 60,
+    "substeps": 48,
+    "iterations": 32,
+    "contact_stiffness_N_m": 100000,
+    "contact_damping_Ns_m": 90,
+    "friction": 0.55,
+    "collision_gap_m": 0.0008,
+    "linear_drag_per_s": 0.25,
+    "angular_drag_per_s": 0.7
+  },
+  "notes": [
+    "SI units; rod mass is linear_density times rest arclength; collision and visual geometry have zero density.",
+    "Section rigidities are divided by each joint dual length, including half cells at the mounts.",
+    "Illustrative effective mechanics, not calibrated to a measured cable product.",
+    "Dynamics tuning: distinct axial/shear rigidity and relative bend/twist damping, angular Dahl internal friction; illustrative, not measured cable calibration. No plasticity, sleeping or reference-pose adaptation."
+  ]
+}

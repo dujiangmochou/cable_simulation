@@ -1,0 +1,10 @@
+{
+  "schema_version": 2,
+  "extends": "default.json",
+  "scene": "routing",
+  "catalog": "cable_templates",
+  "cable": {
+    "product": {"distribution": "choice", "values": ["usb_ac_usb2_1m_white", "usb_cc_60w_pvc_1m_white", "usb_cc_60w_braided_1m_black"]}
+  },
+  "evaluation": {"split": "train", "manifest": "splits/product_holdout.json"}
+}

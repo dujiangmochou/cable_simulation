@@ -1,0 +1,34 @@
+{
+  "simulation": {
+    "segments": 192,
+    "substeps": 32,
+    "iterations": 32,
+    "joint_linear_stiffness": 1000000,
+    "rigid_block_dim": 32,
+    "no_graph": false
+  },
+  "trial": {
+    "settle_s": 1.0,
+    "speed_m_s": 0.003,
+    "hold_s": 0.5,
+    "bottom_hold_s": 0.5,
+    "horizontal_stroke_m": 0.006,
+    "horizontal_speed_m_s": 0.002,
+    "stall_s": 2.0,
+    "maximum_seconds": 16.0,
+    "entry_height_m": 0.018,
+    "sag_m": {
+      "straight_no_pretension": 0.001,
+      "relaxed": 0.005
+    }
+  },
+  "geometries": [
+    {
+      "distance_m": 0.1,
+      "grip_height_m": 0.033,
+      "grip_offset_tcp_z_m": 0,
+      "tilt_deg": 25,
+      "stroke_m": 0.014
+    }
+  ]
+}

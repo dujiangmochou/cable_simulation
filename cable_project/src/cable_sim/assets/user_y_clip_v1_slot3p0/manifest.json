@@ -1,0 +1,100 @@
+{
+  "asset": "Y-Clip-v1-slot3p0",
+  "source": "User-authorized 3.0 mm slot derivative of complete Y_clip_v1.STL",
+  "source_file": "Y_clip_v1_slot3p0.STL",
+  "source_sha256": "ea459eb393de0ed98f5fa263f0ea6ff6e3a94e91ca9f332624602d3affcfa971",
+  "rights": "User-provided CAD; original rights retained.",
+  "source_units": "STL has no unit tag; interpreted as mm from 30 mm base, 20 mm hole pitch and 4.5 mm bores.",
+  "scale_to_m": 0.001,
+  "source_origin_mm": [
+    15.0,
+    0.0,
+    4.75
+  ],
+  "source_to_mounted_rotation": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "frame": "Right-handed; source +Y becomes mounted +Z; source +Z becomes mounted -Y. Base underside z=0, hole midpoint x=y=0.",
+  "mesh": "mesh.npz",
+  "dimensions_m": [
+    0.029968224465847015,
+    0.009499999694526196,
+    0.018745427951216698
+  ],
+  "bounds_m": [
+    [
+      -0.014984112232923508,
+      -0.004749999847263098,
+      0.0
+    ],
+    [
+      0.014984112232923508,
+      0.004749999847263098,
+      0.018745427951216698
+    ]
+  ],
+  "vertex_count": 286,
+  "triangle_count": 576,
+  "watertight": true,
+  "geometry_changes": "Translate each complete upright and root fillet inward by 2.0 mm; relocate shared coplanar base seam vertices. Preserve base volume/exterior planes, holes, all y/z coordinates, wall thickness, fillet shape, triangle connectivity and total height.",
+  "base_thickness_m": 0.004,
+  "mount_holes_m": [
+    [
+      -0.01,
+      0
+    ],
+    [
+      0.01,
+      0
+    ]
+  ],
+  "hole_diameter_m": 0.0045,
+  "mounting": "Keep complete base flat on board; existing local_xy_m gives its hole midpoint. No extra pedestal.",
+  "straight_slot_width_m": 0.003000000026077032,
+  "floor_center_height_m": 0.004,
+  "straight_slot_top_m": 0.014152326621115208,
+  "axial_length_m": 0.0095,
+  "guide_center_m": [
+    0,
+    0,
+    0.009
+  ],
+  "guide_axis": 1,
+  "slot_centerline_predicate": {
+    "half_span": 0.0045,
+    "half_width": 0.0003,
+    "z_range": [
+      0.00545,
+      0.012352326621115208
+    ]
+  },
+  "predicate_basis": "Informational only; this trial defines radius-dependent depth and separate uncompressed and interference predicates in its pre-run protocol.",
+  "physics": "Original fixed concave collision mesh, Z-harness contact profile unchanged; no elastic fixture deformation added.",
+  "original_source_file": "../user_y_clip_v1/Y_clip_v1.STL",
+  "derived_stl_sha256": "a61eb1dd75b04f9f5bff7d683705215b7e8c974a8a3fbc9486cdc3ec7f21a182",
+  "original_straight_slot_width_m": 0.007000000216066837,
+  "upright_translation_m_per_side": 0.0020000001080334186,
+  "moved_vertex_count": 104,
+  "validation": {
+    "watertight_single_solid": true,
+    "face_normals_unchanged": true,
+    "volume_unchanged": true,
+    "non_base_non_end_faces_rigidly_translated": true,
+    "mount_hole_and_base_perimeter_vertices_unchanged": true,
+    "measured_slot_width_m": 0.003000000026077032
+  }
+}

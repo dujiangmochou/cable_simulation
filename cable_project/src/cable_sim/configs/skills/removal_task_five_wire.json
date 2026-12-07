@@ -1,0 +1,132 @@
+{
+  "max_cuts": 4,
+  "max_grasps": 12,
+  "max_pulls": 30,
+  "max_recoveries": 10,
+  "max_places": 8,
+  "transport_grasp_span_limit_m": 0.6,
+  "max_no_progress": 20,
+  "cut_sites_m": {
+    "wire_001": 0.1093750146955009,
+    "wire_003": 0.06250000839742909,
+    "wire_004": 0.3750000503845743,
+    "wire_002": 0.09375001259614363
+  },
+  "preferred_endpoints": [
+    [
+      "wire_003",
+      0
+    ],
+    [
+      "wire_002",
+      0
+    ],
+    [
+      "wire_001",
+      0
+    ],
+    [
+      "wire_004",
+      0
+    ],
+    [
+      "wire_004",
+      1
+    ],
+    [
+      "wire_001",
+      1
+    ],
+    [
+      "wire_003",
+      1
+    ],
+    [
+      "wire_002",
+      1
+    ],
+    [
+      "wire_000",
+      0
+    ]
+  ],
+  "pull": {
+    "direction": [
+      0,
+      0,
+      1
+    ],
+    "distance_m": 0.08,
+    "speed_m_s": 0.025,
+    "load_limit_N": 3,
+    "timeout_s": 18
+  },
+  "replan_directions": [
+    [
+      -0.5845308899879456,
+      -0.6010918021202087,
+      0.5449883937835693
+    ],
+    [
+      -0.24733847379684448,
+      0.8011313080787659,
+      0.5449883341789246
+    ]
+  ],
+  "place": {
+    "basket_id": "collection",
+    "release_mode": "inside",
+    "speed_m_s": 0.08,
+    "timeout_s": 100,
+    "minimum_transit_height_m": 1.32,
+    "short_component_fixed_orientation": true,
+    "short_component_joint_route": true,
+    "basket_offset_xy_m": [
+      0.14,
+      0.0
+    ]
+  },
+  "cut": {
+    "track_during_closure": true,
+    "closure_tracking_speed_m_s": 0.01,
+    "timeout_s": 90,
+    "retraction_timeout_s": 25,
+    "presentation_position_m": [
+      0.2,
+      -0.28,
+      0.94
+    ],
+    "presentation_speed_m_s": 0.035,
+    "presentation_load_limit_N": 3.0,
+    "presentation_timeout_s": 25,
+    "presentation_orientation_xyzw": [
+      0.9997900724411011,
+      -0.013592749834060669,
+      -0.013735453598201275,
+      0.006785646080970764
+    ],
+    "presentation_tolerance_m": 0.002,
+    "planning_priors_by_cable": {
+      "wire_003": {
+        "cable_id": "wire_003",
+        "material_s_m": 0.06250000839742909,
+        "roll_rad": 0.0,
+        "blade_position_m": 0.065,
+        "approach_joint_configuration": [
+          -2.311892509460449,
+          1.4290202856063843,
+          -1.365257978439331,
+          -2.851677894592285,
+          -0.6162605881690979,
+          1.7840864658355713,
+          2.854079484939575
+        ],
+        "validation_scope": "CPU_reference_branch_and_observed_alignment_preview_only",
+        "reference_skill_instance_id": "7d9d28e5-10be-4388-989c-638d990a8d9f",
+        "source_action_log_sha256": "8ed9dd20363740a9b795b098377d7e38e53fcd9cef6831a31c56449ae042c32b",
+        "source_events_sha256": "634f4b8c5a7f5f55bb56a8292573615ca8bf5e399e79ad688ac09448d1577d34",
+        "source_evidence": "outputs/five_wire_franka_20261109/cpu_reference_posture.json"
+      }
+    }
+  }
+}

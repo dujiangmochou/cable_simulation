@@ -1,0 +1,2770 @@
+{
+  "schema_version": 1,
+  "name": "StarTech.com CAT6UTP1MYL / Yellow Cat6 RJ45",
+  "cable": {
+    "length_m": 1.0,
+    "radius_m": 0.003,
+    "segments": 48,
+    "linear_density_kg_m": 0.041,
+    "section_rigidities": {
+      "stretch_N": 1100,
+      "shear_N": 350,
+      "bend_Nm2": 7e-05,
+      "twist_Nm2": 2.5e-05,
+      "shear_axes_N": [
+        350,
+        350
+      ],
+      "bend_axes_Nm2": [
+        7e-05,
+        7e-05
+      ]
+    },
+    "damping_time_s": {
+      "stretch": 0.0015,
+      "shear": 0.003,
+      "bend": 0.06,
+      "twist": 0.04
+    },
+    "strain_relief": {
+      "length_m": 0.025,
+      "stiffness_scale": 3.0,
+      "radius_m": 0.0032400000000000003
+    },
+    "surface": {
+      "finish": "rubber",
+      "color": [
+        0.8862745098039215,
+        0.7137254901960784,
+        0.09803921568627451
+      ],
+      "roughness": 0.65,
+      "metallic": 0,
+      "texture": null,
+      "normal_map": null,
+      "normal_strength": 0.04,
+      "repeat_length_m": 0.024,
+      "rings_per_segment": 4,
+      "sides": 32
+    },
+    "internal_friction": {
+      "curvature_envelope_per_m": 8.0,
+      "transition_curvature_per_m": 2.5
+    },
+    "reference": {
+      "rest_shear_stretch": [
+        0,
+        0,
+        1
+      ],
+      "natural_curvature_per_m": [
+        0,
+        0,
+        0
+      ],
+      "default_initialization": "straight",
+      "initial_loaded_state": "separate instance input, never a reference-shape inference from photographs"
+    },
+    "plasticity": {
+      "mode": "off",
+      "yield_curvature_per_m": [
+        0,
+        0,
+        0
+      ],
+      "hardening": [
+        0,
+        0,
+        0
+      ],
+      "initial_plastic_curvature_per_m": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "connector_library": "connectors.json",
+  "ends": [
+    {
+      "type": "rj45",
+      "mode": "dynamic",
+      "model": {
+        "source": "parametric",
+        "provenance": "Original connector geometry in cable_sim; Apache-2.0"
+      },
+      "dimensions_m": {
+        "housing": [
+          0.016,
+          0.013,
+          0.025
+        ],
+        "metal": [
+          0.0117,
+          0.0082,
+          0.018
+        ],
+        "boot_radius": 0.0035
+      },
+      "mass_kg": 0.003,
+      "com_m": [
+        0,
+        0,
+        -0.011250000000000001
+      ],
+      "inertia_kg_m2": [
+        [
+          1.9850000000000006e-07,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.2025000000000006e-07,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0625000000000002e-07
+        ]
+      ],
+      "inertia_model": "estimated solid housing cuboid about explicit COM",
+      "mount": {
+        "position_m": [
+          0,
+          0,
+          0.009
+        ],
+        "quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "materials": {
+        "plastic": {
+          "color": [
+            0.8862745098039215,
+            0.7137254901960784,
+            0.09803921568627451
+          ],
+          "roughness": 0.58,
+          "metallic": 0
+        },
+        "metal": {
+          "color": [
+            0.69,
+            0.73,
+            0.78
+          ],
+          "roughness": 0.23,
+          "metallic": 1
+        },
+        "boot": {
+          "color": [
+            0.8862745098039215,
+            0.7137254901960784,
+            0.09803921568627451
+          ],
+          "roughness": 0.58,
+          "metallic": 0
+        },
+        "clear": {
+          "color": [
+            0.82,
+            0.88,
+            0.9
+          ],
+          "roughness": 0.16,
+          "metallic": 0,
+          "opacity": 0.22
+        }
+      },
+      "approximation": "Illustrative geometry, mass, COM and inertia. Clearances are simulation choices, not manufacturing tolerances.",
+      "collision": [
+        {
+          "shape": "box",
+          "center_m": [
+            0,
+            0,
+            -0.0125
+          ],
+          "half_extents_m": [
+            0.008,
+            0.0065,
+            0.0125
+          ]
+        },
+        {
+          "shape": "convex",
+          "center_m": [
+            0,
+            0,
+            0
+          ],
+          "vertices_m": [
+            [
+              -0.005849999841302633,
+              -0.004100000020116568,
+              -0.0430000014603138
+            ],
+            [
+              0.005849999841302633,
+              -0.004100000020116568,
+              -0.0430000014603138
+            ],
+            [
+              0.005849999841302633,
+              0.004100000020116568,
+              -0.0430000014603138
+            ],
+            [
+              -0.005849999841302633,
+              0.004100000020116568,
+              -0.0430000014603138
+            ],
+            [
+              -0.005849999841302633,
+              -0.004100000020116568,
+              -0.02500000037252903
+            ],
+            [
+              0.005849999841302633,
+              -0.004100000020116568,
+              -0.02500000037252903
+            ],
+            [
+              0.005849999841302633,
+              0.004100000020116568,
+              -0.02500000037252903
+            ],
+            [
+              -0.005849999841302633,
+              0.004100000020116568,
+              -0.02500000037252903
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              5,
+              4
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              6,
+              5
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              7,
+              6
+            ],
+            [
+              3,
+              0,
+              4
+            ],
+            [
+              3,
+              4,
+              7
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              4,
+              6,
+              7
+            ]
+          ]
+        },
+        {
+          "shape": "capsule",
+          "center_m": [
+            0,
+            0,
+            0.0045
+          ],
+          "radius_m": 0.0035,
+          "half_length_m": 0.0045
+        }
+      ],
+      "mating": {
+        "profile": "rectangle",
+        "width_m": 0.0117,
+        "height_m": 0.0082,
+        "clearance_m": 0.00045,
+        "tip_z_m": -0.043,
+        "seat_origin_z_m": 0.0258,
+        "depth_m": 0.020999999999999998,
+        "wall_m": 0.002,
+        "accepted_types": [
+          "rj45"
+        ],
+        "roll_free": false,
+        "description": "Rigid open socket; no electrical, latch-spring or friction-fit calibration."
+      }
+    },
+    {
+      "type": "rj45",
+      "mode": "dynamic",
+      "model": {
+        "source": "parametric",
+        "provenance": "Original connector geometry in cable_sim; Apache-2.0"
+      },
+      "dimensions_m": {
+        "housing": [
+          0.016,
+          0.013,
+          0.025
+        ],
+        "metal": [
+          0.0117,
+          0.0082,
+          0.018
+        ],
+        "boot_radius": 0.0035
+      },
+      "mass_kg": 0.003,
+      "com_m": [
+        0,
+        0,
+        -0.011250000000000001
+      ],
+      "inertia_kg_m2": [
+        [
+          1.9850000000000006e-07,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.2025000000000006e-07,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0625000000000002e-07
+        ]
+      ],
+      "inertia_model": "estimated solid housing cuboid about explicit COM",
+      "mount": {
+        "position_m": [
+          0,
+          0,
+          0.009
+        ],
+        "quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "materials": {
+        "plastic": {
+          "color": [
+            0.8862745098039215,
+            0.7137254901960784,
+            0.09803921568627451
+          ],
+          "roughness": 0.58,
+          "metallic": 0
+        },
+        "metal": {
+          "color": [
+            0.69,
+            0.73,
+            0.78
+          ],
+          "roughness": 0.23,
+          "metallic": 1
+        },
+        "boot": {
+          "color": [
+            0.8862745098039215,
+            0.7137254901960784,
+            0.09803921568627451
+          ],
+          "roughness": 0.58,
+          "metallic": 0
+        },
+        "clear": {
+          "color": [
+            0.82,
+            0.88,
+            0.9
+          ],
+          "roughness": 0.16,
+          "metallic": 0,
+          "opacity": 0.22
+        }
+      },
+      "approximation": "Illustrative geometry, mass, COM and inertia. Clearances are simulation choices, not manufacturing tolerances.",
+      "collision": [
+        {
+          "shape": "box",
+          "center_m": [
+            0,
+            0,
+            -0.0125
+          ],
+          "half_extents_m": [
+            0.008,
+            0.0065,
+            0.0125
+          ]
+        },
+        {
+          "shape": "convex",
+          "center_m": [
+            0,
+            0,
+            0
+          ],
+          "vertices_m": [
+            [
+              -0.005849999841302633,
+              -0.004100000020116568,
+              -0.0430000014603138
+            ],
+            [
+              0.005849999841302633,
+              -0.004100000020116568,
+              -0.0430000014603138
+            ],
+            [
+              0.005849999841302633,
+              0.004100000020116568,
+              -0.0430000014603138
+            ],
+            [
+              -0.005849999841302633,
+              0.004100000020116568,
+              -0.0430000014603138
+            ],
+            [
+              -0.005849999841302633,
+              -0.004100000020116568,
+              -0.02500000037252903
+            ],
+            [
+              0.005849999841302633,
+              -0.004100000020116568,
+              -0.02500000037252903
+            ],
+            [
+              0.005849999841302633,
+              0.004100000020116568,
+              -0.02500000037252903
+            ],
+            [
+              -0.005849999841302633,
+              0.004100000020116568,
+              -0.02500000037252903
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              5,
+              4
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              6,
+              5
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              7,
+              6
+            ],
+            [
+              3,
+              0,
+              4
+            ],
+            [
+              3,
+              4,
+              7
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              4,
+              6,
+              7
+            ]
+          ]
+        },
+        {
+          "shape": "capsule",
+          "center_m": [
+            0,
+            0,
+            0.0045
+          ],
+          "radius_m": 0.0035,
+          "half_length_m": 0.0045
+        }
+      ],
+      "mating": {
+        "profile": "rectangle",
+        "width_m": 0.0117,
+        "height_m": 0.0082,
+        "clearance_m": 0.00045,
+        "tip_z_m": -0.043,
+        "seat_origin_z_m": 0.0258,
+        "depth_m": 0.020999999999999998,
+        "wall_m": 0.002,
+        "accepted_types": [
+          "rj45"
+        ],
+        "roll_free": false,
+        "description": "Rigid open socket; no electrical, latch-spring or friction-fit calibration."
+      }
+    }
+  ],
+  "simulation": {
+    "fps": 60,
+    "substeps": 48,
+    "iterations": 32,
+    "contact_stiffness_N_m": 100000,
+    "contact_damping_Ns_m": 60,
+    "friction": 0.55,
+    "collision_gap_m": 0.0008,
+    "linear_drag_per_s": 3.0,
+    "angular_drag_per_s": 4.0
+  },
+  "notes": [
+    "SI; fresh independent rod/plug model and history per instance.",
+    "Plasticity disabled; qualitative Dahl friction and mechanics reused from cable_showcase, pending physical calibration.",
+    "Rest shear/stretch [0,0,1]; natural curvature zero is an assumption. Loaded coil/bend poses never overwrite rest shape.",
+    "All effective rigidities, damping and connector inertia require physical calibration."
+  ],
+  "id": "startech_cat6utp1myl",
+  "product": {
+    "brand": "StarTech.com",
+    "model": "CAT6UTP1MYL",
+    "name": "Yellow Cat6 RJ45",
+    "interfaces": [
+      "rj45",
+      "rj45"
+    ],
+    "nominal_length_m": 1.0,
+    "total_mass_kg": 0.047,
+    "total_mass_status": "manufacturer",
+    "construction": "PVC; 24 AWG stranded copper, 4 pair UTP; T568B",
+    "minimum_bend_radius_m": null,
+    "photo_identity": "Unconfirmed; this is a separately sourced representative product.",
+    "sources": {
+      "manufacturer_page": {
+        "url": "https://www.startech.com/en-gb/cables/cat6utp1myl",
+        "kind": "product_page",
+        "version": "No revision printed; queried snapshot",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "manufacturer_sheet": {
+        "url": "https://media.startech.com/cms/pdfs/cat6utp1myl_datasheet.pdf",
+        "kind": "datasheet",
+        "version": "No revision printed; queried snapshot",
+        "query_date": "2026-10-24",
+        "pages": [
+          1,
+          2,
+          3
+        ],
+        "local_file": "sources/cat6utp1myl.pdf",
+        "sha256": "d2da97607d1c9d31794acb2d86fed07e55a1a7b25fe908ac8a0f4caece28a827"
+      },
+      "manufacturer_image": {
+        "url": "https://media.startech.com/cms/pdfs/cat6utp1myl_datasheet.pdf#page=1",
+        "kind": "product_photo_in_datasheet",
+        "version": "No revision printed; queried snapshot",
+        "query_date": "2026-10-24",
+        "pages": [
+          1
+        ]
+      },
+      "cross_section_drawing": {
+        "url": null,
+        "status": "not_found",
+        "query_date": "2026-10-24",
+        "note": "No manufacturer dimensioned connector drawing located; generic procedural connector geometry remains estimated."
+      },
+      "user_photos": {
+        "files": [
+          "references/photo_1.jpg",
+          "references/photo_2.jpg",
+          "references/photo_3.jpg"
+        ],
+        "status": "unidentified_product",
+        "query_date": "2026-10-24",
+        "note": "Category, colors and layout references only. Exact product/SKU and unseen interface ends cannot be identified from these photos."
+      },
+      "engineering_initial_estimate": {
+        "kind": "simulation_estimate",
+        "url": null,
+        "query_date": "2026-10-24",
+        "basis": "Effective composite-cable starting values selected for visual response; not material constituent moduli or manufacturer measurements."
+      },
+      "connector_mass_estimate": {
+        "kind": "simulation_estimate",
+        "url": null,
+        "query_date": "2026-10-24",
+        "value_kg": [
+          0.003,
+          0.003
+        ],
+        "basis": "Estimated molded housing/metal/boot mass, subtracted from finished product mass."
+      },
+      "showcase_tuning": {
+        "kind": "simulation_reference",
+        "url": null,
+        "local_file": "../data_cables/rj45.json",
+        "query_date": "2026-10-25",
+        "version": "Existing cable_showcase qualitative preset",
+        "sha256": "3e0ab3fa210008041ea859ec3a70a01caff8b6f33a0f7c7acb021601fb3f966c",
+        "basis": "Reused EA/GA/EI/GJ, relative damping and Dahl friction; no specimen identification."
+      }
+    }
+  },
+  "provenance": {
+    "parameters": {
+      "cable.length_m": {
+        "value": 1.0,
+        "unit": "m",
+        "status": "manufacturer",
+        "confidence": "high",
+        "sources": [
+          "manufacturer_sheet"
+        ],
+        "basis": "Nominal product cable length, modeled as rod arclength; manufacturer length datum not specified.",
+        "query_date": "2026-10-24",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "cable.radius_m": {
+        "value": 0.003,
+        "unit": "m",
+        "status": "derived",
+        "confidence": "high",
+        "sources": [
+          "manufacturer_sheet"
+        ],
+        "basis": "radius = manufacturer cable OD / 2; HDMI table p.3, braided USB p.2, Cat6 pp.2-3, power p.2.",
+        "query_date": "2026-10-24",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "cable.segments": {
+        "value": 48,
+        "unit": "count or configuration",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.linear_density_kg_m": {
+        "value": 0.041,
+        "unit": "kg/m",
+        "status": "derived",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_sheet",
+          "connector_mass_estimate"
+        ],
+        "basis": "(0.047 kg total - 0.003 kg plug A - 0.003 kg plug B) / 1.0 m; total includes plugs. HDMI total mass is estimated, all plug masses estimated.",
+        "query_date": "2026-10-24",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "cable.section_rigidities.stretch_N": {
+        "value": 1100,
+        "unit": "N",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "showcase_tuning"
+        ],
+        "query_date": "2026-10-25",
+        "pages": null,
+        "basis": "Mechanics reused from cable_showcase; scene velocity damping tuned for cursor stopping. Qualitative only, not measured product mechanics."
+      },
+      "cable.section_rigidities.shear_N": {
+        "value": 350,
+        "unit": "N",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "showcase_tuning"
+        ],
+        "query_date": "2026-10-25",
+        "pages": null,
+        "basis": "Mechanics reused from cable_showcase; scene velocity damping tuned for cursor stopping. Qualitative only, not measured product mechanics."
+      },
+      "cable.section_rigidities.bend_Nm2": {
+        "value": 7e-05,
+        "unit": "N m^2",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "showcase_tuning"
+        ],
+        "query_date": "2026-10-25",
+        "pages": null,
+        "basis": "Mechanics reused from cable_showcase; scene velocity damping tuned for cursor stopping. Qualitative only, not measured product mechanics."
+      },
+      "cable.section_rigidities.twist_Nm2": {
+        "value": 2.5e-05,
+        "unit": "N m^2",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "showcase_tuning"
+        ],
+        "query_date": "2026-10-25",
+        "pages": null,
+        "basis": "Mechanics reused from cable_showcase; scene velocity damping tuned for cursor stopping. Qualitative only, not measured product mechanics."
+      },
+      "cable.section_rigidities.shear_axes_N": {
+        "value": [
+          350,
+          350
+        ],
+        "unit": "N",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "showcase_tuning"
+        ],
+        "query_date": "2026-10-25",
+        "pages": null,
+        "basis": "Mechanics reused from cable_showcase; scene velocity damping tuned for cursor stopping. Qualitative only, not measured product mechanics."
+      },
+      "cable.section_rigidities.bend_axes_Nm2": {
+        "value": [
+          7e-05,
+          7e-05
+        ],
+        "unit": "N m^2",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "showcase_tuning"
+        ],
+        "query_date": "2026-10-25",
+        "pages": null,
+        "basis": "Mechanics reused from cable_showcase; scene velocity damping tuned for cursor stopping. Qualitative only, not measured product mechanics."
+      },
+      "cable.damping_time_s.stretch": {
+        "value": 0.0015,
+        "unit": "s",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "showcase_tuning"
+        ],
+        "query_date": "2026-10-25",
+        "pages": null,
+        "basis": "Mechanics reused from cable_showcase; scene velocity damping tuned for cursor stopping. Qualitative only, not measured product mechanics."
+      },
+      "cable.damping_time_s.shear": {
+        "value": 0.003,
+        "unit": "s",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "showcase_tuning"
+        ],
+        "query_date": "2026-10-25",
+        "pages": null,
+        "basis": "Mechanics reused from cable_showcase; scene velocity damping tuned for cursor stopping. Qualitative only, not measured product mechanics."
+      },
+      "cable.damping_time_s.bend": {
+        "value": 0.06,
+        "unit": "s",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "showcase_tuning"
+        ],
+        "query_date": "2026-10-25",
+        "pages": null,
+        "basis": "Mechanics reused from cable_showcase; scene velocity damping tuned for cursor stopping. Qualitative only, not measured product mechanics."
+      },
+      "cable.damping_time_s.twist": {
+        "value": 0.04,
+        "unit": "s",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "showcase_tuning"
+        ],
+        "query_date": "2026-10-25",
+        "pages": null,
+        "basis": "Mechanics reused from cable_showcase; scene velocity damping tuned for cursor stopping. Qualitative only, not measured product mechanics."
+      },
+      "cable.strain_relief.length_m": {
+        "value": 0.025,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.strain_relief.stiffness_scale": {
+        "value": 3.0,
+        "unit": "1",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.strain_relief.radius_m": {
+        "value": 0.0032400000000000003,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.surface.finish": {
+        "value": "rubber",
+        "unit": "configuration",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.surface.color": {
+        "value": [
+          0.8862745098039215,
+          0.7137254901960784,
+          0.09803921568627451
+        ],
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.surface.roughness": {
+        "value": 0.65,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.surface.metallic": {
+        "value": 0,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.surface.texture": {
+        "value": null,
+        "unit": "configuration",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.surface.normal_map": {
+        "value": null,
+        "unit": "configuration",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.surface.normal_strength": {
+        "value": 0.04,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.surface.repeat_length_m": {
+        "value": 0.024,
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.surface.rings_per_segment": {
+        "value": 4,
+        "unit": "count or configuration",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.surface.sides": {
+        "value": 32,
+        "unit": "count or configuration",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.internal_friction.curvature_envelope_per_m": {
+        "value": 8.0,
+        "unit": "1/m",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "showcase_tuning"
+        ],
+        "query_date": "2026-10-25",
+        "pages": null,
+        "basis": "Mechanics reused from cable_showcase; scene velocity damping tuned for cursor stopping. Qualitative only, not measured product mechanics."
+      },
+      "cable.internal_friction.transition_curvature_per_m": {
+        "value": 2.5,
+        "unit": "1/m",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "showcase_tuning"
+        ],
+        "query_date": "2026-10-25",
+        "pages": null,
+        "basis": "Mechanics reused from cable_showcase; scene velocity damping tuned for cursor stopping. Qualitative only, not measured product mechanics."
+      },
+      "cable.reference.rest_shear_stretch": {
+        "value": [
+          0,
+          0,
+          1
+        ],
+        "unit": "1",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.reference.natural_curvature_per_m": {
+        "value": [
+          0,
+          0,
+          0
+        ],
+        "unit": "1/m",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.reference.default_initialization": {
+        "value": "straight",
+        "unit": "configuration",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.reference.initial_loaded_state": {
+        "value": "separate instance input, never a reference-shape inference from photographs",
+        "unit": "configuration",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.plasticity.mode": {
+        "value": "off",
+        "unit": "configuration",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.plasticity.yield_curvature_per_m": {
+        "value": [
+          0,
+          0,
+          0
+        ],
+        "unit": "1/m",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.plasticity.hardening": {
+        "value": [
+          0,
+          0,
+          0
+        ],
+        "unit": "1",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "cable.plasticity.initial_plastic_curvature_per_m": {
+        "value": [
+          0,
+          0,
+          0
+        ],
+        "unit": "1/m",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "simulation.fps": {
+        "value": 60,
+        "unit": "Hz",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "simulation.substeps": {
+        "value": 48,
+        "unit": "count or configuration",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "simulation.iterations": {
+        "value": 32,
+        "unit": "count or configuration",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "simulation.contact_stiffness_N_m": {
+        "value": 100000,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "simulation.contact_damping_Ns_m": {
+        "value": 60,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "simulation.friction": {
+        "value": 0.55,
+        "unit": "configuration",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "simulation.collision_gap_m": {
+        "value": 0.0008,
+        "unit": "m",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "simulation.linear_drag_per_s": {
+        "value": 3.0,
+        "unit": "1/s",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "showcase_tuning"
+        ],
+        "query_date": "2026-10-25",
+        "pages": null,
+        "basis": "Mechanics reused from cable_showcase; scene velocity damping tuned for cursor stopping. Qualitative only, not measured product mechanics."
+      },
+      "simulation.angular_drag_per_s": {
+        "value": 4.0,
+        "unit": "1/s",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "showcase_tuning"
+        ],
+        "query_date": "2026-10-25",
+        "pages": null,
+        "basis": "Mechanics reused from cable_showcase; scene velocity damping tuned for cursor stopping. Qualitative only, not measured product mechanics."
+      },
+      "ends.0.type": {
+        "value": "rj45",
+        "unit": "configuration",
+        "status": "manufacturer",
+        "confidence": "high",
+        "sources": [
+          "manufacturer_sheet"
+        ],
+        "basis": "Interface combination in manufacturer product specification.",
+        "query_date": "2026-10-24",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "ends.0.mode": {
+        "value": "dynamic",
+        "unit": "configuration",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.model.source": {
+        "value": "parametric",
+        "unit": "configuration",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.model.provenance": {
+        "value": "Original connector geometry in cable_sim; Apache-2.0",
+        "unit": "configuration",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.dimensions_m.housing": {
+        "value": [
+          0.016,
+          0.013,
+          0.025
+        ],
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.dimensions_m.metal": {
+        "value": [
+          0.0117,
+          0.0082,
+          0.018
+        ],
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.dimensions_m.boot_radius": {
+        "value": 0.0035,
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.mass_kg": {
+        "value": 0.003,
+        "unit": "kg",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.com_m": {
+        "value": [
+          0,
+          0,
+          -0.011250000000000001
+        ],
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.inertia_kg_m2": {
+        "value": [
+          [
+            1.9850000000000006e-07,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.2025000000000006e-07,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0625000000000002e-07
+          ]
+        ],
+        "unit": "kg m^2",
+        "status": "derived",
+        "confidence": "low",
+        "sources": [
+          "connector_mass_estimate",
+          "manufacturer_image"
+        ],
+        "basis": "Solid housing bounding cuboid about estimated COM; geometry, COM and end mass are estimates.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.inertia_model": {
+        "value": "estimated solid housing cuboid about explicit COM",
+        "unit": "configuration",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.mount.position_m": {
+        "value": [
+          0,
+          0,
+          0.009
+        ],
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.mount.quaternion_xyzw": {
+        "value": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.materials.plastic.color": {
+        "value": [
+          0.8862745098039215,
+          0.7137254901960784,
+          0.09803921568627451
+        ],
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.materials.plastic.roughness": {
+        "value": 0.58,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.materials.plastic.metallic": {
+        "value": 0,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.materials.metal.color": {
+        "value": [
+          0.69,
+          0.73,
+          0.78
+        ],
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.materials.metal.roughness": {
+        "value": 0.23,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.materials.metal.metallic": {
+        "value": 1,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.materials.boot.color": {
+        "value": [
+          0.8862745098039215,
+          0.7137254901960784,
+          0.09803921568627451
+        ],
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.materials.boot.roughness": {
+        "value": 0.58,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.materials.boot.metallic": {
+        "value": 0,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.materials.clear.color": {
+        "value": [
+          0.82,
+          0.88,
+          0.9
+        ],
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.materials.clear.roughness": {
+        "value": 0.16,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.materials.clear.metallic": {
+        "value": 0,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.materials.clear.opacity": {
+        "value": 0.22,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.approximation": {
+        "value": "Illustrative geometry, mass, COM and inertia. Clearances are simulation choices, not manufacturing tolerances.",
+        "unit": "configuration",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.collision": {
+        "value": [
+          {
+            "shape": "box",
+            "center_m": [
+              0,
+              0,
+              -0.0125
+            ],
+            "half_extents_m": [
+              0.008,
+              0.0065,
+              0.0125
+            ]
+          },
+          {
+            "shape": "convex",
+            "center_m": [
+              0,
+              0,
+              0
+            ],
+            "vertices_m": [
+              [
+                -0.005849999841302633,
+                -0.004100000020116568,
+                -0.0430000014603138
+              ],
+              [
+                0.005849999841302633,
+                -0.004100000020116568,
+                -0.0430000014603138
+              ],
+              [
+                0.005849999841302633,
+                0.004100000020116568,
+                -0.0430000014603138
+              ],
+              [
+                -0.005849999841302633,
+                0.004100000020116568,
+                -0.0430000014603138
+              ],
+              [
+                -0.005849999841302633,
+                -0.004100000020116568,
+                -0.02500000037252903
+              ],
+              [
+                0.005849999841302633,
+                -0.004100000020116568,
+                -0.02500000037252903
+              ],
+              [
+                0.005849999841302633,
+                0.004100000020116568,
+                -0.02500000037252903
+              ],
+              [
+                -0.005849999841302633,
+                0.004100000020116568,
+                -0.02500000037252903
+              ]
+            ],
+            "triangles": [
+              [
+                0,
+                1,
+                5
+              ],
+              [
+                0,
+                5,
+                4
+              ],
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                1,
+                6,
+                5
+              ],
+              [
+                2,
+                3,
+                7
+              ],
+              [
+                2,
+                7,
+                6
+              ],
+              [
+                3,
+                0,
+                4
+              ],
+              [
+                3,
+                4,
+                7
+              ],
+              [
+                0,
+                2,
+                1
+              ],
+              [
+                4,
+                5,
+                6
+              ],
+              [
+                0,
+                3,
+                2
+              ],
+              [
+                4,
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "shape": "capsule",
+            "center_m": [
+              0,
+              0,
+              0.0045
+            ],
+            "radius_m": 0.0035,
+            "half_length_m": 0.0045
+          }
+        ],
+        "unit": "count or configuration",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.mating.profile": {
+        "value": "rectangle",
+        "unit": "configuration",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.mating.width_m": {
+        "value": 0.0117,
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.mating.height_m": {
+        "value": 0.0082,
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.mating.clearance_m": {
+        "value": 0.00045,
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.mating.tip_z_m": {
+        "value": -0.043,
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.mating.seat_origin_z_m": {
+        "value": 0.0258,
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.mating.depth_m": {
+        "value": 0.020999999999999998,
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.mating.wall_m": {
+        "value": 0.002,
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.mating.accepted_types": {
+        "value": [
+          "rj45"
+        ],
+        "unit": "count or configuration",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.mating.roll_free": {
+        "value": false,
+        "unit": "count or configuration",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.0.mating.description": {
+        "value": "Rigid open socket; no electrical, latch-spring or friction-fit calibration.",
+        "unit": "configuration",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.type": {
+        "value": "rj45",
+        "unit": "configuration",
+        "status": "manufacturer",
+        "confidence": "high",
+        "sources": [
+          "manufacturer_sheet"
+        ],
+        "basis": "Interface combination in manufacturer product specification.",
+        "query_date": "2026-10-24",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "ends.1.mode": {
+        "value": "dynamic",
+        "unit": "configuration",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.model.source": {
+        "value": "parametric",
+        "unit": "configuration",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.model.provenance": {
+        "value": "Original connector geometry in cable_sim; Apache-2.0",
+        "unit": "configuration",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.dimensions_m.housing": {
+        "value": [
+          0.016,
+          0.013,
+          0.025
+        ],
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.dimensions_m.metal": {
+        "value": [
+          0.0117,
+          0.0082,
+          0.018
+        ],
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.dimensions_m.boot_radius": {
+        "value": 0.0035,
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.mass_kg": {
+        "value": 0.003,
+        "unit": "kg",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.com_m": {
+        "value": [
+          0,
+          0,
+          -0.011250000000000001
+        ],
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.inertia_kg_m2": {
+        "value": [
+          [
+            1.9850000000000006e-07,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.2025000000000006e-07,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0625000000000002e-07
+          ]
+        ],
+        "unit": "kg m^2",
+        "status": "derived",
+        "confidence": "low",
+        "sources": [
+          "connector_mass_estimate",
+          "manufacturer_image"
+        ],
+        "basis": "Solid housing bounding cuboid about estimated COM; geometry, COM and end mass are estimates.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.inertia_model": {
+        "value": "estimated solid housing cuboid about explicit COM",
+        "unit": "configuration",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.mount.position_m": {
+        "value": [
+          0,
+          0,
+          0.009
+        ],
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.mount.quaternion_xyzw": {
+        "value": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.materials.plastic.color": {
+        "value": [
+          0.8862745098039215,
+          0.7137254901960784,
+          0.09803921568627451
+        ],
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.materials.plastic.roughness": {
+        "value": 0.58,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.materials.plastic.metallic": {
+        "value": 0,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.materials.metal.color": {
+        "value": [
+          0.69,
+          0.73,
+          0.78
+        ],
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.materials.metal.roughness": {
+        "value": 0.23,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.materials.metal.metallic": {
+        "value": 1,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.materials.boot.color": {
+        "value": [
+          0.8862745098039215,
+          0.7137254901960784,
+          0.09803921568627451
+        ],
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.materials.boot.roughness": {
+        "value": 0.58,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.materials.boot.metallic": {
+        "value": 0,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.materials.clear.color": {
+        "value": [
+          0.82,
+          0.88,
+          0.9
+        ],
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.materials.clear.roughness": {
+        "value": 0.16,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.materials.clear.metallic": {
+        "value": 0,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.materials.clear.opacity": {
+        "value": 0.22,
+        "unit": "1",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.approximation": {
+        "value": "Illustrative geometry, mass, COM and inertia. Clearances are simulation choices, not manufacturing tolerances.",
+        "unit": "configuration",
+        "status": "simulation_estimate",
+        "confidence": "low",
+        "sources": [
+          "engineering_initial_estimate"
+        ],
+        "basis": "Effective assembled-cable initial estimate; pending matched physical specimen measurements.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.collision": {
+        "value": [
+          {
+            "shape": "box",
+            "center_m": [
+              0,
+              0,
+              -0.0125
+            ],
+            "half_extents_m": [
+              0.008,
+              0.0065,
+              0.0125
+            ]
+          },
+          {
+            "shape": "convex",
+            "center_m": [
+              0,
+              0,
+              0
+            ],
+            "vertices_m": [
+              [
+                -0.005849999841302633,
+                -0.004100000020116568,
+                -0.0430000014603138
+              ],
+              [
+                0.005849999841302633,
+                -0.004100000020116568,
+                -0.0430000014603138
+              ],
+              [
+                0.005849999841302633,
+                0.004100000020116568,
+                -0.0430000014603138
+              ],
+              [
+                -0.005849999841302633,
+                0.004100000020116568,
+                -0.0430000014603138
+              ],
+              [
+                -0.005849999841302633,
+                -0.004100000020116568,
+                -0.02500000037252903
+              ],
+              [
+                0.005849999841302633,
+                -0.004100000020116568,
+                -0.02500000037252903
+              ],
+              [
+                0.005849999841302633,
+                0.004100000020116568,
+                -0.02500000037252903
+              ],
+              [
+                -0.005849999841302633,
+                0.004100000020116568,
+                -0.02500000037252903
+              ]
+            ],
+            "triangles": [
+              [
+                0,
+                1,
+                5
+              ],
+              [
+                0,
+                5,
+                4
+              ],
+              [
+                1,
+                2,
+                6
+              ],
+              [
+                1,
+                6,
+                5
+              ],
+              [
+                2,
+                3,
+                7
+              ],
+              [
+                2,
+                7,
+                6
+              ],
+              [
+                3,
+                0,
+                4
+              ],
+              [
+                3,
+                4,
+                7
+              ],
+              [
+                0,
+                2,
+                1
+              ],
+              [
+                4,
+                5,
+                6
+              ],
+              [
+                0,
+                3,
+                2
+              ],
+              [
+                4,
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "shape": "capsule",
+            "center_m": [
+              0,
+              0,
+              0.0045
+            ],
+            "radius_m": 0.0035,
+            "half_length_m": 0.0045
+          }
+        ],
+        "unit": "count or configuration",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.mating.profile": {
+        "value": "rectangle",
+        "unit": "configuration",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.mating.width_m": {
+        "value": 0.0117,
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.mating.height_m": {
+        "value": 0.0082,
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.mating.clearance_m": {
+        "value": 0.00045,
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.mating.tip_z_m": {
+        "value": -0.043,
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.mating.seat_origin_z_m": {
+        "value": 0.0258,
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.mating.depth_m": {
+        "value": 0.020999999999999998,
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.mating.wall_m": {
+        "value": 0.002,
+        "unit": "m",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.mating.accepted_types": {
+        "value": [
+          "rj45"
+        ],
+        "unit": "count or configuration",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.mating.roll_free": {
+        "value": false,
+        "unit": "count or configuration",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "ends.1.mating.description": {
+        "value": "Rigid open socket; no electrical, latch-spring or friction-fit calibration.",
+        "unit": "configuration",
+        "status": "photo_estimate",
+        "confidence": "low",
+        "sources": [
+          "manufacturer_image",
+          "user_photos"
+        ],
+        "basis": "Original generic procedural connector geometry and appearance estimate; no dimensioned product CAD. Colors are display RGB, not calibrated colorimetry.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "product.total_mass_kg": {
+        "value": 0.047,
+        "unit": "kg",
+        "status": "manufacturer",
+        "confidence": "high",
+        "sources": [
+          "manufacturer_sheet"
+        ],
+        "basis": "Finished cable including both ends, excluding shipping packaging. HDMI mass unavailable: initial estimate.",
+        "query_date": "2026-10-24",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "product.minimum_bend_radius_m": {
+        "value": null,
+        "unit": "m",
+        "status": "pending_calibration",
+        "confidence": "unknown",
+        "sources": [],
+        "basis": "Not found. Never equate usage radius to yield curvature or bending rigidity.",
+        "query_date": "2026-10-24",
+        "pages": null
+      },
+      "product.construction": {
+        "value": "PVC; 24 AWG stranded copper, 4 pair UTP; T568B",
+        "unit": "description",
+        "status": "manufacturer",
+        "confidence": "high",
+        "sources": [
+          "manufacturer_sheet"
+        ],
+        "basis": "Published jacket/conductor data. PXT101EUR has conflicting H05VV-F/SVT labels, retained as unresolved.",
+        "query_date": "2026-10-24",
+        "pages": [
+          2,
+          3
+        ]
+      }
+    },
+    "calibration_status": "qualitative_only",
+    "pending": [
+      "assembled cable EA/GA/EI/GJ",
+      "directional damping",
+      "plug masses, COM and inertia",
+      "natural shape and plastic response",
+      "matched hanging/cantilever/twist measurements"
+    ],
+    "estimate_policy": "Copper or sheath Young modulus is not the effective composite modulus. No bend-radius-to-EI or yield conversion. AWG describes conductors only.",
+    "estimate_revisions": [
+      {
+        "date": "2026-10-25",
+        "basis": "Match existing cable_showcase response",
+        "previous_estimates": {
+          "section_rigidities": {
+            "stretch_N": 50000,
+            "shear_N": 200,
+            "bend_Nm2": 0.002,
+            "twist_Nm2": 0.0005,
+            "shear_axes_N": [
+              200,
+              200
+            ],
+            "bend_axes_Nm2": [
+              0.002,
+              0.002
+            ]
+          },
+          "damping_time_s": {
+            "stretch": 0.0015,
+            "shear": 0.003,
+            "bend": 0.07,
+            "twist": 0.05
+          },
+          "internal_friction": {
+            "curvature_envelope_per_m": 0.0,
+            "transition_curvature_per_m": 0.0
+          }
+        }
+      }
+    ]
+  }
+}

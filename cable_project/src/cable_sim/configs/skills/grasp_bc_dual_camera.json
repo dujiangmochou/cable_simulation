@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "name": "grasp_bc_global_and_near_v1",
+  "control_hz": 60,
+  "capture_hz": 60,
+  "optical_frame": "+X right, +Y down, +Z forward",
+  "tool_frame": "Measured TCP; +Z along fingers, +Y along jaw opening",
+  "cameras": [
+    {
+      "id": "external",
+      "parent": "world",
+      "position_m": [0.65, -0.85, 1.4],
+      "look_at_m": [0.0, -0.13, 0.8],
+      "up": [0.0, 0.0, 1.0],
+      "width": 224,
+      "height": 224,
+      "horizontal_fov_deg": 70.0,
+      "near_m": 0.01,
+      "far_m": 3.0
+    },
+    {
+      "id": "near",
+      "parent": "world",
+      "position_m": [0.0, -0.13, 1.8],
+      "look_at_m": [0.0, -0.13, 0.76],
+      "up": [0.0, 1.0, 0.0],
+      "width": 448,
+      "height": 448,
+      "horizontal_fov_deg": 60.0,
+      "near_m": 0.01,
+      "far_m": 3.0
+    }
+  ]
+}

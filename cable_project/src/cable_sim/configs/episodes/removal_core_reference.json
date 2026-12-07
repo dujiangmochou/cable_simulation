@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "extends": "template_randomization.json",
+  "scene": "removal",
+  "cable": {
+    "product": {
+      "distribution": "constant",
+      "value": "usb_cc_60w_pvc_0p5m_black"
+    },
+    "length_scale": {
+      "distribution": "constant",
+      "value": 1.0
+    },
+    "diameter_scale": {
+      "distribution": "constant",
+      "value": 1.0
+    },
+    "density_scale": {
+      "distribution": "constant",
+      "value": 1.0
+    },
+    "rigidity_scale": {
+      "distribution": "constant",
+      "value": 1.0
+    },
+    "damping_scale": {
+      "distribution": "constant",
+      "value": 1.0
+    },
+    "plug_scale": {
+      "distribution": "constant",
+      "value": 1.0
+    },
+    "relief_length_scale": {
+      "distribution": "constant",
+      "value": 1.0
+    }
+  },
+  "removal": {
+    "wire_count": {
+      "distribution": "constant",
+      "value": 3
+    },
+    "target_policy": "last_placed"
+  },
+  "difficulty": {
+    "simple": {
+      "minimum_mixed_pairs": 0
+    }
+  },
+  "initialization": {
+    "mixing": null
+  },
+  "hold_seconds": 1.0,
+  "simulation": {
+    "substeps": 24,
+    "iterations": 32,
+    "removal_iterations": 32
+  },
+  "benchmark": {
+    "variant": "Removal-Core"
+  },
+  "reference_controller": {
+    "auto_extract": false
+  }
+}

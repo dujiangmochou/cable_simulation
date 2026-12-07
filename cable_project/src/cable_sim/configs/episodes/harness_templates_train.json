@@ -1,0 +1,50 @@
+{
+  "schema_version": 2,
+  "extends": "harness_core_randomized.json",
+  "cable": {
+    "product": {
+      "distribution": "choice",
+      "values": [
+        "usb_cc_60w_pvc_0p5m_black",
+        "usb_cc_60w_pvc_1m_white",
+        "usb_cc_60w_pvc_2m_black",
+        "usb_cc_60w_braided_1m_black",
+        "usb_cc_60w_braided_2m_gray",
+        "usb_cc_10gbps_1m_black",
+        "usb_ac_usb2_0p5m_black",
+        "usb_ac_usb2_1m_white",
+        "usb_ac_usb2_2m_black",
+        "usb_ab_printer_1m_black",
+        "usb_ab_printer_2m_black",
+        "usb_ab_printer_3m_gray",
+        "usb_cb_printer_1m_black",
+        "usb_cb_printer_2m_black",
+        "hdmi_18gbps_0p5m_black",
+        "hdmi_18gbps_1m_black",
+        "hdmi_18gbps_2m_black",
+        "hdmi_18gbps_3m_black",
+        "dp12_1m_black",
+        "dp12_2m_black",
+        "dp12_3m_black",
+        "usb_c_dp_1m_black",
+        "usb_c_dp_2m_black",
+        "cat6_utp_0p5m_blue",
+        "cat6_utp_1m_blue",
+        "cat6_utp_2m_yellow",
+        "cat6_utp_3m_gray",
+        "cat6_utp_5m_blue",
+        "cat6a_sftp_2m_black",
+        "audio_trs35_0p5m_black",
+        "audio_trs35_1m_white",
+        "audio_trs35_2m_black",
+        "usb_a_dc5521_0p5m_black",
+        "usb_a_dc5521_1m_black",
+        "usb_c_dc5521_1m_black"
+      ]
+    }
+  },
+  "evaluation": {
+    "split": "train",
+    "manifest": "splits/template_holdout.json"
+  }
+}

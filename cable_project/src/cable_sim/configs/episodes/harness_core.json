@@ -1,0 +1,160 @@
+{
+  "schema_version": 2,
+  "extends": "template_randomization.json",
+  "scene": "routing",
+  "cable": {
+    "product": {
+      "distribution": "constant",
+      "value": "usb_cc_60w_pvc_1m_white"
+    },
+    "length_scale": {
+      "distribution": "constant",
+      "value": 1.0
+    },
+    "diameter_scale": {
+      "distribution": "constant",
+      "value": 1.0
+    },
+    "density_scale": {
+      "distribution": "constant",
+      "value": 1.0
+    },
+    "rigidity_scale": {
+      "distribution": "constant",
+      "value": 1.0
+    },
+    "damping_scale": {
+      "distribution": "constant",
+      "value": 1.0
+    },
+    "plug_scale": {
+      "distribution": "constant",
+      "value": 1.0
+    },
+    "relief_length_scale": {
+      "distribution": "constant",
+      "value": 1.0
+    }
+  },
+  "difficulty": {
+    "simple": {
+      "fixture_count": 2,
+      "fixture_count_range": null,
+      "route_fixtures": 2,
+      "route_fixtures_range": null,
+      "background_wires": 0,
+      "background_wires_range": null
+    },
+    "medium": {
+      "fixture_count": 2,
+      "fixture_count_range": null,
+      "route_fixtures": 2,
+      "route_fixtures_range": null,
+      "background_wires": 0,
+      "background_wires_range": null
+    },
+    "complex": {
+      "fixture_count": 2,
+      "fixture_count_range": null,
+      "route_fixtures": 2,
+      "route_fixtures_range": null,
+      "background_wires": 0,
+      "background_wires_range": null
+    }
+  },
+  "harness": {
+    "fixtures": [
+      {
+        "id": "PEG",
+        "type": "peg",
+        "module": [
+          0,
+          0
+        ],
+        "local_xy_m": [
+          0.23,
+          0.2
+        ],
+        "yaw_deg": 0,
+        "height_m": 0,
+        "material": {
+          "color": [
+            0.4,
+            0.45,
+            0.65
+          ],
+          "roughness": 0.58
+        },
+        "contact": {
+          "ke_N_m": 18000,
+          "kd_Ns_m": 15,
+          "friction": 0.35,
+          "gap_m": 0.00015
+        },
+        "wrap_start_deg": 70,
+        "wrap_end_deg": 290,
+        "routing_radius_m": 0.025
+      },
+      {
+        "id": "CLIP",
+        "type": "y",
+        "module": [
+          0,
+          0
+        ],
+        "local_xy_m": [
+          0.42,
+          0.2
+        ],
+        "yaw_deg": 90,
+        "height_m": 0,
+        "material": {
+          "color": [
+            0.4,
+            0.45,
+            0.65
+          ],
+          "roughness": 0.58
+        },
+        "contact": {
+          "ke_N_m": 1000,
+          "kd_Ns_m": 15,
+          "friction": 0.35,
+          "gap_m": 0.00015
+        },
+        "force_aware": true
+      }
+    ],
+    "routing_order": [
+      "PEG",
+      "CLIP"
+    ],
+    "translation_range_m": 0,
+    "yaw_range_deg": 0
+  },
+  "benchmark": {
+    "variant": "Harness-Core",
+    "clip_half_span_m": 0.005,
+    "clip_half_width_m": 0.0012,
+    "clip_center_height_range_m": [
+      0.003,
+      0.0165
+    ],
+    "grasp_tracking_tolerance_m": 0.05
+  },
+  "hold_seconds": 1.0,
+  "simulation": {
+    "segments_per_m": 72,
+    "substeps": 24,
+    "routing_iterations": 32,
+    "routing_rest": {
+      "window_s": 1.0,
+      "max_seconds": 12.0,
+      "max_displacement_m": 0.0003,
+      "max_rotation_rad": 0.02,
+      "max_frame_speed_m_s": 0.002,
+      "consecutive_windows": 2,
+      "basis": "Core initialization tolerance: 0.3 mm and 0.02 rad per 1 s window; 0.3 mm is one quarter of the 1.2 mm straight-slot center half-width. This is task-design settling acceptance, not a calibrated static equilibrium. Two consecutive windows are required. The original strict random-routing rest profile is retained in default.json."
+    }
+  }
+}

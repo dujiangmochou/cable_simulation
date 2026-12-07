@@ -1,0 +1,63 @@
+{
+  "upstream_commit": "009158e62b862b3b9d829397d6db583515ae1271",
+  "scope": "Pinned upstream source with six registered local patches (three viewer, cylinder-box MPR, capsule-box narrow phase, VBD contact precision) and one explicit viewer regression test. Original upstream hashes remain unchanged in NEWTON_UPSTREAM.json. See docs/newton_local_patches.rst.",
+  "files": {
+    "_src/viewer/gl/opengl.py": {
+      "upstream_sha256": "a2c26b6e22e57cca1d967ffe4dceb121bd596b9ad3c017707922ce229534ecc9",
+      "sha256": "212fd1e875cdd47b94e5e907e8fb49d091f8f896d66ef1f1f9c8ae1b54bed2f8",
+      "reason": "Upload CPU-authored cable/CAD meshes on their own device; cache unchanged textures; accept batched host colors.",
+      "tests": [
+        "src/newton/tests/test_viewer_mesh_texture.py"
+      ]
+    },
+    "_src/viewer/viewer_gl.py": {
+      "upstream_sha256": "d7ffc892a02845632ba30998e0196bc792bd4c44b06e2d2ac9fba73bed745900",
+      "sha256": "1e20889822b0ff13d01d705b07aec4488ef1e37d4cd240d4df4e4ad96738feb4",
+      "reason": "Synchronize the texture material gate and batch color downloads for cable visualization.",
+      "tests": [
+        "src/newton/tests/test_viewer_mesh_texture.py"
+      ]
+    },
+    "_src/viewer/viewer_gui.py": {
+      "upstream_sha256": "ac0d1cb7253802bbf868f38f3e90cc429699cf4e144ee62e66879ee43381d5d5",
+      "sha256": "52dc9ea590c04a8420064e0af0d64c84810fbc0f52ae3d35d15baf29f2561fbf",
+      "reason": "Release mouse and keyboard capture when the UI is hidden, while preserving capture for the visible loading overlay.",
+      "tests": [
+        "src/cable_sim/tests/test_viewer_input.py"
+      ]
+    },
+    "_src/geometry/mpr.py": {
+      "upstream_sha256": "92dc1a988df254855593f2f171a83823f44bc4b167e6d105aeeab26f10c16b0e",
+      "sha256": "de9bac6e34d154ed0c8db977ddea7e88db7d7923be517cf8b52d87f3f0b37f6a",
+      "reason": "Use certified finite cylinder/box face witnesses for shallow cable/basket contact; preserve general MPR for uncertified features. The pinned baseline overestimates the audited overlap by about 6.60 mm.",
+      "tests": [
+        "src/cable_sim/tests/test_basket_impact.py"
+      ]
+    },
+    "_src/solvers/vbd/rigid_vbd_kernels.py": {
+      "upstream_sha256": "c416ca5cfe1c26b6d396cd6f1f93b370617a6b47fcb7d99a5b0e75fbc0e12de3",
+      "sha256": "56b6a3791067c2e8dcf37da427ac5087a14ae7aa46cd05b9407954f33c667b7a",
+      "reason": "Resolve contact-point motion and lever arms before adding world translation, preserving small rotational surface motion in float32 contact friction. The pinned baseline loses the audited 0.0002 N tangential response.",
+      "tests": [
+        "src/cable_sim/tests/test_contact_precision.py"
+      ]
+    },
+    "_src/geometry/narrow_phase.py": {
+      "upstream_sha256": "a9ee703bc4ee8dbe7f5c48252a8988337e8dc61a104158d72d0590f12fc6a4a3",
+      "sha256": "1e4b92fab714e08a7dfeff32132444bd46f3d6b3793f8e1f3f4b9d35969723e7",
+      "reason": "Use analytic capsule-box witnesses for flat-pad contacts when their normals agree; retain the general convex path for incompatible features.",
+      "tests": [
+        "src/cable_sim/tests/test_capsule_pad_face.py"
+      ]
+    }
+  },
+  "added_files": {
+    "tests/test_viewer_mesh_texture.py": {
+      "sha256": "ba069250a55dca9858bf2f2e4326e2100da25c086ca23d7357543d20cc053705",
+      "reason": "Local regression coverage for the three registered viewer patches: CPU-authored meshes on a CUDA viewer, texture reuse/edit/removal, and material flags. This file was not part of the pinned upstream snapshot.",
+      "tests": [
+        "src/newton/tests/test_viewer_mesh_texture.py"
+      ]
+    }
+  }
+}

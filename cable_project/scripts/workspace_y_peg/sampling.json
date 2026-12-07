@@ -1,0 +1,17 @@
+{
+  "anchor_min_xy_m": [-0.26, 0.13],
+  "anchor_max_xy_m": [-0.21, 0.18],
+  "cable_min_xy_m": [-0.28, -0.065],
+  "cable_max_xy_m": [-0.025, 0.19],
+  "plug_clearance_m": 0.03,
+  "clip_tiles": [2, 3, 5, 6],
+  "clip_inset_xy_m": [0.038, 0.035],
+  "clip_yaw_deg": [75, 105],
+  "clip_cable_clearance_m": 0.06,
+  "peg_tile": 8,
+  "peg_footprint_half_xy_m": [0.03, 0.02395],
+  "peg_board_edge_clearance_m": 0.1,
+  "target_tiles": [1, 2, 4, 5],
+  "target_inset_m": 0.025,
+  "target_fixture_clearance_m": 0.06
+}

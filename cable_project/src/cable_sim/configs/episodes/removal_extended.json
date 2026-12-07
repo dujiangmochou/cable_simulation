@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "extends": "removal_core.json",
+  "cable": {
+    "product": {
+      "distribution": "choice",
+      "values": [
+        "usb_ac_usb2_1m_white", "usb_cc_60w_pvc_1m_white", "usb_cc_60w_braided_1m_black", "hdmi_18gbps_1m_black",
+        "cat6_utp_2m_yellow", "cat6_utp_1m_blue", "schuko_c13_2m_black", "schuko_c13_3m_black"
+      ]
+    }
+  },
+  "difficulty": {
+    "simple": {"cut_budget": 2},
+    "medium": {"cut_budget": 3},
+    "complex": {"cut_budget": 5}
+  },
+  "removal": {
+    "wire_count": {
+      "distribution": "truncated_normal_integer",
+      "range": [3, 40],
+      "mean": 11.395191967144617,
+      "standard_deviation": 9.400365676248038,
+      "batch_bands": [
+        {"range": [3, 9], "probability": 0.3},
+        {"range": [10, 20], "probability": 0.5},
+        {"range": [21, 40], "probability": 0.2}
+      ],
+      "unit": "cables",
+      "source": "episode_design",
+      "basis": "Retain the legacy 3-40 cable count distribution and batch bands in an explicit extended profile."
+    }
+  },
+  "reference_controller": {"auto_extract": true}
+}

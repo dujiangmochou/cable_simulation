@@ -1,0 +1,24 @@
+{
+  "schema_version": 2,
+  "extends": "template_randomization.json",
+  "cable": {
+    "product": {
+      "distribution": "choice",
+      "values": [
+        "xlr_mf_1m_black",
+        "xlr_mf_2p5m_blue",
+        "xlr_mf_5m_black",
+        "schuko_c13_1m_black",
+        "schuko_c13_2m_black",
+        "schuko_c13_3m_black",
+        "europlug_c7_1m_black",
+        "europlug_c7_1p5m_white",
+        "europlug_c7_3m_black"
+      ]
+    }
+  },
+  "evaluation": {
+    "split": "held_out",
+    "manifest": "splits/template_holdout.json"
+  }
+}

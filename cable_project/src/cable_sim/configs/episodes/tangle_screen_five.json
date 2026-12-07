@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "extends": "removal_core.json",
+  "robots": {"enabled": false},
+  "cable": {
+    "product": {
+      "distribution": "choice",
+      "values": ["usb_ac_usb2_1m_white", "usb_cc_60w_pvc_1m_white", "usb_cc_60w_braided_1m_black"]
+    },
+    "length_scale": {"distribution": "uniform", "range": [0.9, 1.25]}
+  },
+  "removal": {
+    "wire_count": {"distribution": "constant", "value": 5},
+    "target_count": 5,
+    "constraints": [],
+    "allowed_fixed_remnant_m": 0
+  },
+  "initialization": {"mixing": {"maximum_actions": 4}},
+  "simulation": {"substeps": 8, "iterations": 12},
+  "difficulty": {
+    "simple": {"cut_budget": 3},
+    "medium": {"cut_budget": 3},
+    "complex": {"cut_budget": 3}
+  },
+  "reference_controller": {"auto_extract": false}
+}

@@ -1,0 +1,87 @@
+{
+  "asset": "Y-Clip-v1",
+  "source": "User-supplied Y_clip_v1.STL",
+  "source_file": "Y_clip_v1.STL",
+  "source_sha256": "ea459eb393de0ed98f5fa263f0ea6ff6e3a94e91ca9f332624602d3affcfa971",
+  "rights": "User-provided CAD; original rights retained.",
+  "source_units": "STL has no unit tag; interpreted as mm from 30 mm base, 20 mm hole pitch and 4.5 mm bores.",
+  "scale_to_m": 0.001,
+  "source_origin_mm": [
+    15.0,
+    0.0,
+    4.75
+  ],
+  "source_to_mounted_rotation": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "frame": "Right-handed; source +Y becomes mounted +Z; source +Z becomes mounted -Y. Base underside z=0, hole midpoint x=y=0.",
+  "mesh": "mesh.npz",
+  "dimensions_m": [
+    0.029968224465847015,
+    0.009499999694526196,
+    0.018745427951216698
+  ],
+  "bounds_m": [
+    [
+      -0.014984112232923508,
+      -0.004749999847263098,
+      0.0
+    ],
+    [
+      0.014984112232923508,
+      0.004749999847263098,
+      0.018745427951216698
+    ]
+  ],
+  "vertex_count": 286,
+  "triangle_count": 576,
+  "watertight": true,
+  "geometry_changes": "Rigid rotation/translation and mm-to-m conversion only. Original complete base and all triangles retained.",
+  "base_thickness_m": 0.004,
+  "mount_holes_m": [
+    [
+      -0.01,
+      0
+    ],
+    [
+      0.01,
+      0
+    ]
+  ],
+  "hole_diameter_m": 0.0045,
+  "mounting": "Keep complete base flat on board; existing local_xy_m gives its hole midpoint. No extra pedestal.",
+  "straight_slot_width_m": 0.007000000216066837,
+  "floor_center_height_m": 0.004,
+  "straight_slot_top_m": 0.014152326621115208,
+  "axial_length_m": 0.0095,
+  "guide_center_m": [
+    0,
+    0,
+    0.009
+  ],
+  "guide_axis": 1,
+  "slot_centerline_predicate": {
+    "half_span": 0.0045,
+    "half_width": 0.0013,
+    "z_range": [
+      0.00545,
+      0.011952326621115207
+    ]
+  },
+  "predicate_basis": "Same continuous target-material-span test; planes 0.25 mm inside each end. Centered 2.2 mm jacket fits between 7 mm walls and below straight-to-flare transition; the 1.45 mm core stays above the 4 mm floor. Original jacket-compression contact audit remains mandatory.",
+  "physics": "Original fixed concave collision mesh, Z-harness contact profile unchanged; no elastic fixture deformation added."
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "extends": "default.json",
+  "scene": "removal",
+  "catalog": "cable_templates",
+  "cable": {
+    "product": {
+      "distribution": "choice",
+      "values": ["usb_ac_usb2_1m_white", "usb_cc_60w_pvc_1m_white", "usb_cc_60w_braided_1m_black"]
+    }
+  },
+  "difficulty": {
+    "simple": {"wire_count": null, "wire_count_range": null, "cut_budget": 0},
+    "medium": {"wire_count": null, "wire_count_range": null, "cut_budget": 0},
+    "complex": {"wire_count": null, "wire_count_range": null, "cut_budget": 0}
+  },
+  "removal": {
+    "wire_count": {
+      "distribution": "uniform_integer",
+      "range": [3, 5],
+      "unit": "cables",
+      "source": "episode_design",
+      "basis": "Controlled 3-5 cable Core distribution. Cutting is disallowed; no general extraction oracle is claimed."
+    }
+  },
+  "plasticity": {"mode": "bend"},
+  "reference_controller": {"auto_extract": false}
+}

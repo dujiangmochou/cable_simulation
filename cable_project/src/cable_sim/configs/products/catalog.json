@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "query_date": "2026-10-24",
+  "assets": [
+    {
+      "id": "startech_usb2ac1m",
+      "name": "USB-A to USB-C",
+      "config": "startech_usb2ac1m.json",
+      "preview": "previews/startech_usb2ac1m.png"
+    },
+    {
+      "id": "startech_usb2cc1m",
+      "name": "USB-C to USB-C",
+      "config": "startech_usb2cc1m.json",
+      "preview": "previews/startech_usb2cc1m.png"
+    },
+    {
+      "id": "startech_usb2cc1mncbr",
+      "name": "Braided USB-C to USB-C",
+      "config": "startech_usb2cc1mncbr.json",
+      "preview": "previews/startech_usb2cc1mncbr.png"
+    },
+    {
+      "id": "clicktronic_70301",
+      "name": "Premium HDMI Type-A",
+      "config": "clicktronic_70301.json",
+      "preview": "previews/clicktronic_70301.png"
+    },
+    {
+      "id": "startech_cat6utp1myl",
+      "name": "Yellow Cat6 RJ45",
+      "config": "startech_cat6utp1myl.json",
+      "preview": "previews/startech_cat6utp1myl.png"
+    },
+    {
+      "id": "startech_cat6utp1mbl",
+      "name": "Blue Cat6 RJ45",
+      "config": "startech_cat6utp1mbl.json",
+      "preview": "previews/startech_cat6utp1mbl.png"
+    },
+    {
+      "id": "startech_pxt101eur",
+      "name": "Schuko to IEC C13",
+      "config": "startech_pxt101eur.json",
+      "preview": "previews/startech_pxt101eur.png"
+    },
+    {
+      "id": "brennenstuhl_1168430",
+      "name": "White Schuko extension",
+      "config": "brennenstuhl_1168430.json",
+      "preview": "previews/brennenstuhl_1168430.png"
+    }
+  ],
+  "source_policy": "Manufacturer originals; mechanical estimates are not manufacturer data."
+}

@@ -1,0 +1,74 @@
+{
+  "original_stl_sha256": "ea459eb393de0ed98f5fa263f0ea6ff6e3a94e91ca9f332624602d3affcfa971",
+  "derived_stl_sha256": "a61eb1dd75b04f9f5bff7d683705215b7e8c974a8a3fbc9486cdc3ec7f21a182",
+  "original_width_m": 0.007000000216066837,
+  "derived_sections": [
+    {
+      "height_m": 0.006,
+      "width_m": 0.003000000026077032
+    },
+    {
+      "height_m": 0.008,
+      "width_m": 0.003000000026077032
+    },
+    {
+      "height_m": 0.01,
+      "width_m": 0.003000000026077032
+    },
+    {
+      "height_m": 0.012,
+      "width_m": 0.003000000026077032
+    },
+    {
+      "height_m": 0.014,
+      "width_m": 0.003000000026077032
+    }
+  ],
+  "original_bounds_m": [
+    [
+      -0.014984112232923508,
+      -0.004749999847263098,
+      0.0
+    ],
+    [
+      0.014984112232923508,
+      0.004749999847263098,
+      0.018745427951216698
+    ]
+  ],
+  "derived_bounds_m": [
+    [
+      -0.014984112232923508,
+      -0.004749999847263098,
+      0.0
+    ],
+    [
+      0.014984112232923508,
+      0.004749999847263098,
+      0.018745427951216698
+    ]
+  ],
+  "triangles_identical": true,
+  "stationary_base_and_hole_vertices_unchanged": true,
+  "all_yz_unchanged": true,
+  "watertight": true,
+  "connected_components": 1,
+  "volumes_m3": [
+    1.293709930067954e-06,
+    1.293709949827434e-06
+  ],
+  "height_m": 0.018745427951216698,
+  "upright_translation_m_per_side": 0.0020000001080334186,
+  "base_thickness_m": 0.004,
+  "mount_holes_m": [
+    [
+      -0.01,
+      0
+    ],
+    [
+      0.01,
+      0
+    ]
+  ],
+  "hole_diameter_m": 0.0045
+}
