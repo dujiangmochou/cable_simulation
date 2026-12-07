@@ -32,7 +32,7 @@ uv run --no-sync python scripts/validate_dual_franka_bending.py --device cuda:0 
 
 ## 用仿真真值操作 harness
 
-[抓取脚本](scripts/run_harness_typec_grasp.py)用种子生成 Z 形线束，沉降后读取仿真位姿，抓取并抬起 Type-C 接头。无需训练权重。查看输出目录中 `grasp_report.json` 的 `success`、`reason` 和 `verification`。重复运行请换一个输出目录。
+[抓取脚本](scripts/run_harness_typec_grasp.py)用种子生成 Z 形线束，沉降后读取仿真位姿，抓取并抬起 Type-C 接头。无需训练权重。查看输出目录中 `grasp_report.json` 的 `success`、`reason` 和 `metrics`。仅在使用 `--scene-mode grasp_only` 且抓取完成后，脚本才会额外检查持稳和碰撞，并写入 `verification`。重复运行请换一个输出目录。
 
 ```bash
 uv run --no-sync python scripts/run_harness_typec_grasp.py --device cuda:0 --seed 20261028 --output outputs/grasp_01
