@@ -1,17 +1,21 @@
-# Newton 与线缆仿真
+# Newton and cable simulation
 
-本仓库包含两个可独立安装的源码目录。普通 Git 克隆即可取得全部文件。
+English | [简体中文](README.zh-CN.md)
 
-| 目录 | 用途 |
+A standard Git clone includes two independently installable projects.
+
+| Directory | What it contains |
 | --- | --- |
-| [newton_upstream](newton_upstream/) | Newton 官方提交 [009158e](https://github.com/newton-physics/newton/tree/009158e62b862b3b9d829397d6db583515ae1271) 的完整文件树，包括物理求解器、机器人、布料、软体、多物理场示例、测试、文档和官方资产。 |
-| [cable_project](cable_project/) | 线缆仿真工程，含配套的 Newton 运行时、杆模型、接触、机械臂、线束、技能和任务生成器。运行时与原版的差异列在[补丁清单](cable_project/NEWTON_LOCAL_PATCHES.json)。 |
+| [newton_upstream](newton_upstream/) | The complete file tree of Newton at [009158e](https://github.com/newton-physics/newton/tree/009158e62b862b3b9d829397d6db583515ae1271), including physics solvers, robotics, cloth, soft bodies, multiphysics examples, tests, documentation, and official assets. |
+| [cable_project](cable_project/) | Cable models, contact mechanics, robot manipulation, wire harnesses, skills, and task generators. This project includes its own Newton runtime. The [patch manifest](cable_project/NEWTON_LOCAL_PATCHES.json) lists changes to the upstream code. |
 
-两个目录都提供同名 Python 包 `newton`，请在各自目录中使用独立的 uv 环境。公开版保留官方随附资源和线缆仿真所需的几何、材料、初态与场景配置。实拍素材、人工标注、识别实验、BC 训练与权重、仿真录像和运行记录均未收录。
+Both projects provide a Python package named `newton`. Use a separate uv environment in each directory.
 
-## 安装与检查
+The public repository includes the official Newton assets and the geometry, material parameters, initial states, and scene configurations needed for cable simulation. It excludes our camera footage, photographs, annotations, parameter identification experiments, behavior cloning (BC) training code and weights, simulation recordings, and run logs.
 
-以下线缆示例使用 Linux、Python 3.12 和 uv。GPU 示例需要支持 CUDA 的 NVIDIA 驱动。首次安装需要下载依赖。部分 Newton 原生示例会按需下载外部资产。
+## Install and check the cable project
+
+The examples below use Linux, Python 3.12, and uv. GPU examples require a CUDA-compatible NVIDIA driver. The first installation downloads dependencies. Some upstream Newton examples also download assets on demand.
 
 ```bash
 git clone https://github.com/dujiangmochou/cable_simulation.git
@@ -21,49 +25,51 @@ uv run --no-sync python scripts/check_newton_upstream.py
 uv run --no-sync python -m cable_sim.examples cosserat_cable_drop --device cpu --viewer null --num-frames 2
 ```
 
-要运行原生 Newton，请切换到同级的 [newton_upstream](newton_upstream/README.md)，按其说明安装并运行。例如，在该目录执行 `uv run --extra examples -m newton.examples basic_pendulum`。
+To run the original Newton examples, follow the [upstream README](newton_upstream/README.md). For example, run `uv run --extra examples -m newton.examples basic_pendulum` from `newton_upstream`.
 
-## 双 Franka 抓取与弯折
+Run the remaining commands from `cable_project`. See the [cable project guide](cable_project/README.md) for the validation criteria and output files.
 
-从这里开始，所有命令都在 `cable_project` 下执行。
+## Grasp and bend a cable with two Franka arms
 
 ```bash
 uv run --no-sync python -m cable_sim.examples dual_franka_rope_bending --device cuda:0 --viewer gl
 ```
 
-[双臂示例](cable_project/src/cable_sim/examples/cable/example_dual_franka_rope_bending.py)优先读取随附的 FR3 模型。机械臂跟踪预设关节轨迹，通过指尖接触和摩擦夹持线缆。线缆可滑动，接触反力反馈到机械臂。示例采用理想机械臂重力补偿，省略机械臂与环境的碰撞。
+The [dual-arm example](cable_project/src/cable_sim/examples/cable/example_dual_franka_rope_bending.py) loads the bundled FR3 model when available. The arms follow prescribed joint trajectories. Fingertip friction holds the cable, which can slip and exert reaction forces on the arms. The example assumes perfect gravity compensation for the arms and omits collisions between the arms and their surroundings.
 
-无窗口验收会运行 180 帧，依次检查闭爪、抬升、弯折、保持、释放和回落。结果写入 JSON，查看 `passed` 和各阶段的高度、弯折深度及指尖力。
+For headless validation, run the 180-frame sequence below. The arms close their grippers, lift and bend the cable, hold it, then release it and let it settle. The JSON report contains the overall `passed` flag and the cable height, bend depth, and fingertip forces at each stage.
 
 ```bash
 uv run --no-sync python scripts/validate_dual_franka_bending.py --device cuda:0 --output outputs/franka/bend.json
 ```
 
-## Harness 真值控制与场景生成
+## Manipulate a wire harness using simulation ground truth
 
-[真值技能](cable_project/src/cable_sim/skills/)直接读取仿真状态。第一条命令生成 Z 形线束并抓取 Type-C 接头，结果见输出目录中的 `grasp_report.json`。第二条使用固定端初态执行布线，标准输入的换行用于在沉降后启动控制器。重复运行时请选择新输出目录。
+The [ground-truth skills](cable_project/src/cable_sim/skills/) read the simulator state directly. The first command generates a Z-shaped harness and grasps its USB-C connector. Check `grasp_report.json` in the output directory. The second command routes a cable with one end fixed. The newline starts the controller after the cable settles. Use a fresh output directory for each run.
 
 ```bash
 uv run --no-sync python scripts/run_harness_typec_grasp.py --device cuda:0 --seed 20261028 --output outputs/grasp_01
 printf '\n' | uv run --no-sync python scripts/run_fixed_cable_route_y.py --device cuda:0 --output outputs/route_01
 ```
 
-下面的命令分别采样一般布线任务和小龙夹 Y → peg → 目标工作区。[小龙夹模板](cable_project/scripts/workspace_y_peg/)输出 `scene.json` 和 `task.json`。省略 `--clip-tile` 可随机选择夹具所在格。生成场景只确定初态和目标，不执行策略，也不保证物理任务成功。
+## Generate scenes
+
+The first command samples a general routing task. The second uses the [Xiaolong Y-clip template](cable_project/scripts/workspace_y_peg/) to generate a route from the clip around a peg to a target. It writes `scene.json` and `task.json`. Omit `--clip-tile` to randomize the clip location. These commands generate initial conditions and goals. Physical success still requires running and evaluating a controller.
 
 ```bash
 uv run --no-sync python scripts/generate_cable_episodes.py --scene routing --seed 101 --count 1 --sample-only --output outputs/tasks_01
 uv run --no-sync python scripts/workspace_y_peg/generate.py --seed 20261126 --clip-tile 6 --output outputs/y_peg_01
 ```
 
-## 仿真模块
+## Simulation modules
 
-| 模块 | 入口 |
+| Topic | Code and documentation |
 | --- | --- |
-| 六自由度杆、弹性与塑性 | [中文说明](cable_project/docs/solvers/cosserat_cable_guide_zh.rst) · [Cosserat 材料](cable_project/src/cable_sim/solvers/vbd/rod_cosserat.py) · [求解器](cable_project/src/cable_sim/solvers/vbd/solver_vbd.py) |
-| 初始塑性 | [残余形状](cable_project/src/cable_sim/_residual_shape.py) · [预应变示例](cable_project/prestrain_gallery/) · [塑性历史测试](cable_project/src/cable_sim/tests/test_plastic_history.py) |
-| 可微接触和摩擦 | [接触](cable_project/src/cable_sim/solvers/vbd/rod_contact.py) · [摩擦](cable_project/src/cable_sim/solvers/vbd/rod_friction.py) · [梯度](cable_project/src/cable_sim/solvers/vbd/rod_differentiable.py) |
-| 线缆、接头和插座 | [线缆库](cable_project/src/cable_sim/cable_library.py) · [材料与端头模板](cable_project/src/cable_sim/configs/cable_templates/) · [插接接口](cable_project/src/cable_sim/connectors.py) |
-| 夹具、任务板和线束 | [CAD 与网格](cable_project/src/cable_sim/assets/) · [板面布局](cable_project/src/cable_sim/routing.py) · [任务生成](cable_project/src/cable_sim/episodes.py) · [线束随机化](cable_project/src/cable_sim/_harness_randomization.py) |
-| 机械臂与任务执行 | [Franka 双向耦合](cable_project/src/cable_sim/examples/cable/_franka_coupling.py) · [技能](cable_project/src/cable_sim/skills/) · [任务监视](cable_project/src/cable_sim/tasks/) |
+| Six-degree-of-freedom rods, elasticity, and plasticity | [Material guide](cable_project/docs/solvers/cosserat_cable_guide.rst) · [Cosserat model](cable_project/src/cable_sim/solvers/vbd/rod_cosserat.py) · [Solver](cable_project/src/cable_sim/solvers/vbd/solver_vbd.py) |
+| Initial plastic deformation | [Residual shape](cable_project/src/cable_sim/_residual_shape.py) · [Prestrain examples](cable_project/prestrain_gallery/) · [Plastic history tests](cable_project/src/cable_sim/tests/test_plastic_history.py) |
+| Differentiable contact and friction | [Contact](cable_project/src/cable_sim/solvers/vbd/rod_contact.py) · [Friction](cable_project/src/cable_sim/solvers/vbd/rod_friction.py) · [Gradients](cable_project/src/cable_sim/solvers/vbd/rod_differentiable.py) |
+| Cables, connectors, and sockets | [Cable library](cable_project/src/cable_sim/cable_library.py) · [Material and connector templates](cable_project/src/cable_sim/configs/cable_templates/) · [Connector API](cable_project/src/cable_sim/connectors.py) |
+| Fixtures, task boards, and harnesses | [CAD and meshes](cable_project/src/cable_sim/assets/) · [Board layout](cable_project/src/cable_sim/routing.py) · [Task generation](cable_project/src/cable_sim/episodes.py) · [Harness randomization](cable_project/src/cable_sim/_harness_randomization.py) |
+| Robot control and task execution | [Bidirectional Franka coupling](cable_project/src/cable_sim/examples/cable/_franka_coupling.py) · [Skills](cable_project/src/cable_sim/skills/) · [Task monitors](cable_project/src/cable_sim/tasks/) |
 
-各目录和第三方资产的许可证随源文件保留。部分产品配置含原始资料或预览图的来源路径，公开版仅提供仿真所需参数。
+The source directories and third-party assets retain their respective licenses. Some product configurations reference source documents or preview images that are omitted from this simulation release.
